@@ -2,8 +2,8 @@
 "use strict";
 const BANK=window.WHITE_ROOM_BANK;
 const $=id=>document.getElementById(id);
-const LEVELS={easy:{name:"Fàcil",count:6,min:4,gain:60,loss:20,mix:[4,2,0]},normal:{name:"Normal",count:8,min:6,gain:120,loss:40,mix:[3,3,2]},expert:{name:"Expert",count:10,min:8,gain:200,loss:70,mix:[2,3,5]}};
-const LEVEL_NAMES={1:"Fàcil",2:"Normal",3:"Expert"};
+const LEVELS={easy:{name:"Fàcil",count:6,min:4,gain:60,loss:20,mix:[4,2,0]},normal:{name:"Normal",count:8,min:6,gain:120,loss:40,mix:[3,3,2]},expert:{name:"Difícil",count:10,min:8,gain:200,loss:70,mix:[2,3,5]}};
+const LEVEL_NAMES={1:"Fàcil",2:"Normal",3:"Difícil"};
 const KEY="white-room-quiz-v1";
 function load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch{return {}}}
 const initial=load();
