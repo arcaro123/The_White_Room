@@ -201,6 +201,11 @@ header{background:#101116ef;border-bottom-color:#ffffff12}.wrap{max-width:1600px
 @media(max-width:760px){.hero{min-height:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.detail .poster{width:105px}.detail-grid{display:block}.detail-grid .close-btn{margin-top:12px}.section-head h2{font-size:23px}.status-bar{font-size:12px}}
 .source-heading{font-size:11px;letter-spacing:1.6px;font-weight:800;color:var(--muted);margin:18px 0 7px}.provider-guide{background:#202127}.copy-title{margin-top:8px;font-size:12px}.episode-source-marker{flex-shrink:0}.provider-copy{min-width:0}.provider-copy small{line-height:1.5}
 .free-library{scroll-margin-top:135px;margin:26px 0 42px}.free-library .section-head{margin:0 0 12px}.free-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.free-card{display:flex;flex-direction:column;min-height:180px;padding:15px;border:1px solid #ffffff20;border-radius:14px;background:linear-gradient(145deg,var(--tile),#16171c 82%);transition:transform .2s,border-color .2s}.free-card:hover{transform:translateY(-3px);border-color:#e0c3bb}.free-card-top{display:flex;justify-content:space-between;align-items:center;gap:6px}.free-card-number{font-size:22px;font-weight:800;opacity:.5}.free-label{background:#ffffff15;color:#f4f2ee;border:1px solid #ffffff25;border-radius:5px;font-size:10px;font-weight:800;padding:4px 7px;letter-spacing:1px}.free-card h3{margin:16px 0 2px;font-size:17px}.free-card p{color:#e1dbd6;font-size:12px;margin:0 0 12px}.free-watch{margin-top:auto;font-size:13px;font-weight:750}.free-tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;color:var(--muted);font-size:12px}.free-tools select{background:#17181d;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 12px}.free-empty{grid-column:1/-1}.free-poster-tag{position:absolute;bottom:8px;left:8px;background:#17171bee;border:1px solid #ffffff35;border-radius:5px;color:#f5f1ec;font-size:10px;padding:4px 7px}.provider-free{border-color:#849b8c;background:#202b27}.free-library>.note{font-size:12px;margin-top:12px}@media(max-width:760px){.free-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.free-card{min-height:165px;padding:12px}.free-card h3{font-size:15px}.free-library{scroll-margin-top:170px}}
+
+.continue-section{margin:28px 0}.continue-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.continue-card{display:grid;gap:7px;text-align:left;background:#1e1e25;border:1px solid #39343e;color:var(--text);padding:16px;border-radius:12px}.continue-card:hover{border-color:var(--accent)}
+.channel-row{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap}.channel-link{flex:1;min-width:220px;display:grid;gap:4px;padding:14px 18px;border:1px solid #ffffff20;background:linear-gradient(115deg,#283035,#1b1b20);border-radius:12px}.channel-link small{color:var(--muted)}.channel-link:hover{border-color:var(--accent)}
+.catalog-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:12px 0 18px}.catalog-toolbar select,.episode-search input{background:#18191e;color:var(--text);border:1px solid #3a3b42;border-radius:8px;padding:9px 12px}.catalog-check{display:flex;align-items:center;gap:7px;margin-left:auto}.episode-search{display:flex;gap:8px;margin:12px 0}.episode-search input{min-width:0;width:100%}.episode-search button{white-space:nowrap}.section-head h2{line-height:1.1}#catalog{scroll-margin-top:125px}.free-library{margin-bottom:26px}.hero h1{max-width:620px}.hero{min-height:300px}
+@media(max-width:760px){.catalog-check{margin-left:0}.channel-link{min-width:0;flex-basis:100%}#catalog{scroll-margin-top:175px}.hero{min-height:0}.continue-grid{grid-template-columns:1fr 1fr}.continue-section .section-head{align-items:center}.continue-section .section-head button{font-size:11px}}
 </style>
 </head>
 <body>
@@ -239,8 +244,10 @@ header{background:#101116ef;border-bottom-color:#ffffff12}.wrap{max-width:1600px
     <a class="hero-credit" href="https://www.youtube.com/watch?v=iYsx6w5PNno" target="_blank" rel="noopener noreferrer">Classroom of the Elite · tràiler oficial de KADOKAWA ↗</a>
   </section>
 
-  <section class="free-library" id="freeLibrary" aria-labelledby="freeTitle">
-  <div class="section-head"><div><div class="eyebrow">MIRA SENSE SUBSCRIPCIÓ</div><h2 id="freeTitle">Anime gratuït</h2><p>Accés a catàlegs oficials a Espanya. Els capítols disponibles poden canviar.</p></div><span class="free-label">GRATUÏT</span></div>
+  <section id="continueSection" class="continue-section hidden" aria-labelledby="continueTitle"><div class="section-head"><div><div class="eyebrow">LA TEVA ACTIVITAT</div><h2 id="continueTitle">Continua veient</h2></div><button id="clearRecent" class="ghost-btn" type="button">Neteja historial</button></div><div id="continueCards" class="continue-grid"></div></section>
+<section class="free-library" id="freeLibrary" aria-labelledby="freeTitle">
+  <div class="section-head"><div><div class="eyebrow">MIRA SENSE SUBSCRIPCIÓ</div><h2 id="freeTitle">Anime gratuït</h2><p>Accés a catàlegs oficials a Espanya. Els capítols disponibles poden canviar.</p></div><span class="free-label">SENSE SUBSCRIPCIÓ</span></div>
+  <div class="channel-row" id="channelRow"><a href="https://www.3cat.cat/3cat/directes/tem2/" target="_blank" rel="noopener noreferrer" class="channel-link"><strong>▶ 3Cat Anime en directe</strong><small>Programació en català · emissió oficial</small></a><a href="https://www.3cat.cat/3cat/coleccio/29850/" target="_blank" rel="noopener noreferrer" class="channel-link"><strong>Explora el cicle anime</strong><small>Catàleg oficial de 3Cat ↗</small></a></div>
   <div class="free-tools"><label for="freeLanguage">Idioma disponible</label><select id="freeLanguage"><option value="">Tots</option><option value="ca">Català</option><option value="es">Castellà</option></select><button class="ghost-btn hidden" id="freeReset" type="button">Mostra tots</button></div>
   <div id="freeCards" class="free-grid"></div>
   <p class="note small">The White Room no introdueix anuncis. Els serveis externs poden mostrar publicitat, exigir un compte gratuït o limitar els vídeos segons el país.</p>
@@ -266,6 +273,7 @@ header{background:#101116ef;border-bottom-color:#ffffff12}.wrap{max-width:1600px
       <button class="btn-chip" data-genre="8">Drama</button>
     </div>
 
+    <div class="catalog-toolbar"><label for="catalogSort">Ordena</label><select id="catalogSort"><option value="relevance">Rellevància</option><option value="score">Puntuació</option><option value="year">Més recents</option></select><label class="catalog-check"><input id="freeOnly" type="checkbox"> Amb opció gratuïta coneguda</label></div>
     <div class="status-bar">
       <div id="status" role="status" aria-live="polite">Preparant catàleg...</div>
       <button class="retry" id="retryBtn" type="button">Torna-ho a provar</button>
@@ -319,7 +327,7 @@ header{background:#101116ef;border-bottom-color:#ffffff12}.wrap{max-width:1600px
         </details>
       </div>
       <div class="box">
-        <h3>Capítols</h3>
+        <h3>Capítols <span id="episodeCount" class="note"></span></h3><div class="episode-search"><input type="number" id="jumpEpisode" min="1" placeholder="Número de capítol" aria-label="Número de capítol"><button type="button" class="ghost-btn" id="jumpBtn">Ves-hi</button></div>
         <div class="episode-list" id="episodeList"></div>
       </div>
     </div>
@@ -472,12 +480,16 @@ function fillPoster(node, anime){
 function renderCards(){
   const root = $('cards');
   root.replaceChildren();
-  $('count').textContent = state.items.length + ' animes';
-  if(!state.items.length){
+  let visible=state.items.filter(a=>!$('freeOnly').checked||freeMatches(a).length);
+  const sort=$('catalogSort').value;
+  if(sort==='score')visible=[...visible].sort((a,b)=>(b.score||0)-(a.score||0));
+  if(sort==='year')visible=[...visible].sort((a,b)=>(b.year||0)-(a.year||0));
+  $('count').textContent=visible.length+' animes';
+  if(!visible.length){
     root.append(create('div','empty', state.mode === 'saved' ? 'Encara no has desat cap anime.' : 'No hi ha resultats. Prova una altra cerca o canvia el filtre.'));
     return;
   }
-  for(const anime of state.items){
+  for(const anime of visible){
     const card = create('button','card');
     card.type = 'button';
     const poster = create('div','poster');
@@ -519,7 +531,12 @@ async function loadCatalog(reset=true){
   else {params.set('order_by','members');params.set('sort','desc');}
   if(genre)params.set('genres',genre);
   const local=offlineSearch();
-  const results=await Promise.allSettled([requestJSON(API+'/anime?'+params,10000),kitsuCatalog(page,term,genre),indexCatalog(page,term,genre)]);
+  const jobs=[requestJSON(API+'/anime?'+params,10000),kitsuCatalog(page,term,genre),indexCatalog(page,term,genre)];
+  let partial=reset?local.slice():state.items.slice(),finished=0;
+  const results=await Promise.allSettled(jobs.map(job=>job.then(result=>{
+    if(token===state.searchToken){partial=mergeResults([...partial,...(result.data||[])],term);state.items=partial;renderCards();finished++;setStatus('Resultats disponibles · consultant '+(3-finished)+' fonts més…');}
+    return result;
+  })));
   if(token!==state.searchToken)return;
   const valid=results.filter(x=>x.status==='fulfilled').map(x=>x.value);
   const next=valid.flatMap(x=>x.data||[]);
@@ -536,7 +553,9 @@ async function loadCatalog(reset=true){
   }
 }
 function setMode(mode){
-  $('freeLibrary').classList.toggle('hidden',mode==='saved');
+  $('freeLibrary').classList.toggle('hidden',mode==='saved'||!!state.term);
+  document.querySelector('.hero').classList.toggle('hidden',mode==='saved'||!!state.term);
+  renderContinue();
   if(mode==='discover')renderFreeLibrary(state.term);
   state.mode = mode;
   $('discover').classList.toggle('active', mode === 'discover');
@@ -657,6 +676,8 @@ const officialSeries={
 
 
 const freeLibrary=[
+  {id:813,title:'Bola de Drac Z',aliases:['dragon ball z','bola de drac z'],language:'ca',platform:'3Cat',url:'https://www.3cat.cat/3cat/bola-de-drac-z/?agrupacio=OTT_CONTES',color:'#70402c',symbol:'07'},
+  {id:302,title:'Conan, el nen del futur',aliases:['future boy conan','mirai shounen conan','conan el nen del futur'],language:'ca',platform:'3Cat',url:'https://www.3cat.cat/3cat/conan-el-nen-del-futur/capitols/',color:'#32635d',symbol:'08'},
   {id:21,title:'One Piece',aliases:['one piece'],language:'ca',platform:'3Cat',url:'https://www.3cat.cat/3cat/one-piece/capitols/',color:'#345c78',symbol:'01'},
   {id:20,title:'Naruto',aliases:['naruto'],language:'ca',platform:'3Cat',url:'https://www.3cat.cat/3cat/naruto/capitols/',color:'#875333',symbol:'02'},
   {id:235,title:'El detectiu Conan',aliases:['detective conan','case closed','meitantei conan','detectiu conan'],language:'ca',platform:'3Cat',url:'https://www.3cat.cat/3cat/detectiu-conan/capitols/',color:'#354e60',symbol:'03'},
@@ -829,13 +850,13 @@ function renderProviders(){
   else if(!sources.length&&!episodeLinks.length)root.append(create('p','note','No hem trobat cap enllaç de vídeo confirmat. Això no vol dir que la sèrie no estigui disponible.'));
   if(state.current&&safeAnime(state.current)){
     root.append(create('div','source-heading','COMPROVAR DISPONIBILITAT'));
-    const guide=create('a','provider provider-guide');guide.href='https://www.justwatch.com/es';guide.target='_blank';guide.rel='noopener noreferrer';
-    const copy=create('span','provider-copy');copy.append(create('strong','','Cerca a JustWatch Espanya'),create('small','','Guia de plataformes legals. Cerca «'+animeName(state.current)+'»; no és un enllaç de vídeo confirmat.'));guide.append(copy,create('span','','↗'));root.append(guide);
+    const guide=create('a','provider provider-guide');guide.href='https://www.justwatch.com/es/buscar?q='+encodeURIComponent(animeName(state.current));guide.target='_blank';guide.rel='noopener noreferrer';
+    const copy=create('span','provider-copy');copy.append(create('strong','','Cerca a JustWatch Espanya'),create('small','','Guia de plataformes legals: consulta els resultats per aquest títol. No és un enllaç de vídeo confirmat.'));guide.append(copy,create('span','','↗'));root.append(guide);
     const copyBtn=create('button','ghost-btn copy-title','Copia el títol');copyBtn.type='button';copyBtn.onclick=async()=>{try{await navigator.clipboard.writeText(animeName(state.current));copyBtn.textContent='Títol copiat'}catch{copyBtn.textContent='Copia el títol manualment'}};root.append(copyBtn);
   }
 }
 function renderEpisodes(){
-  const root=$('episodeList');root.replaceChildren();
+  const root=$('episodeList');root.replaceChildren();$('episodeCount').textContent=state.episodes.length?'· '+state.episodes.length:'';$('jumpEpisode').max=state.episodes.length;$('jumpBtn').disabled=!state.episodes.length;
   if(!state.episodes.length){root.append(create('p','note','No hi ha capítols confirmats al catàleg.'));return;}
   const selected=Number($('episode').value||1),watched=Number(state.history[state.current?.mal_id]||0);
   const maxPage=Math.ceil(state.episodes.length/50)-1;
@@ -857,11 +878,11 @@ function renderEpisodes(){
 
 $('retryBtn').onclick = ()=> loadCatalog(true);
 $('searchForm').onsubmit = (e)=>{ e.preventDefault(); state.term = $('query').value.trim();state.genre='';[...$('filters').children].forEach(ch=>ch.classList.toggle('active',ch.dataset.genre===''));++state.detailToken;$('detail').classList.remove('open');$('player').pause();setMode('discover'); $('catalog').scrollIntoView({behavior:'smooth'}); };
-$('discover').onclick = ()=>{ state.term = ''; $('query').value = ''; setMode('discover'); };
+$('discover').onclick = ()=>{state.term='';state.genre='';$('query').value='';[...$('filters').children].forEach(ch=>ch.classList.toggle('active',ch.dataset.genre===''));setMode('discover');};
 $('saved').onclick = ()=> setMode('saved');
 $('home').onclick = (e)=>{ e.preventDefault(); $('discover').click(); window.scrollTo({top:0,behavior:'smooth'}); };
 $('explore').onclick=()=>{$('freeLibrary').scrollIntoView({behavior:'smooth',block:'start'});};
-$('freeNav').onclick=()=>{renderFreeLibrary('');$('freeLibrary').scrollIntoView({behavior:'smooth',block:'start'});};
+$('freeNav').onclick=()=>{state.term='';$('query').value='';setMode('discover');$('freeLibrary').classList.remove('hidden');renderFreeLibrary('');$('freeLibrary').scrollIntoView({behavior:'smooth',block:'start'});};
 $('freeLanguage').onchange=()=>renderFreeLibrary(state.term);
 $('freeReset').onclick=()=>renderFreeLibrary('');
 $('featured').onclick = async()=>{
@@ -900,6 +921,7 @@ $('watched').onclick = ()=>{
   if(!current || !ep) return;
   state.history[current.mal_id] = Math.max(Number(state.history[current.mal_id] || 0), ep);
   save('history', state.history);
+  recent[current.mal_id]={anime:current,ep:state.history[current.mal_id],at:Date.now()};save('recent',recent);renderContinue();
   markWatchedLabel(); renderEpisodes(); renderCards();
 };
 $('videoFile').onchange = ()=>{
@@ -909,13 +931,32 @@ $('videoFile').onchange = ()=>{
   $('player').src = state.videoUrl;
   $('player').classList.remove('hidden');
 };
+const recent=stored('recent',{});
+function renderContinue(){
+  const root=$('continueCards');root.replaceChildren();
+  const rows=Object.values(recent).filter(x=>safeAnime(x.anime)).sort((a,b)=>b.at-a.at).slice(0,6);
+  $('continueSection').classList.toggle('hidden',!rows.length||!!state.term||state.mode==='saved');
+  for(const x of rows){
+    const btn=create('button','continue-card');btn.type='button';
+    const title=create('strong','',animeName(x.anime));
+    const total=Number(x.anime.episodes)||0;
+    const finished=total>0&&x.ep>=total;
+    btn.append(title,create('span','note',finished?'Últim capítol marcat: '+x.ep:'Continua des del capítol '+(x.ep+1)));
+    btn.onclick=()=>openAnime(x.anime);root.append(btn);
+  }
+}
+$('clearRecent').onclick=()=>{if(confirm('Vols treure els animes de Continua veient?')){for(const k of Object.keys(recent))delete recent[k];save('recent',recent);renderContinue()}};
+$('catalogSort').onchange=renderCards;
+$('freeOnly').onchange=renderCards;
+$('jumpBtn').onclick=()=>{const n=Number($('jumpEpisode').value);if(!Number.isInteger(n)||n<1||n>state.episodes.length){$('jumpEpisode').reportValidity();return}$('episode').value=String(n);$('episode').onchange()};
+$('jumpEpisode').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('jumpBtn').click()}});
 const artwork=$('heroArt');
 artwork.addEventListener('error',()=>{
   if(!artwork.dataset.fallback){artwork.dataset.fallback='1';artwork.src='https://i.ytimg.com/vi/iYsx6w5PNno/hqdefault.jpg';}
   else {artwork.hidden=true; document.querySelector('.hero-credit').hidden=true;}
 });
 if(artwork.complete && !artwork.naturalWidth) artwork.dispatchEvent(new Event('error'));
-renderFreeLibrary('');
+renderFreeLibrary('');renderContinue();
 loadCatalog(true);
 </script>
 </body>

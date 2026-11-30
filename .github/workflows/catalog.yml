@@ -7,7 +7,7 @@ on:
       - 'scripts/build_catalog.py'
       - '.github/workflows/catalog.yml'
   schedule:
-    - cron: '21 4 * * 1'
+    - cron: '21 4 * * *'
 permissions:
   contents: write
 concurrency:
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   index:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,6 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ ! -f data/anime-index.json ]; then echo 'No catalog returned'; exit 0; fi
           git add data/anime-index.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Refresh anime metadata index"
