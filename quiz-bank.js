@@ -5815,5 +5815,1342 @@ window.WHITE_ROOM_BANK = [
         "explanation": "Lisbeth és ferrera i treballa amb equipament virtual."
       }
     ]
+  },
+  {
+    "id": "ragnarok",
+    "title": "Record of Ragnarok",
+    "year": 2021,
+    "genre": "Mitologia",
+    "color": "#c9ac83",
+    "mal": 46569,
+    "scope": "Temporades de l'anime; preguntes de personatges, mitologia i argument no gràfic",
+    "questions": [
+      {
+        "id": "ragnarok-1",
+        "level": 1,
+        "q": "Qui proposa celebrar el Ragnarök en el consell dels déus?",
+        "answer": "Brunhilde",
+        "wrong": [
+          "Göll",
+          "Hermes",
+          "Ares"
+        ],
+        "explanation": "Brunhilde defensa que la humanitat tingui una oportunitat."
+      },
+      {
+        "id": "ragnarok-2",
+        "level": 1,
+        "q": "Quina jove valquíria acompanya Brunhilde?",
+        "answer": "Göll",
+        "wrong": [
+          "Eve",
+          "Aphrodite",
+          "Reginleif"
+        ],
+        "explanation": "Göll és una de les germanes valquíries."
+      },
+      {
+        "id": "ragnarok-3",
+        "level": 1,
+        "q": "Quin déu de la mitologia grega presideix el consell?",
+        "answer": "Zeus",
+        "wrong": [
+          "Thor",
+          "Loki",
+          "Odin"
+        ],
+        "explanation": "Zeus ocupa una posició destacada en el consell diví."
+      },
+      {
+        "id": "ragnarok-4",
+        "level": 1,
+        "q": "Qui presenta els participants del torneig?",
+        "answer": "Heimdall",
+        "wrong": [
+          "Hermes",
+          "Ares",
+          "Loki"
+        ],
+        "explanation": "Heimdall exerceix de presentador de l'esdeveniment."
+      },
+      {
+        "id": "ragnarok-5",
+        "level": 1,
+        "q": "Quants representants humans preveu inicialment el Ragnarök?",
+        "answer": "13",
+        "wrong": [
+          "7",
+          "10",
+          "20"
+        ],
+        "explanation": "El format inicial preveu tretze representants per bàndol."
+      },
+      {
+        "id": "ragnarok-6",
+        "level": 2,
+        "q": "Quin personatge de la mitologia nòrdica apareix al costat de dos corbs?",
+        "answer": "Odin",
+        "wrong": [
+          "Thor",
+          "Loki",
+          "Heimdall"
+        ],
+        "explanation": "Els corbs són companys característics d'Odin."
+      },
+      {
+        "id": "ragnarok-7",
+        "level": 2,
+        "q": "Quin déu grec toca el violí?",
+        "answer": "Hermes",
+        "wrong": [
+          "Ares",
+          "Zeus",
+          "Poseidon"
+        ],
+        "explanation": "Hermes mostra la seva afició musical al llarg de la sèrie."
+      },
+      {
+        "id": "ragnarok-8",
+        "level": 2,
+        "q": "Quina figura representa el primer ésser humà segons la història de l'anime?",
+        "answer": "Adam",
+        "wrong": [
+          "Qin Shi Huang",
+          "Buddha",
+          "Nikola Tesla"
+        ],
+        "explanation": "Adam és presentat com el pare de la humanitat."
+      },
+      {
+        "id": "ragnarok-9",
+        "level": 2,
+        "q": "Quin personatge està inspirat en un científic i inventor?",
+        "answer": "Nikola Tesla",
+        "wrong": [
+          "Raiden Tameemon",
+          "Lu Bu",
+          "Kojiro Sasaki"
+        ],
+        "explanation": "Tesla representa l'enginy científic humà."
+      },
+      {
+        "id": "ragnarok-10",
+        "level": 2,
+        "q": "Quin personatge està associat al primer emperador de la Xina?",
+        "answer": "Qin Shi Huang",
+        "wrong": [
+          "Lu Bu",
+          "Leonidas",
+          "Heracles"
+        ],
+        "explanation": "Qin Shi Huang és la figura imperial de l'antiga Xina."
+      },
+      {
+        "id": "ragnarok-11",
+        "level": 3,
+        "q": "Quin déu grec és germà de Zeus i Poseidon i governa el món subterrani?",
+        "answer": "Hades",
+        "wrong": [
+          "Hermes",
+          "Ares",
+          "Apollo"
+        ],
+        "explanation": "Hades pertany a la mateixa generació de déus que Zeus."
+      },
+      {
+        "id": "ragnarok-12",
+        "level": 3,
+        "q": "Quina valquíria és coneguda per acompanyar Jack en la història?",
+        "answer": "Hlökk",
+        "wrong": [
+          "Göll",
+          "Hrist",
+          "Thrud"
+        ],
+        "explanation": "Hlökk és una de les germanes de Brunhilde."
+      },
+      {
+        "id": "ragnarok-13",
+        "level": 3,
+        "q": "Quina valquíria està associada amb Adam?",
+        "answer": "Reginleif",
+        "wrong": [
+          "Hlökk",
+          "Thrud",
+          "Hrist"
+        ],
+        "explanation": "Reginleif comparteix protagonisme amb Adam en el seu arc."
+      },
+      {
+        "id": "ragnarok-14",
+        "level": 3,
+        "q": "Quin personatge de la mitologia grega és el pare d'Ares segons la sèrie?",
+        "answer": "Zeus",
+        "wrong": [
+          "Odin",
+          "Hermes",
+          "Heimdall"
+        ],
+        "explanation": "Ares és fill de Zeus en aquesta interpretació de la mitologia."
+      },
+      {
+        "id": "ragnarok-15",
+        "level": 3,
+        "q": "Quin déu grec és conegut també per la seva relació amb la bellesa i el sol?",
+        "answer": "Apollo",
+        "wrong": [
+          "Ares",
+          "Hermes",
+          "Hades"
+        ],
+        "explanation": "Apollo apareix com una figura vinculada a la bellesa."
+      }
+    ]
+  },
+  {
+    "id": "kimetsu",
+    "title": "Kimetsu no Yaiba (Demon Slayer)",
+    "year": 2019,
+    "genre": "Fantasia",
+    "color": "#90bdb2",
+    "mal": 38000,
+    "scope": "Totes les temporades de televisió; sense pel·lícules",
+    "questions": [
+      {
+        "id": "kimetsu-1",
+        "level": 1,
+        "q": "Com es diu el protagonista?",
+        "answer": "Tanjiro Kamado",
+        "wrong": [
+          "Zenitsu Agatsuma",
+          "Inosuke Hashibira",
+          "Genya Shinazugawa"
+        ],
+        "explanation": "La història segueix el viatge de Tanjiro."
+      },
+      {
+        "id": "kimetsu-2",
+        "level": 1,
+        "q": "Com es diu la germana de Tanjiro?",
+        "answer": "Nezuko",
+        "wrong": [
+          "Kanao",
+          "Shinobu",
+          "Aoi"
+        ],
+        "explanation": "Nezuko és la seva companya de viatge."
+      },
+      {
+        "id": "kimetsu-3",
+        "level": 1,
+        "q": "Quin company acostuma a portar una màscara de senglar?",
+        "answer": "Inosuke",
+        "wrong": [
+          "Zenitsu",
+          "Genya",
+          "Muichiro"
+        ],
+        "explanation": "La màscara és un tret distintiu d'Inosuke."
+      },
+      {
+        "id": "kimetsu-4",
+        "level": 1,
+        "q": "Quin sentit destaca especialment en Tanjiro?",
+        "answer": "Olfacte",
+        "wrong": [
+          "Oïda",
+          "Tacte",
+          "Gust"
+        ],
+        "explanation": "Tanjiro té una capacitat olfactiva extraordinària en la ficció."
+      },
+      {
+        "id": "kimetsu-5",
+        "level": 1,
+        "q": "Quin company de Tanjiro té els cabells grocs?",
+        "answer": "Zenitsu",
+        "wrong": [
+          "Inosuke",
+          "Giyu",
+          "Genya"
+        ],
+        "explanation": "Zenitsu és fàcil de reconèixer pel seu cabell groc."
+      },
+      {
+        "id": "kimetsu-6",
+        "level": 2,
+        "q": "Qui és el primer mestre de Tanjiro?",
+        "answer": "Sakonji Urokodaki",
+        "wrong": [
+          "Tengen Uzui",
+          "Kagaya Ubuyashiki",
+          "Muichiro Tokito"
+        ],
+        "explanation": "Urokodaki l'acull i l'orienta al principi del viatge."
+      },
+      {
+        "id": "kimetsu-7",
+        "level": 2,
+        "q": "Qui és la metgessa que investiga els dimonis?",
+        "answer": "Tamayo",
+        "wrong": [
+          "Aoi",
+          "Mitsuri",
+          "Kanao"
+        ],
+        "explanation": "Tamayo es dedica a la medicina i la recerca."
+      },
+      {
+        "id": "kimetsu-8",
+        "level": 2,
+        "q": "Quin és el cognom de Shinobu?",
+        "answer": "Kocho",
+        "wrong": [
+          "Kamado",
+          "Tokito",
+          "Tomioka"
+        ],
+        "explanation": "Shinobu pertany a la família Kocho."
+      },
+      {
+        "id": "kimetsu-9",
+        "level": 2,
+        "q": "Com es diu el líder de l'organització dels caçadors?",
+        "answer": "Kagaya Ubuyashiki",
+        "wrong": [
+          "Giyu Tomioka",
+          "Tengen Uzui",
+          "Hotaru Haganezuka"
+        ],
+        "explanation": "Kagaya és una figura de referència per als Hashira."
+      },
+      {
+        "id": "kimetsu-10",
+        "level": 2,
+        "q": "Qui acompanya Tamayo habitualment?",
+        "answer": "Yushiro",
+        "wrong": [
+          "Sabito",
+          "Murata",
+          "Makomo"
+        ],
+        "explanation": "Yushiro és el seu ajudant i company."
+      },
+      {
+        "id": "kimetsu-11",
+        "level": 3,
+        "q": "Com es diu la germana gran de Shinobu?",
+        "answer": "Kanae",
+        "wrong": [
+          "Kanao",
+          "Aoi",
+          "Makio"
+        ],
+        "explanation": "Kanae forma part del passat de la família Kocho."
+      },
+      {
+        "id": "kimetsu-12",
+        "level": 3,
+        "q": "Quin és el nom del germà bessó de Muichiro?",
+        "answer": "Yuichiro",
+        "wrong": [
+          "Yushiro",
+          "Genya",
+          "Senjuro"
+        ],
+        "explanation": "Yuichiro apareix als records de Muichiro."
+      },
+      {
+        "id": "kimetsu-13",
+        "level": 3,
+        "q": "Com es diu el germà petit de Kyojuro Rengoku?",
+        "answer": "Senjuro",
+        "wrong": [
+          "Shinjuro",
+          "Muichiro",
+          "Genya"
+        ],
+        "explanation": "Senjuro pertany a la família Rengoku."
+      },
+      {
+        "id": "kimetsu-14",
+        "level": 3,
+        "q": "Quin és el nom del ferrer que treballa habitualment amb Tanjiro?",
+        "answer": "Hotaru Haganezuka",
+        "wrong": [
+          "Kozo Kanamori",
+          "Tecchin",
+          "Kotetsu"
+        ],
+        "explanation": "Haganezuka és un personatge recurrent de la vila dels ferrers."
+      },
+      {
+        "id": "kimetsu-15",
+        "level": 3,
+        "q": "Quina de les companyes de Tengen és coneguda per la seva actitud especialment emotiva i ploranera?",
+        "answer": "Suma",
+        "wrong": [
+          "Makio",
+          "Hinatsuru",
+          "Tamayo"
+        ],
+        "explanation": "Suma es caracteritza per expressar les emocions de manera molt visible."
+      }
+    ]
+  },
+  {
+    "id": "monster",
+    "title": "Monster",
+    "year": 2004,
+    "genre": "Misteri",
+    "color": "#a5a9b5",
+    "mal": 19,
+    "scope": "Sèrie de televisió de 2004; preguntes no gràfiques de personatges i trama",
+    "questions": [
+      {
+        "id": "monster-1",
+        "level": 1,
+        "q": "Com es diu el metge protagonista?",
+        "answer": "Kenzo Tenma",
+        "wrong": [
+          "Heinrich Lunge",
+          "Wolfgang Grimmer",
+          "Rudi Gillen"
+        ],
+        "explanation": "Tenma és el protagonista de la història."
+      },
+      {
+        "id": "monster-2",
+        "level": 1,
+        "q": "Quina és la professió de Tenma?",
+        "answer": "Neurocirurgià",
+        "wrong": [
+          "Periodista",
+          "Advocat",
+          "Arquitecte"
+        ],
+        "explanation": "La seva feina en un hospital és el punt de partida de la trama."
+      },
+      {
+        "id": "monster-3",
+        "level": 1,
+        "q": "Quin és el cognom de Johan?",
+        "answer": "Liebert",
+        "wrong": [
+          "Fortner",
+          "Heinemann",
+          "Grimmer"
+        ],
+        "explanation": "Johan és conegut com Johan Liebert."
+      },
+      {
+        "id": "monster-4",
+        "level": 1,
+        "q": "Com es diu la germana bessona de Johan?",
+        "answer": "Nina",
+        "wrong": [
+          "Eva",
+          "Lotte",
+          "Margot"
+        ],
+        "explanation": "Nina és una figura central en la història familiar de Johan."
+      },
+      {
+        "id": "monster-5",
+        "level": 1,
+        "q": "En quin país treballa Tenma al principi de la sèrie?",
+        "answer": "Alemanya",
+        "wrong": [
+          "Japó",
+          "França",
+          "Itàlia"
+        ],
+        "explanation": "Tenma exerceix la medicina a Alemanya."
+      },
+      {
+        "id": "monster-6",
+        "level": 2,
+        "q": "Quin inspector investiga el cas durant gran part de la sèrie?",
+        "answer": "Heinrich Lunge",
+        "wrong": [
+          "Wolfgang Grimmer",
+          "Rudi Gillen",
+          "Karl Neumann"
+        ],
+        "explanation": "Lunge és un investigador de la policia criminal alemanya."
+      },
+      {
+        "id": "monster-7",
+        "level": 2,
+        "q": "Com es diu el nen que acompanya Tenma?",
+        "answer": "Dieter",
+        "wrong": [
+          "Karl",
+          "Martin",
+          "Roberto"
+        ],
+        "explanation": "Dieter comparteix part del viatge amb Tenma."
+      },
+      {
+        "id": "monster-8",
+        "level": 2,
+        "q": "Quina és la professió de Wolfgang Grimmer durant el seu viatge?",
+        "answer": "Periodista",
+        "wrong": [
+          "Metge",
+          "Professor",
+          "Músic"
+        ],
+        "explanation": "Grimmer investiga històries relacionades amb el passat."
+      },
+      {
+        "id": "monster-9",
+        "level": 2,
+        "q": "Com es diu l'antiga promesa de Tenma?",
+        "answer": "Eva Heinemann",
+        "wrong": [
+          "Nina Fortner",
+          "Lotte Frank",
+          "Margot Langer"
+        ],
+        "explanation": "Eva és la filla del director de l'hospital."
+      },
+      {
+        "id": "monster-10",
+        "level": 2,
+        "q": "En quina ciutat treballa Tenma a l'inici?",
+        "answer": "Düsseldorf",
+        "wrong": [
+          "Munic",
+          "Praga",
+          "Berlín"
+        ],
+        "explanation": "L'hospital inicial es troba a Düsseldorf."
+      },
+      {
+        "id": "monster-11",
+        "level": 3,
+        "q": "Quin cognom utilitza Nina en la seva vida universitària?",
+        "answer": "Fortner",
+        "wrong": [
+          "Liebert",
+          "Heinemann",
+          "Neumann"
+        ],
+        "explanation": "Nina viu sota el nom de Nina Fortner."
+      },
+      {
+        "id": "monster-12",
+        "level": 3,
+        "q": "Quina ciutat txeca esdevé un escenari important de la investigació?",
+        "answer": "Praga",
+        "wrong": [
+          "Brno",
+          "Ostrava",
+          "Pilsen"
+        ],
+        "explanation": "Praga està relacionada amb els records i orígens dels personatges."
+      },
+      {
+        "id": "monster-13",
+        "level": 3,
+        "q": "Com es diu el poble on convergeixen diversos personatges al final?",
+        "answer": "Ruhenheim",
+        "wrong": [
+          "Düsseldorf",
+          "Heidelberg",
+          "Frankfurt"
+        ],
+        "explanation": "Ruhenheim és un escenari central dels episodis finals."
+      },
+      {
+        "id": "monster-14",
+        "level": 3,
+        "q": "Quin personatge és un antic company universitari de Tenma i exerceix de psiquiatre?",
+        "answer": "Rudi Gillen",
+        "wrong": [
+          "Lunge",
+          "Grimmer",
+          "Karl Neumann"
+        ],
+        "explanation": "Gillen ajuda a comprendre diversos elements del cas."
+      },
+      {
+        "id": "monster-15",
+        "level": 3,
+        "q": "Quin és el nom de l'estudiant amic de Lotte a Munic?",
+        "answer": "Karl Neumann",
+        "wrong": [
+          "Dieter",
+          "Martin Reest",
+          "Jan Suk"
+        ],
+        "explanation": "Karl forma part de la trama universitària de Munic."
+      }
+    ]
+  },
+  {
+    "id": "baki",
+    "title": "Baki",
+    "year": 2001,
+    "genre": "Arts marcials (ficció)",
+    "color": "#c19b8b",
+    "mal": 287,
+    "scope": "Sèries principals de l'anime, incloses Baki the Grappler i Baki Hanma; preguntes de personatges no gràfiques",
+    "questions": [
+      {
+        "id": "baki-1",
+        "level": 1,
+        "q": "Com es diu el protagonista?",
+        "answer": "Baki Hanma",
+        "wrong": [
+          "Jack Hanma",
+          "Kaoru Hanayama",
+          "Doppo Orochi"
+        ],
+        "explanation": "Baki és la figura central de la franquícia."
+      },
+      {
+        "id": "baki-2",
+        "level": 1,
+        "q": "Com es diu el pare de Baki?",
+        "answer": "Yujiro Hanma",
+        "wrong": [
+          "Jack Hanma",
+          "Katsumi Orochi",
+          "Goki Shibukawa"
+        ],
+        "explanation": "Yujiro és el pare del protagonista."
+      },
+      {
+        "id": "baki-3",
+        "level": 1,
+        "q": "Quin cognom comparteixen Baki i Yujiro?",
+        "answer": "Hanma",
+        "wrong": [
+          "Orochi",
+          "Hanayama",
+          "Tokugawa"
+        ],
+        "explanation": "Tots dos pertanyen a la família Hanma."
+      },
+      {
+        "id": "baki-4",
+        "level": 1,
+        "q": "Quin personatge és el germanastre de Baki?",
+        "answer": "Jack Hanma",
+        "wrong": [
+          "Katsumi Orochi",
+          "Kaoru Hanayama",
+          "Retsu Kaioh"
+        ],
+        "explanation": "Jack forma part de la família Hanma."
+      },
+      {
+        "id": "baki-5",
+        "level": 1,
+        "q": "Com es diu la companya de Baki?",
+        "answer": "Kozue Matsumoto",
+        "wrong": [
+          "Emi Akezawa",
+          "Maria",
+          "Jane"
+        ],
+        "explanation": "Kozue és una figura important en la vida quotidiana de Baki."
+      },
+      {
+        "id": "baki-6",
+        "level": 2,
+        "q": "Quin personatge és conegut amb el sobrenom Biscuit?",
+        "answer": "Oliva",
+        "wrong": [
+          "Hanayama",
+          "Shibukawa",
+          "Tokugawa"
+        ],
+        "explanation": "Biscuit Oliva és un dels personatges recurrents."
+      },
+      {
+        "id": "baki-7",
+        "level": 2,
+        "q": "Quin personatge organitza esdeveniments a l'arena subterrània?",
+        "answer": "Mitsunari Tokugawa",
+        "wrong": [
+          "Doppo Orochi",
+          "Katsumi Orochi",
+          "Yujiro Hanma"
+        ],
+        "explanation": "Tokugawa és el promotor i propietari de l'arena."
+      },
+      {
+        "id": "baki-8",
+        "level": 2,
+        "q": "Quin és el cognom de Doppo?",
+        "answer": "Orochi",
+        "wrong": [
+          "Hanma",
+          "Shibukawa",
+          "Hanayama"
+        ],
+        "explanation": "Doppo és membre de la família Orochi."
+      },
+      {
+        "id": "baki-9",
+        "level": 2,
+        "q": "Quin personatge de la sèrie prové d'una època prehistòrica?",
+        "answer": "Pickle",
+        "wrong": [
+          "Oliva",
+          "Jack",
+          "Gaia"
+        ],
+        "explanation": "Pickle és presentat com un personatge procedent de la prehistòria."
+      },
+      {
+        "id": "baki-10",
+        "level": 2,
+        "q": "Quin és el nom de pila de Hanayama?",
+        "answer": "Kaoru",
+        "wrong": [
+          "Katsumi",
+          "Mitsunari",
+          "Goki"
+        ],
+        "explanation": "El seu nom complet és Kaoru Hanayama."
+      },
+      {
+        "id": "baki-11",
+        "level": 3,
+        "q": "Quin és el nom de la mare de Baki?",
+        "answer": "Emi Akezawa",
+        "wrong": [
+          "Kozue Matsumoto",
+          "Maria",
+          "Jane"
+        ],
+        "explanation": "Emi és una figura del passat familiar del protagonista."
+      },
+      {
+        "id": "baki-12",
+        "level": 3,
+        "q": "Com es diu el fill adoptiu de Doppo Orochi?",
+        "answer": "Katsumi",
+        "wrong": [
+          "Kaoru",
+          "Jack",
+          "Retsu"
+        ],
+        "explanation": "Katsumi és el fill adoptiu de Doppo."
+      },
+      {
+        "id": "baki-13",
+        "level": 3,
+        "q": "Quin nom de pila té el personatge conegut com Shibukawa?",
+        "answer": "Goki",
+        "wrong": [
+          "Kaoru",
+          "Mitsunari",
+          "Katsumi"
+        ],
+        "explanation": "El nom complet del personatge és Goki Shibukawa."
+      },
+      {
+        "id": "baki-14",
+        "level": 3,
+        "q": "Quin és el nom de la parella de Biscuit Oliva?",
+        "answer": "Maria",
+        "wrong": [
+          "Kozue",
+          "Emi",
+          "Jane"
+        ],
+        "explanation": "Maria és la persona que Oliva estima."
+      },
+      {
+        "id": "baki-15",
+        "level": 3,
+        "q": "Quin cognom té Mitsunari, el promotor de l'arena?",
+        "answer": "Tokugawa",
+        "wrong": [
+          "Hanma",
+          "Orochi",
+          "Kaioh"
+        ],
+        "explanation": "Mitsunari pertany a la família Tokugawa."
+      }
+    ]
+  },
+  {
+    "id": "charlotte",
+    "title": "Charlotte",
+    "year": 2015,
+    "genre": "Fantasia escolar",
+    "color": "#b8a8dc",
+    "mal": 28999,
+    "scope": "Sèrie de televisió de 2015; sense OVA",
+    "questions": [
+      {
+        "id": "charlotte-1",
+        "level": 1,
+        "q": "Com es diu el protagonista?",
+        "answer": "Yuu Otosaka",
+        "wrong": [
+          "Jōjirō Takajō",
+          "Shunsuke Otosaka",
+          "Kumagami"
+        ],
+        "explanation": "Yuu és el personatge central."
+      },
+      {
+        "id": "charlotte-2",
+        "level": 1,
+        "q": "Qui presideix el consell d'estudiants?",
+        "answer": "Nao Tomori",
+        "wrong": [
+          "Yusa Nishimori",
+          "Ayumi Otosaka",
+          "Sara Shane"
+        ],
+        "explanation": "Nao dirigeix les activitats del consell."
+      },
+      {
+        "id": "charlotte-3",
+        "level": 1,
+        "q": "Com es diu la germana petita de Yuu?",
+        "answer": "Ayumi",
+        "wrong": [
+          "Nao",
+          "Yusa",
+          "Misa"
+        ],
+        "explanation": "Ayumi forma part de la família Otosaka."
+      },
+      {
+        "id": "charlotte-4",
+        "level": 1,
+        "q": "En quina etapa de la vida apareixen els poders especials?",
+        "answer": "Adolescència",
+        "wrong": [
+          "Vellesa",
+          "Primera infància exclusivament",
+          "Edat adulta exclusivament"
+        ],
+        "explanation": "Els poders són un fenomen temporal de l'adolescència."
+      },
+      {
+        "id": "charlotte-5",
+        "level": 1,
+        "q": "Quin personatge acostuma a portar ulleres?",
+        "answer": "Jōjirō Takajō",
+        "wrong": [
+          "Yuu Otosaka",
+          "Nao Tomori",
+          "Yusa Nishimori"
+        ],
+        "explanation": "Les ulleres són un tret habitual de Jōjirō."
+      },
+      {
+        "id": "charlotte-6",
+        "level": 2,
+        "q": "Com es diu l'acadèmia on estudien els protagonistes?",
+        "answer": "Hoshinoumi",
+        "wrong": [
+          "U.A.",
+          "Ranoa",
+          "Eden"
+        ],
+        "explanation": "Hoshinoumi acull estudiants amb habilitats especials."
+      },
+      {
+        "id": "charlotte-7",
+        "level": 2,
+        "q": "Quina habilitat fictícia té Nao?",
+        "answer": "Fer-se invisible per a una persona",
+        "wrong": [
+          "Volar",
+          "Llegir el futur",
+          "Crear aigua"
+        ],
+        "explanation": "Nao pot evitar que una persona concreta la vegi."
+      },
+      {
+        "id": "charlotte-8",
+        "level": 2,
+        "q": "Quina és la professió artística de Yusa?",
+        "answer": "Cantant idol",
+        "wrong": [
+          "Pintora",
+          "Violinista",
+          "Ballarina de ballet"
+        ],
+        "explanation": "Yusa té una carrera musical."
+      },
+      {
+        "id": "charlotte-9",
+        "level": 2,
+        "q": "Com es diu el grup musical que agrada a Nao?",
+        "answer": "Zhiend",
+        "wrong": [
+          "How-Low-Hello",
+          "Girls Dead Monster",
+          "After School Tea Time"
+        ],
+        "explanation": "Zhiend té una gran importància en la història de Nao."
+      },
+      {
+        "id": "charlotte-10",
+        "level": 2,
+        "q": "Quin és el nom del germà gran de Yuu?",
+        "answer": "Shunsuke",
+        "wrong": [
+          "Jōjirō",
+          "Kumagami",
+          "Kazuki"
+        ],
+        "explanation": "Shunsuke és un membre de la família Otosaka."
+      },
+      {
+        "id": "charlotte-11",
+        "level": 3,
+        "q": "Com es diu la germana gran de Yusa?",
+        "answer": "Misa",
+        "wrong": [
+          "Nao",
+          "Ayumi",
+          "Sara"
+        ],
+        "explanation": "Misa apareix vinculada a l'habilitat sobrenatural de Yusa."
+      },
+      {
+        "id": "charlotte-12",
+        "level": 3,
+        "q": "Quina cantant és la vocalista de Zhiend?",
+        "answer": "Sara Shane",
+        "wrong": [
+          "Yusa Nishimori",
+          "Nao Tomori",
+          "Misa Kurobane"
+        ],
+        "explanation": "Sara és una figura rellevant de l'arc musical."
+      },
+      {
+        "id": "charlotte-13",
+        "level": 3,
+        "q": "Quina habilitat fictícia té Shunsuke?",
+        "answer": "Viatjar en el temps",
+        "wrong": [
+          "Fer-se invisible",
+          "Canviar de mida",
+          "Controlar el clima"
+        ],
+        "explanation": "El seu poder permet modificar esdeveniments de la història."
+      },
+      {
+        "id": "charlotte-14",
+        "level": 3,
+        "q": "Quin és el nom del grup idol de Yusa?",
+        "answer": "How-Low-Hello",
+        "wrong": [
+          "Zhiend",
+          "Girls Dead Monster",
+          "Roselia"
+        ],
+        "explanation": "Yusa participa en aquest grup musical."
+      },
+      {
+        "id": "charlotte-15",
+        "level": 3,
+        "q": "Quin fenomen astronòmic dona nom a la sèrie?",
+        "answer": "Un cometa",
+        "wrong": [
+          "Un eclipsi lunar",
+          "Una supernova",
+          "Una aurora"
+        ],
+        "explanation": "Charlotte és el nom del cometa relacionat amb l'origen dels poders."
+      }
+    ]
+  },
+  {
+    "id": "pluto",
+    "title": "Pluto",
+    "year": 2023,
+    "genre": "Ciència-ficció i misteri",
+    "color": "#a3c6d6",
+    "mal": 35737,
+    "scope": "Adaptació animada de 2023; preguntes no gràfiques",
+    "questions": [
+      {
+        "id": "pluto-1",
+        "level": 1,
+        "q": "Com es diu el detectiu protagonista?",
+        "answer": "Gesicht",
+        "wrong": [
+          "Atom",
+          "Epsilon",
+          "Brando"
+        ],
+        "explanation": "Gesicht investiga el misteri central."
+      },
+      {
+        "id": "pluto-2",
+        "level": 1,
+        "q": "Quin personatge és un nen robot d'aspecte humà?",
+        "answer": "Atom",
+        "wrong": [
+          "Hercules",
+          "Mont Blanc",
+          "Duncan"
+        ],
+        "explanation": "Atom és un robot avançat amb aparença infantil."
+      },
+      {
+        "id": "pluto-3",
+        "level": 1,
+        "q": "Com es diu la germana d'Atom?",
+        "answer": "Uran",
+        "wrong": [
+          "Helena",
+          "Misa",
+          "Nina"
+        ],
+        "explanation": "Uran és la germana robot d'Atom."
+      },
+      {
+        "id": "pluto-4",
+        "level": 1,
+        "q": "Quina és la professió de Gesicht?",
+        "answer": "Detectiu",
+        "wrong": [
+          "Compositor",
+          "Professor de música",
+          "Astronauta"
+        ],
+        "explanation": "Gesicht treballa investigant casos."
+      },
+      {
+        "id": "pluto-5",
+        "level": 1,
+        "q": "Quina organització policial emplea Gesicht?",
+        "answer": "Europol",
+        "wrong": [
+          "Interpol",
+          "FBI",
+          "Policia de Tòquio"
+        ],
+        "explanation": "Gesicht forma part de la policia europea de l'univers fictici."
+      },
+      {
+        "id": "pluto-6",
+        "level": 2,
+        "q": "Com es diu la parella de Gesicht?",
+        "answer": "Helena",
+        "wrong": [
+          "Uran",
+          "Lotte",
+          "Eva"
+        ],
+        "explanation": "Helena comparteix la vida quotidiana amb Gesicht."
+      },
+      {
+        "id": "pluto-7",
+        "level": 2,
+        "q": "Quin robot té una afició especial per la música i ajuda un compositor?",
+        "answer": "North No. 2",
+        "wrong": [
+          "Epsilon",
+          "Brando",
+          "Hercules"
+        ],
+        "explanation": "North No. 2 treballa a casa d'un músic."
+      },
+      {
+        "id": "pluto-8",
+        "level": 2,
+        "q": "Quin personatge és un compositor que viu en una mansió?",
+        "answer": "Paul Duncan",
+        "wrong": [
+          "Professor Ochanomizu",
+          "Doctor Tenma",
+          "Gesicht"
+        ],
+        "explanation": "Duncan és el músic que coneix North No. 2."
+      },
+      {
+        "id": "pluto-9",
+        "level": 2,
+        "q": "Quin robot està associat amb una família nombrosa a Turquia?",
+        "answer": "Brando",
+        "wrong": [
+          "Hercules",
+          "Epsilon",
+          "Atom"
+        ],
+        "explanation": "Brando té una família que és central en el seu arc."
+      },
+      {
+        "id": "pluto-10",
+        "level": 2,
+        "q": "Quin robot dedica gran part del seu temps a cuidar infants?",
+        "answer": "Epsilon",
+        "wrong": [
+          "Mont Blanc",
+          "North No. 2",
+          "Hercules"
+        ],
+        "explanation": "Epsilon és caracteritzat per la seva vocació de cura."
+      },
+      {
+        "id": "pluto-11",
+        "level": 3,
+        "q": "Quin científic és una figura de referència i protecció per a Atom?",
+        "answer": "Professor Ochanomizu",
+        "wrong": [
+          "Paul Duncan",
+          "Abullah",
+          "Gesicht"
+        ],
+        "explanation": "Ochanomizu és una figura científica vinculada a Atom."
+      },
+      {
+        "id": "pluto-12",
+        "level": 3,
+        "q": "Quin robot és conegut per la seva relació amb els boscos i muntanyes de Suïssa?",
+        "answer": "Mont Blanc",
+        "wrong": [
+          "Brando",
+          "Epsilon",
+          "Hercules"
+        ],
+        "explanation": "Mont Blanc està associat a la natura i a tasques de protecció."
+      },
+      {
+        "id": "pluto-13",
+        "level": 3,
+        "q": "Quin és el nom del robot reclòs que Gesicht consulta?",
+        "answer": "Brau 1589",
+        "wrong": [
+          "North No. 2",
+          "Atom",
+          "Pluto"
+        ],
+        "explanation": "Brau 1589 és una figura que Gesicht visita durant la investigació."
+      },
+      {
+        "id": "pluto-14",
+        "level": 3,
+        "q": "Quin és el nom del robot amic i rival de Brando?",
+        "answer": "Hercules",
+        "wrong": [
+          "Atom",
+          "Gesicht",
+          "North No. 2"
+        ],
+        "explanation": "Hercules comparteix part del passat de Brando."
+      },
+      {
+        "id": "pluto-15",
+        "level": 3,
+        "q": "Quin tipus d'energia utilitza Epsilon principalment?",
+        "answer": "Solar",
+        "wrong": [
+          "Geotèrmica",
+          "Hidràulica",
+          "Eòlica"
+        ],
+        "explanation": "Epsilon obté energia de la llum solar en la ficció."
+      }
+    ]
+  },
+  {
+    "id": "fma",
+    "title": "Fullmetal Alchemist",
+    "year": 2003,
+    "genre": "Fantasia i misteri",
+    "color": "#d0b183",
+    "mal": 5114,
+    "scope": "Fullmetal Alchemist (2003) i Brotherhood (2009), sense pel·lícules; adaptació indicada quan cal",
+    "questions": [
+      {
+        "id": "fma-1",
+        "level": 1,
+        "q": "Com es diu el germà gran dels Elric?",
+        "answer": "Edward",
+        "wrong": [
+          "Alphonse",
+          "Roy",
+          "Alex"
+        ],
+        "explanation": "Edward és un dels dos protagonistes."
+      },
+      {
+        "id": "fma-2",
+        "level": 1,
+        "q": "Com es diu el germà petit d'Edward?",
+        "answer": "Alphonse",
+        "wrong": [
+          "Roy",
+          "Maes",
+          "Ling"
+        ],
+        "explanation": "Alphonse acompanya Edward durant el viatge."
+      },
+      {
+        "id": "fma-3",
+        "level": 1,
+        "q": "Quina disciplina fictícia estudien els germans?",
+        "answer": "Alquímia",
+        "wrong": [
+          "Astronomia",
+          "Botànica",
+          "Geologia"
+        ],
+        "explanation": "L'alquímia és el sistema fantàstic central de la sèrie."
+      },
+      {
+        "id": "fma-4",
+        "level": 1,
+        "q": "Qui és l'amiga d'infància dels germans Elric?",
+        "answer": "Winry Rockbell",
+        "wrong": [
+          "Riza Hawkeye",
+          "Olivier Armstrong",
+          "May Chang"
+        ],
+        "explanation": "Winry coneix els germans des de petits."
+      },
+      {
+        "id": "fma-5",
+        "level": 1,
+        "q": "Quin és el nom del coronel Mustang?",
+        "answer": "Roy",
+        "wrong": [
+          "Maes",
+          "Alex",
+          "Jean"
+        ],
+        "explanation": "Roy Mustang és una figura recurrent."
+      },
+      {
+        "id": "fma-6",
+        "level": 2,
+        "q": "Com es diu el país on transcorre la major part de la història?",
+        "answer": "Amestris",
+        "wrong": [
+          "Xing",
+          "Drachma",
+          "Creta"
+        ],
+        "explanation": "Amestris és el país central de les dues adaptacions."
+      },
+      {
+        "id": "fma-7",
+        "level": 2,
+        "q": "Quin és el nom de la mestra dels germans Elric?",
+        "answer": "Izumi Curtis",
+        "wrong": [
+          "Riza Hawkeye",
+          "Pinako Rockbell",
+          "Olivier Armstrong"
+        ],
+        "explanation": "Izumi guia la formació dels dos germans."
+      },
+      {
+        "id": "fma-8",
+        "level": 2,
+        "q": "Com es diu l'àvia de Winry?",
+        "answer": "Pinako",
+        "wrong": [
+          "Trisha",
+          "Izumi",
+          "Gracia"
+        ],
+        "explanation": "Pinako viu amb Winry i treballa al taller familiar."
+      },
+      {
+        "id": "fma-9",
+        "level": 2,
+        "q": "Quina és l'especialitat professional de Winry?",
+        "answer": "Mecànica d'automail",
+        "wrong": [
+          "Metgessa",
+          "Periodista",
+          "Professora de música"
+        ],
+        "explanation": "Winry fabrica i manté pròtesis mecàniques fictícies."
+      },
+      {
+        "id": "fma-10",
+        "level": 2,
+        "q": "Quin és el cognom de Maes, amic de Roy?",
+        "answer": "Hughes",
+        "wrong": [
+          "Hawkeye",
+          "Armstrong",
+          "Elric"
+        ],
+        "explanation": "Maes Hughes i Roy Mustang són amics."
+      },
+      {
+        "id": "fma-11",
+        "level": 3,
+        "q": "Com es diu la mare dels germans Elric?",
+        "answer": "Trisha",
+        "wrong": [
+          "Izumi",
+          "Gracia",
+          "Pinako"
+        ],
+        "explanation": "Trisha Elric és una figura essencial del seu passat."
+      },
+      {
+        "id": "fma-12",
+        "level": 3,
+        "q": "A Brotherhood, de quin país prové Ling Yao?",
+        "answer": "Xing",
+        "wrong": [
+          "Amestris",
+          "Drachma",
+          "Creta"
+        ],
+        "explanation": "Ling és un príncep de Xing."
+      },
+      {
+        "id": "fma-13",
+        "level": 3,
+        "q": "A Brotherhood, com es diu la germana gran d'Alex Louis Armstrong?",
+        "answer": "Olivier",
+        "wrong": [
+          "Riza",
+          "Winry",
+          "May"
+        ],
+        "explanation": "Olivier és membre de la família Armstrong."
+      },
+      {
+        "id": "fma-14",
+        "level": 3,
+        "q": "A Brotherhood, quin nom té la petita panda que acompanya May Chang?",
+        "answer": "Xiao Mei",
+        "wrong": [
+          "Den",
+          "Hayate",
+          "Nina"
+        ],
+        "explanation": "Xiao Mei acompanya May en el viatge."
+      },
+      {
+        "id": "fma-15",
+        "level": 3,
+        "q": "A l'adaptació de 2003, quin personatge es presenta amb el nom Dante?",
+        "answer": "Una alquimista vinculada al passat de Hohenheim",
+        "wrong": [
+          "La germana de Winry",
+          "Una estudiant de Xing",
+          "La filla de Roy"
+        ],
+        "explanation": "Dante és un personatge específic de la trama de 2003."
+      }
+    ]
   }
 ];
