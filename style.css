@@ -57,3 +57,6 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;bac
 .memory-card{height:155px;aspect-ratio:auto}.memory-art .anime-image{object-fit:contain;object-position:center}
 @media(max-width:1050px){.memory-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:720px){:root{--card-art-height:146px;--quiz-art-height:138px;--mode-art-height:94px}.hero-inner{padding:21px 16px 76px}.memory-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:520px}.memory-card{height:126px}.anime-card .anime-info h3{min-height:34px}}
+
+/* Hide unavailable question images; no abstract artwork in quiz screens. */
+.question-visual[hidden],.arcade-banner[hidden]{display:none!important}.arcade-visual:has(>.arcade-banner[hidden]){display:none}.anime-art,.hero-tile,.mode-art,.slot-art,.memory-art{background-image:none!important;position:relative}.question-visual{background-image:none!important}.art-title{font-size:clamp(12px,1.5vw,24px)}.question-panel,.arcade-game-layout,.quiz-layout{min-width:0}.answer{min-width:0;overflow-wrap:anywhere}

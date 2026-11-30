@@ -1673,14 +1673,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "pokemon-10",
         "level": 2,
-        "q": "Quin gimnàs dirigeix Brock al principi?",
+        "q": "Qui és el rival d'Ash al principi de la sèrie?",
         "answer": "Gary Oak",
         "wrong": [
           "Paul",
           "Trip",
           "Barry"
         ],
-        "explanation": "Tots dos comencen el viatge des del mateix poble."
+        "explanation": "Gary i Ash comencen el viatge com a entrenadors des del Poble Paleta."
       },
       {
         "id": "pokemon-11",

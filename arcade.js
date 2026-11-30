@@ -31,7 +31,7 @@ function saveRecords(){try{localStorage.setItem(SAVE,JSON.stringify(records))}ca
 let mode=null,round=null,mem=null,epoch=0;
 function stopArcade(){epoch++;window.WhiteRoomSounds?.stop();round=null;mem=null}
 function recordLabel(key){const r=records[key];return !r?"Sense rècord":key==="memory"?r.best+" intents":r.best+"/"+MODES[key].count+" encerts"}
-function soundReady(){return new Set(BANK.flatMap(a=>a.questions.filter(q=>window.WhiteRoomSounds?.eligible(q)).map(q=>q.audioFile))).size>=MODES.sound.count}
+function soundReady(){return false; /* Sound Lab disabled until playable authorized clips are verified. */ return new Set(BANK.flatMap(a=>a.questions.filter(q=>window.WhiteRoomSounds?.eligible(q)).map(q=>q.audioFile))).size>=MODES.sound.count}
 function cards(root){root.replaceChildren();for(const [id,m] of Object.entries(MODES)){const a=BANK.find(a=>a.id===m.image),card=element("button","mode-card");card.type="button";card.style.setProperty("--mode",m.color);card.append(artwork(a,"mode-art"));const body=element("div","mode-copy");body.append(element("span","mode-icon",m.icon),element("span","eyebrow",m.subtitle),element("h3","",m.name),element("p","",m.description));const foot=element("div","mode-foot");const locked=id==="sound"&&!soundReady();foot.append(element("small","",locked?"Pendent d’àudios autoritzats":recordLabel(id)),element("strong","",locked?"En preparació":"Juga →"));card.disabled=locked;body.append(foot);card.append(body);card.onclick=()=>start(id);root.append(card)}}
 function refresh(){cards($("homeModes"));cards($("arcadeModes"))}
 function nav(id){changeView(id);$("navHome").classList.toggle("active",false);$("navStats").classList.toggle("active",false);$("navArcade").classList.toggle("active",true)}
@@ -45,7 +45,7 @@ function makeRound(id){
   return unique.slice(0,MODES.sound.count).map(q=>({...q,options:randomChoices(q.answer,q.wrong)}));
  }
  if(id==="mystery")return shuffle(BANK.filter(a=>clues[a.id])).slice(0,8).map(a=>{const wrong=shuffle(BANK.filter(x=>x.id!==a.id)).slice(0,3).map(x=>x.title);return {animeId:a.id,q:"De quin anime es tracta?",clues:clues[a.id],answer:a.title,options:randomChoices(a.title,wrong),explanation:clues[a.id].join(" ")}});
- if(id==="mix")return shuffle(BANK).slice(0,10).map(a=>{const q=shuffle(a.questions.filter(q=>!q.audioFile))[0];return {...q,animeId:a.id,options:randomChoices(q.answer,q.wrong)}});
+ if(id==="mix")return shuffle(BANK).slice(0,10).map(a=>{const q=shuffle(a.questions.filter(playableText))[0];return {...q,animeId:a.id,options:randomChoices(q.answer,q.wrong)}});
  return [];
 }
 function start(id){
@@ -60,7 +60,7 @@ function render(){
  $("arcadeProgress").style.width=(round.answers.length/round.questions.length*100)+"%";$("arcadeKind").textContent=round.id==="sound"?"PISTA SONORA":round.id==="mystery"?"IDENTITAT OCULTA":a.title+" · "+LEVEL_NAMES[q.level];$("arcadeQuestion").textContent=q.q;$("arcadeTarget").textContent=m.target+" de "+m.count+" encerts";
  const visual=$("arcadeVisual");visual.replaceChildren();
  if(round.id==="mystery"){const clueBox=element("div","mystery-clues");q.clues.forEach((s,i)=>{const line=element("div","mystery-clue");line.append(element("span","","0"+(i+1)),element("strong","",s));clueBox.append(line)});visual.append(clueBox)}
- else{visual.append(artwork(a,"arcade-banner"));visual.append(element("span","arcade-banner-label",a.title))}
+ else{visual.append(artwork(a,"arcade-banner",q))}
  $("arcadeSound").classList.toggle("hidden",round.id!=="sound");$("arcadeSoundHint").textContent=q.soundDescription||"Pista no disponible."; $("arcadeSoundHint").classList.add("hidden");$("arcadeAudioStatus").textContent="";$("arcadeHint").textContent="Pista alternativa";$("arcadeListen").disabled=!window.WhiteRoomSounds?.available();
  const root=$("arcadeAnswers");root.replaceChildren();
  q.options.forEach((v,i)=>{const btn=element("button","answer");btn.type="button";btn.append(element("span","answer-letter","ABCD"[i]),element("span","",v));btn.disabled=!!answer;if(answer===v)btn.classList.add("selected-answer");btn.onclick=()=>{if(!round||round.answers[round.index])return;round.answers[round.index]=v;render()};root.append(btn)});
