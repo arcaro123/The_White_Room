@@ -317,7 +317,7 @@ header{background:#101116ef;border-bottom-color:#ffffff12}.wrap{max-width:1600px
   </section>
 
   <footer>
-    THE WHITE ROOM · Metadades de Jikan / MyAnimeList i Kitsu. Catàleg local de reserva. Classificacions G, PG i PG-13. Aquesta web no allotja capítols. La disponibilitat del doblatge, la temporada concreta i els anuncis depenen de cada plataforma externa.
+    THE WHITE ROOM · Metadades de Jikan / MyAnimeList i Kitsu. Índex propi de metadades i catàleg de reserva. Classificacions G, PG i PG-13. Aquesta web no allotja capítols. La disponibilitat del doblatge, la temporada concreta i els anuncis depenen de cada plataforma externa.
   </footer>
 </main>
 
@@ -358,7 +358,7 @@ const familyGroups=[[263,5258,19647],[35507,51096,51179],[20,1735]];
 const normTitle=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const aliases={'shingueki':'shingeki no kyojin','shingeki':'shingeki no kyojin','ippo':'hajime no ippo','espiritu de lucha':'hajime no ippo','youkoso jitsuryoku':'classroom of the elite'};
 function canonicalQuery(x){const n=normTitle(x);return aliases[n]||n}
-function titlesOf(a){return [a.title,a.title_english,a.title_japanese,...(a.aliases||[]),...(a.titles||[]).map(t=>t.title)].filter(Boolean).map(normTitle)}
+function titlesOf(a){return [a.title,a.title_english,a.title_japanese,...(a.aliases||[]),...(a.title_synonyms||[]),...(a.titles||[]).map(t=>t.title)].filter(Boolean).map(normTitle)}
 function relevance(a,term){
   const q=canonicalQuery(term);if(!q)return 1;
   let rank=0;
@@ -377,7 +377,7 @@ function mergeResults(arr,term){
     if(term&&relevance(a,term)<=0)continue;
     const k=normTitle(animeName(a))+'|'+(a.year||'');
     const old=map.get(k);
-    if(!old||old.offline&&!a.offline||old.kitsu_id&&!a.kitsu_id)map.set(k,a);
+    if(!old||old.offline&&!a.offline||old.indexed&&!a.indexed&&!a.kitsu_id||old.kitsu_id&&!a.kitsu_id)map.set(k,a);
   }
   return [...map.values()].sort((a,b)=>term?relevance(b,term)-relevance(a,term)||(a.year||9999)-(b.year||9999):0);
 }
@@ -481,6 +481,23 @@ function renderCards(){
     root.append(card);
   }
 }
+let indexPromise=null;
+function loadStaticIndex(){
+  if(!indexPromise)indexPromise=(async()=>{
+    for(const url of ['data/anime-index.json','https://raw.githubusercontent.com/arcaro123/The_White_Room/main/data/anime-index.json']){
+      try{const data=await requestJSON(url,12000);if(data.schema!==1||!Array.isArray(data.data)||!data.data.length)continue;return data.data.filter(safeAnime)}catch{}
+    }
+    return [];
+  })().then(rows=>{if(!rows.length)indexPromise=null;return rows});
+  return indexPromise;
+}
+async function indexCatalog(page,term,genre){
+  const all=await loadStaticIndex();
+  if(!all.length)throw Error('Índex encara no disponible');
+  const matched=all.filter(a=>(!term||relevance(a,term)>0)&&(!genre||a.genres.some(g=>String(g.mal_id)===genre)));
+  matched.sort((a,b)=>(term?relevance(b,term)-relevance(a,term):0)||(b.members||0)-(a.members||0));
+  return {data:matched.slice((page-1)*24,page*24),pagination:{has_next_page:matched.length>page*24},indexCount:all.length};
+}
 async function loadCatalog(reset=true){
   const token=++state.searchToken;
   if(reset){state.page=1;state.items=mergeResults(offlineSearch(),state.term);if(state.items.length)renderCards();else renderSkeleton();}
@@ -492,7 +509,7 @@ async function loadCatalog(reset=true){
   else {params.set('order_by','members');params.set('sort','desc');}
   if(genre)params.set('genres',genre);
   const local=offlineSearch();
-  const results=await Promise.allSettled([requestJSON(API+'/anime?'+params),kitsuCatalog(page,term,genre)]);
+  const results=await Promise.allSettled([requestJSON(API+'/anime?'+params,10000),kitsuCatalog(page,term,genre),indexCatalog(page,term,genre)]);
   if(token!==state.searchToken)return;
   const valid=results.filter(x=>x.status==='fulfilled').map(x=>x.value);
   const next=valid.flatMap(x=>x.data||[]);
@@ -504,8 +521,8 @@ async function loadCatalog(reset=true){
     const restricted=/^(vinland saga|attack on titan|shingeki no kyojin)( |$)/.test(canonicalQuery(term));
     setStatus(restricted?'La sèrie principal té una classificació superior a la del catàleg. No es mostren coincidències irrellevants.':valid.length?'No hi ha coincidències aptes amb aquest títol.':'Les fonts en línia no estan disponibles. Prova més tard.',!valid.length);
   }else{
-    const names=results.map((x,i)=>x.status==='fulfilled'?['Jikan','Kitsu'][i]:null).filter(Boolean);
-    setStatus(names.length?'Fonts: '+names.join(' + ')+(local.length?' · reserva local':''):'Catàleg de reserva · connexió no disponible',!names.length);
+    const names=results.map((x,i)=>x.status==='fulfilled'?['Jikan','Kitsu','Índex propi'][i]:null).filter(Boolean);
+    const indexed=valid.find(x=>x.indexCount);setStatus(names.length?'Fonts: '+names.join(' + ')+(indexed?' · '+indexed.indexCount.toLocaleString('ca')+' títols indexats':''):'Catàleg de reserva · connexió no disponible',!names.length);
   }
 }
 function setMode(mode){
