@@ -18,20 +18,11 @@ function element(tag,cls,text){const n=document.createElement(tag);if(cls)n.clas
 
 function validRun(r){return !!r&&Array.isArray(r.parts)&&r.parts.length===2&&new Set(r.parts.map(p=>p.animeId)).size===2&&Number.isInteger(r.partIndex)&&r.partIndex>=0&&r.partIndex<2&&r.parts.every(p=>BANK.some(a=>a.id===p.animeId)&&LEVELS[p.level]&&Array.isArray(p.questions)&&p.questions.length===LEVELS[p.level].count&&Array.isArray(p.answers)&&p.answers.length<=p.questions.length&&Number.isInteger(p.index)&&p.index>=0&&p.index<p.questions.length)}
 function migrateLegacySound(){
-  if(!validRun(profile.active))return;
-  let changed=false;
-  for(const p of profile.active.parts){
-    const a=BANK.find(x=>x.id===p.animeId);
-    p.questions=p.questions.map((q,i)=>{
-      if(!q.audio)return q;
-      changed=true;
-      if(p.answers[i]){const {audio,...rest}=q;return {...rest,q:audio}}
-      const next=a.questions.find(x=>x.id===q.id&&x.sound);
-      if(next)return {...next,options:shuffle([next.answer,...next.wrong])};
-      const {audio,...rest}=q;return {...rest,q:audio};
-    });
-  }
-  if(changed)persist();
+ if(!validRun(profile.active))return;let changed=false;
+ for(const p of profile.active.parts){
+ const a=BANK.find(x=>x.id===p.animeId);
+ p.questions=p.questions.map(q=>{if(!q.audio&&!q.sound)return q;const next=a.questions.find(x=>x.id===q.id);if(!next)return q;changed=true;return {...next,options:q.options};});
+ }if(changed)persist();
 }
 migrateLegacySound();
 let currentDay=dateKey(),selection=[],run=null,lastRun=null;
@@ -72,12 +63,12 @@ function renderHome(){currentDay=dateKey();updateHeader();renderHeroArt();const 
 function renderSetup(){const root=$("setupCards");root.replaceChildren();dailySelection(currentDay).forEach((a,i)=>{const {card,info}=makeCard(a,i),entry=selection.find(x=>x.animeId===a.id);card.classList.toggle("chosen",!!entry);const choose=element("button","button "+(entry?"primary":"secondary"),entry?"✓ Seleccionat":"Selecciona");choose.type="button";choose.disabled=!entry&&selection.length===2;choose.onclick=()=>{if(entry)selection=selection.filter(x=>x.animeId!==a.id);else if(selection.length<2)selection.push({animeId:a.id,level:"normal"});renderSetup()};info.append(choose);if(entry){const label=element("label","level-label","Dificultat");const select=element("select","level-select");for(const [id,l] of Object.entries(LEVELS)){const opt=element("option","",l.name+" · "+l.count+" preguntes");opt.value=id;select.append(opt)}select.value=entry.level;select.onchange=()=>{entry.level=select.value;updateSetup()};label.append(select);info.append(label)}root.append(card)});updateSetup()}
 function updateSetup(){const slots=$("selectionSlots");slots.replaceChildren();for(let i=0;i<2;i++){const s=selection[i],slot=element("div","selection-slot");slot.append(element("span","slot-number","0"+(i+1)));if(s){const a=BANK.find(x=>x.id===s.animeId);slot.append(artwork(a,"slot-art"));const label=element("div","slot-copy");label.append(element("strong","",a.title),element("small","",LEVELS[s.level].name+" · "+LEVELS[s.level].count+" preguntes"));slot.append(label)}else slot.append(element("strong","muted","Escull un anime"));slots.append(slot)}$("selectionCount").textContent=selection.length+"/2 seleccionats";$("setupSummary").textContent=selection.map(s=>BANK.find(a=>a.id===s.animeId).title+" · "+LEVELS[s.level].name).join(" / ");$("startDaily").disabled=selection.length!==2}
 function openSetup(){currentDay=dateKey();if(validRun(profile.active)&&!profile.dailyRuns[profile.active.day]){run=profile.active;changeView("quiz");renderQuestion();return}if(profile.dailyRuns[currentDay]){renderHome();return}selection=[];renderSetup();changeView("setup")}
-function drawDaily(a,level){const seen=profile.seen[a.id]||[];const qs=drawQuestions(a,level,seen);const candidates=a.questions.filter(q=>q.sound||q.audioFile);if(candidates.length&&!qs.some(q=>q.sound||q.audioFile)){const q=shuffle(candidates)[0],idx=qs.findIndex(x=>x.level===q.level);if(idx>=0)qs[idx]={...q,options:shuffle([q.answer,...q.wrong])}}return shuffle(qs)}
+function drawDaily(a,level){const seen=profile.seen[a.id]||[];const qs=drawQuestions(a,level,seen);const candidates=a.questions.filter(q=>window.WhiteRoomSounds?.eligible(q));if(candidates.length&&!qs.some(q=>q.audioFile)){const q=shuffle(candidates)[0],idx=qs.findIndex(x=>x.level===q.level);if(idx>=0)qs[idx]={...q,options:shuffle([q.answer,...q.wrong])}}return shuffle(qs)}
 function startDaily(){const today=dateKey();if(today!==currentDay){renderHome();changeView("home");return}if(profile.dailyRuns[today]||validRun(profile.active)||selection.length!==2||new Set(selection.map(s=>s.animeId)).size!==2)return;const allowed=new Set(dailySelection(today).map(a=>a.id));if(selection.some(x=>!allowed.has(x.animeId)||!LEVELS[x.level]))return;run={day:today,partIndex:0,parts:selection.map(s=>{const a=BANK.find(a=>a.id===s.animeId);return {...s,index:0,answers:[],questions:drawDaily(a,s.level)}})};profile.active=run;persist();changeView("quiz");renderQuestion()}
 function currentPart(){return run?.parts[run.partIndex]}
 function stopAudio(){window.WhiteRoomSounds?.stop();const player=$("audioPlayer");if(player){player.pause();player.removeAttribute("src");player.load()}}
 function renderQuestion(){const p=currentPart();if(!p)return;stopAudio();const a=BANK.find(x=>x.id===p.animeId),l=LEVELS[p.level],q=p.questions[p.index],answer=p.answers[p.index];const total=run.parts.reduce((n,x)=>n+x.questions.length,0),answered=run.parts.reduce((n,x)=>n+x.answers.length,0);
-$("quizAnime").textContent=a.title;$("quizMode").textContent="QÜESTIONARI "+(run.partIndex+1)+"/2 · "+l.name;$("questionNumber").textContent="PREGUNTA "+String(p.index+1).padStart(2,"0")+" / "+String(l.count).padStart(2,"0");$("liveCorrect").textContent=answered+"/"+total+" respostes registrades";$("progressBar").style.width=(answered/total*100)+"%";$("questionLevel").textContent=q.sound||q.audioFile?"REPTE SONOR":LEVEL_NAMES[q.level];$("questionText").textContent=q.q;$("targetText").textContent=l.min+" de "+l.count+" encerts";questionArtwork(a);$("audioPanel").classList.toggle("hidden",!(q.sound||q.audioFile));$("audioTranscript").textContent=q.soundDescription||"Pista sonora sense transcripció.";$("audioTranscript").classList.add("hidden");$("playAudio").disabled=!(q.audioFile||window.WhiteRoomSounds?.available());$("playAudio").textContent="▶ Escoltar el so";$("audioStatus").textContent="";$("showTranscript").textContent="Pista alternativa";
+$("quizAnime").textContent=a.title;$("quizMode").textContent="QÜESTIONARI "+(run.partIndex+1)+"/2 · "+l.name;$("questionNumber").textContent="PREGUNTA "+String(p.index+1).padStart(2,"0")+" / "+String(l.count).padStart(2,"0");$("liveCorrect").textContent=answered+"/"+total+" respostes registrades";$("progressBar").style.width=(answered/total*100)+"%";$("questionLevel").textContent=q.audioFile?"REPTE SONOR":LEVEL_NAMES[q.level];$("questionText").textContent=q.q;$("targetText").textContent=l.min+" de "+l.count+" encerts";questionArtwork(a);$("audioPanel").classList.toggle("hidden",!(q.audioFile));$("audioTranscript").textContent=q.soundDescription||"Pista sonora sense transcripció.";$("audioTranscript").classList.add("hidden");$("playAudio").disabled=!(q.audioFile&&window.WhiteRoomSounds?.available());$("playAudio").textContent="▶ Escoltar el so";$("audioStatus").textContent="";$("showTranscript").textContent="Pista alternativa";
 const reward=$("quizReward");reward.replaceChildren();for(const [label,value] of [["Si superes el qüestionari","+"+l.gain+" PTS"],["Si no el superes","−"+l.loss+" PTS"]]){const r=element("div","reward-row");r.append(element("span","muted",label),element("strong","",value));reward.append(r)}
 const root=$("answerOptions");root.replaceChildren();q.options.forEach((text,i)=>{const btn=element("button","answer");btn.type="button";btn.append(element("span","answer-letter","ABCD"[i]),element("span","",text));btn.disabled=!!answer;if(answer&&answer.choice===text)btn.classList.add("selected-answer");btn.onclick=()=>chooseAnswer(text);root.append(btn)});
 $("feedback").className="muted";$("feedback").textContent=answer?"Resposta desada. El resultat es mostrarà al final.":"";$("nextQuestion").disabled=!answer;$("nextQuestion").textContent=p.index===l.count-1?(run.partIndex===0?"Segon qüestionari →":"Veure resultats →"):"Següent →";$("questionHint").textContent=answer?"Resposta confirmada.":"Selecciona una resposta.";$("questionDots").replaceChildren();for(let i=0;i<l.count;i++)$("questionDots").append(element("span","q-dot "+(p.answers[i]?"answered":i===p.index?"current":""),p.answers[i]?"•":String(i+1)))}
@@ -92,12 +83,11 @@ function showRules(){const r=$("rulesTable");r.replaceChildren();for(const l of 
 $("nextQuestion").onclick=()=>{const p=currentPart();if(!p||!p.answers[p.index])return;if(p.index<p.questions.length-1){p.index++;profile.active=run;persist();renderQuestion()}else if(run.partIndex===0){run.partIndex=1;profile.active=run;persist();renderQuestion()}else finishRun()};
 $("playAudio").onclick=async()=>{
   const p=currentPart(),q=p?.questions[p.index];
-  if(!q||!(q.sound||q.audioFile))return;
+  if(!q||!(q.audioFile))return;
   stopAudio();
   $("audioStatus").textContent="Reproduint el so…";
   try{
-    if(q.audioFile){const player=$("audioPlayer");player.src=q.audioFile;await player.play();player.onended=()=>{$("audioStatus").textContent="Pots tornar a escoltar-lo."};}
-    else await window.WhiteRoomSounds.play(q.sound,()=>{$("audioStatus").textContent="Pots tornar a escoltar-lo."});
+    await window.WhiteRoomSounds.play(q.audioFile,()=>{$("audioStatus").textContent="Pots tornar a escoltar-lo."});
   }catch{$("audioStatus").textContent="No s’ha pogut reproduir el so. Pots utilitzar la pista alternativa."}
 };
 $("showTranscript").onclick=()=>{$("audioTranscript").classList.toggle("hidden");$("showTranscript").textContent=$("audioTranscript").classList.contains("hidden")?"Pista alternativa":"Amaga la pista"};

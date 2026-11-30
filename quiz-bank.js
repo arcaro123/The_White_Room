@@ -227,16 +227,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "one-piece-audio-1",
         "level": 1,
-        "q": "Quin membre dels Barret de Palla s'associa especialment amb aquest instrument?",
+        "q": "Quin músic dels Barret de Palla toca el violí?",
         "answer": "Brook",
         "wrong": [
           "Franky",
           "Jinbe",
           "Usopp"
         ],
-        "explanation": "Brook és el músic de la tripulació i toca el violí.",
-        "sound": "violin",
-        "soundDescription": "Un instrument de corda fregada interpreta una melodia breu original."
+        "explanation": "Brook és el músic de la tripulació i toca el violí."
       },
       {
         "id": "one-piece-exp-20",
@@ -1066,16 +1064,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "naruto-audio-1",
         "level": 1,
-        "q": "Quin mestre de Naruto està especialment relacionat amb aquests animals?",
+        "q": "Quin mestre de Naruto està especialment vinculat als gripaus?",
         "answer": "Jiraiya",
         "wrong": [
           "Kakashi",
           "Asuma",
           "Iruka"
         ],
-        "explanation": "Jiraiya està vinculat als gripaus del mont Myōboku.",
-        "sound": "frogs",
-        "soundDescription": "Se senten diversos raucs d'amfibis."
+        "explanation": "Jiraiya està vinculat als gripaus del mont Myōboku."
       }
     ]
   },
@@ -1307,16 +1303,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "mha-audio-1",
         "level": 1,
-        "q": "Quin alumne de la classe 1-A té un do que encaixa amb aquest efecte?",
+        "q": "Quin alumne de la classe 1-A té el do de l'electrificació?",
         "answer": "Denki Kaminari",
         "wrong": [
           "Hanta Sero",
           "Mashirao Ojiro",
           "Kōji Kōda"
         ],
-        "explanation": "El do de Kaminari és l'electrificació.",
-        "sound": "electric",
-        "soundDescription": "Se sent un crepitar elèctric."
+        "explanation": "El do de Kaminari és l'electrificació."
       }
     ]
   },
@@ -1548,16 +1542,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "classroom-audio-1",
         "level": 1,
-        "q": "Quin alumne de la classe D practica l'esport associat a aquest so?",
+        "q": "Quin alumne de la classe D destaca en bàsquet?",
         "answer": "Ken Sudō",
         "wrong": [
           "Kanji Ike",
           "Haruki Yamauchi",
           "Rokusuke Kōenji"
         ],
-        "explanation": "Sudō destaca pel seu interès i habilitat en el bàsquet.",
-        "sound": "basketball",
-        "soundDescription": "Una pilota grossa rebota repetidament sobre una pista."
+        "explanation": "Sudō destaca pel seu interès i habilitat en el bàsquet."
       }
     ]
   },
@@ -1789,16 +1781,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "pokemon-audio-1",
         "level": 1,
-        "q": "Quina companya d'Ash està especialitzada en Pokémon relacionats amb aquest entorn?",
+        "q": "Quina companya d'Ash està especialitzada en Pokémon de tipus aigua?",
         "answer": "Misty",
         "wrong": [
           "Brock",
           "Jessie",
           "Gary Oak"
         ],
-        "explanation": "Misty està especialitzada en Pokémon de tipus aigua.",
-        "sound": "bubbles",
-        "soundDescription": "Bombolles i petits moviments d'aigua."
+        "explanation": "Misty està especialitzada en Pokémon de tipus aigua."
       },
       {
         "id": "pokemon-exp-20",
@@ -2230,16 +2220,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "dbsuper-audio-1",
         "level": 1,
-        "q": "Quin lluitador de l'univers 6 està especialment relacionat amb el temps?",
+        "q": "Quin lluitador de l'univers 6 té una habilitat fictícia relacionada amb el temps?",
         "answer": "Hit",
         "wrong": [
           "Cabba",
           "Frost",
           "Botamo"
         ],
-        "explanation": "Hit utilitza una tècnica fictícia de salt temporal; el tic-tac és una pista temàtica, no un efecte de la sèrie.",
-        "sound": "clock",
-        "soundDescription": "El tic-tac d'un rellotge.",
+        "explanation": "Hit utilitza una tècnica fictícia de salt temporal.",
         "arc": "Dragon Ball Super"
       },
       {
@@ -2953,16 +2941,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "drstone-audio-1",
         "level": 1,
-        "q": "Quin personatge de Dr. STONE va treballar amb l'equip associat a aquest so?",
+        "q": "Quin personatge havia treballat amb sonar?",
         "answer": "Ukyo Saionji",
         "wrong": [
           "Kaseki",
           "Gen Asagiri",
           "Chrome"
         ],
-        "explanation": "Ukyo havia treballat amb sonar i té una oïda excepcional.",
-        "sound": "sonar",
-        "soundDescription": "Pulsos aguts amb eco, com els d'un sonar."
+        "explanation": "Ukyo havia treballat amb sonar i té una oïda excepcional."
       }
     ]
   },
@@ -3194,16 +3180,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "mob-audio-1",
         "level": 1,
-        "q": "Quin personatge dirigeix el negoci de consultoria que encaixa amb aquest so d'oficina?",
+        "q": "Qui dirigeix la consultoria d'esperits?",
         "answer": "Arataka Reigen",
         "wrong": [
           "Ritsu Kageyama",
           "Teruki Hanazawa",
           "Musashi Goda"
         ],
-        "explanation": "Reigen porta la consultoria d'esperits on treballa Mob.",
-        "sound": "telephone",
-        "soundDescription": "Sona un telèfon d'oficina."
+        "explanation": "Reigen porta la consultoria d'esperits on treballa Mob."
       }
     ]
   },
@@ -3435,16 +3419,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "frieren-audio-1",
         "level": 1,
-        "q": "Quin membre de l'antic grup de Himmel tenia una professió religiosa, associada a aquest so?",
+        "q": "Quin membre del grup original de Himmel era sacerdot?",
         "answer": "Heiter",
         "wrong": [
           "Eisen",
           "Stark",
           "Himmel"
         ],
-        "explanation": "Heiter era el sacerdot del grup original.",
-        "sound": "bell",
-        "soundDescription": "Una campana de ressonància llarga."
+        "explanation": "Heiter era el sacerdot del grup original."
       }
     ]
   },
@@ -3892,16 +3874,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "shippuden-audio-1",
         "level": 1,
-        "q": "Quin dels cinc Kage s'associa especialment amb el material que evoca aquest efecte?",
+        "q": "Quin dels cinc Kage està associat a la sorra?",
         "answer": "Gaara",
         "wrong": [
           "Tsunade",
           "Mei Terumī",
           "Ōnoki"
         ],
-        "explanation": "Gaara és conegut per la seva relació amb la sorra; el so recrea grans arrossegats pel vent.",
-        "sound": "sand",
-        "soundDescription": "Fricció granulosa i una ràfega de vent."
+        "explanation": "Gaara és conegut per la seva relació amb la sorra."
       }
     ]
   },
@@ -4205,16 +4185,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "aot-audio-1",
         "level": 1,
-        "q": "Quin mitjà de transport empren sovint els membres del Cos d'Exploració fora de les muralles?",
+        "q": "Quin mitjà de transport fan servir habitualment els exploradors fora de les muralles?",
         "answer": "Cavalls",
         "wrong": [
           "Bicicletes",
           "Trens elèctrics",
           "Motocicletes"
         ],
-        "explanation": "Els cavalls són un mitjà de transport habitual en les expedicions dels exploradors.",
-        "sound": "horse",
-        "soundDescription": "Un patró de cascs d'animal al galop."
+        "explanation": "Els cavalls són un mitjà de transport habitual en les expedicions dels exploradors."
       }
     ]
   },
@@ -4518,16 +4496,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "mushoku-audio-1",
         "level": 1,
-        "q": "Quina afinitat màgica correspon millor a aquest fenomen natural?",
+        "q": "Quina afinitat màgica elemental correspon als corrents d'aire?",
         "answer": "Vent",
         "wrong": [
           "Terra",
           "Aigua",
           "Foc"
         ],
-        "explanation": "La màgia del vent és una de les afinitats elementals de l'univers de Mushoku Tensei.",
-        "sound": "wind",
-        "soundDescription": "Una ràfega d'aire que augmenta i disminueix."
+        "explanation": "La màgia del vent és una de les afinitats elementals de l'univers de Mushoku Tensei."
       }
     ]
   },
@@ -4831,16 +4807,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "hxh-audio-1",
         "level": 1,
-        "q": "Quin personatge de Greed Island organitza una prova que gira al voltant d'una pilota?",
+        "q": "Quin personatge de Greed Island organitza una prova de pilota?",
         "answer": "Razor",
         "wrong": [
           "Wing",
           "Zushi",
           "Genthru"
         ],
-        "explanation": "Razor és l'administrador de Greed Island vinculat a la prova de pilota. El so és una recreació.",
-        "sound": "basketball",
-        "soundDescription": "Una pilota rebota diverses vegades."
+        "explanation": "Razor és l'administrador de Greed Island vinculat a la prova de pilota."
       },
       {
         "id": "hxh-exp-26",
@@ -5209,16 +5183,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "black-clover-audio-1",
         "level": 1,
-        "q": "Quin membre dels Bous Negres utilitza una màgia associada amb aquest efecte?",
+        "q": "Quin membre dels Bous Negres utilitza màgia de llamps?",
         "answer": "Luck Voltia",
         "wrong": [
           "Finral Roulacase",
           "Vanessa Enoteca",
           "Gordon Agrippa"
         ],
-        "explanation": "Luck fa servir màgia de llamps.",
-        "sound": "electric",
-        "soundDescription": "Un crepitar elèctric amb espetecs suaus."
+        "explanation": "Luck fa servir màgia de llamps."
       }
     ]
   },
@@ -5522,16 +5494,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "death-note-audio-1",
         "level": 1,
-        "q": "Quin personatge és especialment aficionat a l'aliment que evoca aquest so?",
+        "q": "Quin personatge té una afició especial per les pomes?",
         "answer": "Ryuk",
         "wrong": [
           "Watari",
           "Near",
           "Mello"
         ],
-        "explanation": "Ryuk és conegut per la seva afició a les pomes.",
-        "sound": "apple",
-        "soundDescription": "Diverses mossegades cruixents d'una fruita."
+        "explanation": "Ryuk és conegut per la seva afició a les pomes."
       }
     ]
   },
@@ -5835,16 +5805,14 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "sao-audio-1",
         "level": 1,
-        "q": "Quin personatge d'Aincrad exerceix l'ofici relacionat amb aquest so?",
+        "q": "Quin personatge treballa com a ferrera a Aincrad?",
         "answer": "Lisbeth",
         "wrong": [
           "Silica",
           "Yui",
           "Leafa"
         ],
-        "explanation": "Lisbeth és ferrera i treballa amb equipament virtual.",
-        "sound": "anvil",
-        "soundDescription": "Se senten cops metàl·lics sobre una enclusa."
+        "explanation": "Lisbeth és ferrera i treballa amb equipament virtual."
       }
     ]
   }

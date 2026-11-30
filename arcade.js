@@ -31,24 +31,25 @@ function saveRecords(){try{localStorage.setItem(SAVE,JSON.stringify(records))}ca
 let mode=null,round=null,mem=null,epoch=0;
 function stopArcade(){epoch++;window.WhiteRoomSounds?.stop();round=null;mem=null}
 function recordLabel(key){const r=records[key];return !r?"Sense rècord":key==="memory"?r.best+" intents":r.best+"/"+MODES[key].count+" encerts"}
-function cards(root){root.replaceChildren();for(const [id,m] of Object.entries(MODES)){const a=BANK.find(a=>a.id===m.image),card=element("button","mode-card");card.type="button";card.style.setProperty("--mode",m.color);card.append(artwork(a,"mode-art"));const body=element("div","mode-copy");body.append(element("span","mode-icon",m.icon),element("span","eyebrow",m.subtitle),element("h3","",m.name),element("p","",m.description));const foot=element("div","mode-foot");foot.append(element("small","",recordLabel(id)),element("strong","","Juga →"));body.append(foot);card.append(body);card.onclick=()=>start(id);root.append(card)}}
+function soundReady(){return new Set(BANK.flatMap(a=>a.questions.filter(q=>window.WhiteRoomSounds?.eligible(q)).map(q=>q.audioFile))).size>=MODES.sound.count}
+function cards(root){root.replaceChildren();for(const [id,m] of Object.entries(MODES)){const a=BANK.find(a=>a.id===m.image),card=element("button","mode-card");card.type="button";card.style.setProperty("--mode",m.color);card.append(artwork(a,"mode-art"));const body=element("div","mode-copy");body.append(element("span","mode-icon",m.icon),element("span","eyebrow",m.subtitle),element("h3","",m.name),element("p","",m.description));const foot=element("div","mode-foot");const locked=id==="sound"&&!soundReady();foot.append(element("small","",locked?"Pendent d’àudios autoritzats":recordLabel(id)),element("strong","",locked?"En preparació":"Juga →"));card.disabled=locked;body.append(foot);card.append(body);card.onclick=()=>start(id);root.append(card)}}
 function refresh(){cards($("homeModes"));cards($("arcadeModes"))}
 function nav(id){changeView(id);$("navHome").classList.toggle("active",false);$("navStats").classList.toggle("active",false);$("navArcade").classList.toggle("active",true)}
 function open(){if(run){profile.active=run;persist();run=null}stopAudio();stopArcade();refresh();nav("arcade")}
 function randomChoices(answer,wrong){return shuffle([answer,...wrong])}
 function makeRound(id){
  if(id==="sound"){
-  const pool=shuffle(BANK.flatMap(a=>a.questions.filter(q=>q.sound||q.audioFile).map(q=>({...q,animeId:a.id}))));
+  const pool=shuffle(BANK.flatMap(a=>a.questions.filter(q=>window.WhiteRoomSounds?.eligible(q)).map(q=>({...q,animeId:a.id}))));
   const unique=[],used=new Set();
-  for(const q of pool){const k=q.sound||q.audioFile;if(used.has(k))continue;used.add(k);unique.push(q)}
+  for(const q of pool){const k=q.audioFile;if(used.has(k))continue;used.add(k);unique.push(q)}
   return unique.slice(0,MODES.sound.count).map(q=>({...q,options:randomChoices(q.answer,q.wrong)}));
  }
  if(id==="mystery")return shuffle(BANK.filter(a=>clues[a.id])).slice(0,8).map(a=>{const wrong=shuffle(BANK.filter(x=>x.id!==a.id)).slice(0,3).map(x=>x.title);return {animeId:a.id,q:"De quin anime es tracta?",clues:clues[a.id],answer:a.title,options:randomChoices(a.title,wrong),explanation:clues[a.id].join(" ")}});
- if(id==="mix")return shuffle(BANK).slice(0,10).map(a=>{const q=shuffle(a.questions.filter(q=>!q.sound&&!q.audioFile))[0];return {...q,animeId:a.id,options:randomChoices(q.answer,q.wrong)}});
+ if(id==="mix")return shuffle(BANK).slice(0,10).map(a=>{const q=shuffle(a.questions.filter(q=>!q.audioFile))[0];return {...q,animeId:a.id,options:randomChoices(q.answer,q.wrong)}});
  return [];
 }
 function start(id){
- if(!MODES[id])return;if(run){profile.active=run;persist();run=null}stopAudio();stopArcade();mode=id;
+ if(!MODES[id]||id==="sound"&&!soundReady())return;if(run){profile.active=run;persist();run=null}stopAudio();stopArcade();mode=id;
  if(id==="memory"){startMemory();return}
  const questions=makeRound(id);if(questions.length!==MODES[id].count){open();return}
  round={id,questions,index:0,answers:[]};nav("arcadePlay");render();
@@ -97,7 +98,7 @@ function finishMemory(){
  $("arcadeScore").textContent=moves+" intents";$("arcadeBest").textContent=recordLabel("memory");$("arcadeReview").replaceChildren();stopArcade();refresh();nav("arcadeResult");
 }
 $("arcadeNext").onclick=()=>{if(!round||!round.answers[round.index])return;if(round.index===round.questions.length-1)finish();else{round.index++;render()}};
-$("arcadeListen").onclick=async()=>{if(!round)return;const q=round.questions[round.index],token=epoch;try{$("arcadeAudioStatus").textContent="Reproduint…";await window.WhiteRoomSounds.play(q.sound,()=>{if(token===epoch&&round?.questions[round.index]===q)$("arcadeAudioStatus").textContent="Pots tornar a escoltar-lo."})}catch{$("arcadeAudioStatus").textContent="No s'ha pogut reproduir. Fes servir la pista alternativa."}};
+$("arcadeListen").onclick=async()=>{if(!round)return;const q=round.questions[round.index],token=epoch;try{$("arcadeAudioStatus").textContent="Reproduint…";await window.WhiteRoomSounds.play(q.audioFile,()=>{if(token===epoch&&round?.questions[round.index]===q)$("arcadeAudioStatus").textContent="Pots tornar a escoltar-lo."})}catch{$("arcadeAudioStatus").textContent="No s'ha pogut reproduir. Fes servir la pista alternativa."}};
 $("arcadeHint").onclick=()=>{$("arcadeSoundHint").classList.toggle("hidden");$("arcadeHint").textContent=$("arcadeSoundHint").classList.contains("hidden")?"Pista alternativa":"Amaga la pista"};
 for(const id of ["navArcade","homeArcade","allModes","arcadeBack","memoryBack","arcadeResultBack"])$(id).onclick=open;
 $("arcadeReplay").onclick=()=>start(mode);
