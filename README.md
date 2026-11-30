@@ -1,3 +1,3 @@
 # The White Room · Anime Quiz
 
-Repte diari: escull dos dels cinc animes, cadascun amb la seva dificultat. Les respostes i puntuacions es revelen al final dels dos qüestionaris. 16 sèries, 358 preguntes amb explicacions, 16 pistes originals amb síntesi de veu del navegador i il·lustracions decoratives SVG pròpies. El bloqueig diari i el progrés es desen a localStorage; no són controls de servidor. Els episodis nous requereixen actualitzar el banc editorial.
+16 sèries i 358 preguntes amb explicacions. Repte diari de dos animes. Les imatges generals provenen de catàlegs d'AniList/Jikan. Els 16 reptes sonors utilitzen efectes originals sintetitzats amb Web Audio (sense locució, pistes musicals ni veus extretes d'animes). El format admet un camp audioFile per a futurs fitxers amb permís de distribució. El progrés es desa localment.

@@ -227,15 +227,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "one-piece-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Em dedico a orientar el vaixell i dibuixar mapes. Qui soc?",
-        "answer": "Nami",
+        "q": "Quin membre dels Barret de Palla s'associa especialment amb aquest instrument?",
+        "answer": "Brook",
         "wrong": [
-          "Robin",
-          "Vivi",
-          "Perona"
+          "Franky",
+          "Jinbe",
+          "Usopp"
         ],
-        "explanation": "És la navegant dels Barret de Palla."
+        "explanation": "Brook és el músic de la tripulació i toca el violí.",
+        "sound": "violin",
+        "soundDescription": "Un instrument de corda fregada interpreta una melodia breu original."
       }
     ]
   },
@@ -467,15 +468,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "naruto-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc el professor inicial de l'equip 7. Qui soc?",
-        "answer": "Kakashi",
+        "q": "Quin mestre de Naruto està especialment relacionat amb aquests animals?",
+        "answer": "Jiraiya",
         "wrong": [
+          "Kakashi",
           "Asuma",
-          "Guy",
           "Iruka"
         ],
-        "explanation": "Kakashi dirigeix l'equip de Naruto, Sakura i Sasuke."
+        "explanation": "Jiraiya està vinculat als gripaus del mont Myōboku.",
+        "sound": "frogs",
+        "soundDescription": "Se senten diversos raucs d'amfibis."
       }
     ]
   },
@@ -707,15 +709,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "mha-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc el director de l'acadèmia U.A. Qui soc?",
-        "answer": "Nezu",
+        "q": "Quin alumne de la classe 1-A té un do que encaixa amb aquest efecte?",
+        "answer": "Denki Kaminari",
         "wrong": [
-          "Aizawa",
-          "All Might",
-          "Present Mic"
+          "Hanta Sero",
+          "Mashirao Ojiro",
+          "Kōji Kōda"
         ],
-        "explanation": "Nezu dirigeix l'acadèmia d'herois."
+        "explanation": "El do de Kaminari és l'electrificació.",
+        "sound": "electric",
+        "soundDescription": "Se sent un crepitar elèctric."
       }
     ]
   },
@@ -947,15 +950,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "classroom-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc el germà gran de Suzune i formo part del consell d'estudiants. Qui soc?",
-        "answer": "Manabu Horikita",
+        "q": "Quin alumne de la classe D practica l'esport associat a aquest so?",
+        "answer": "Ken Sudō",
         "wrong": [
-          "Kakeru Ryūen",
-          "Yōsuke Hirata",
-          "Kiyotaka Ayanokōji"
+          "Kanji Ike",
+          "Haruki Yamauchi",
+          "Rokusuke Kōenji"
         ],
-        "explanation": "Manabu té un paper destacat al consell."
+        "explanation": "Sudō destaca pel seu interès i habilitat en el bàsquet.",
+        "sound": "basketball",
+        "soundDescription": "Una pilota grossa rebota repetidament sobre una pista."
       }
     ]
   },
@@ -1187,15 +1191,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "pokemon-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Estudio Pokémon i ajudo els entrenadors quan comencen el viatge. Qui soc?",
-        "answer": "Professor Oak",
+        "q": "Quina companya d'Ash està especialitzada en Pokémon relacionats amb aquest entorn?",
+        "answer": "Misty",
         "wrong": [
-          "Professor Elm",
           "Brock",
+          "Jessie",
           "Gary Oak"
         ],
-        "explanation": "El seu laboratori és al Poble Paleta."
+        "explanation": "Misty està especialitzada en Pokémon de tipus aigua.",
+        "sound": "bubbles",
+        "soundDescription": "Bombolles i petits moviments d'aigua."
       }
     ]
   },
@@ -1427,15 +1432,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "dbsuper-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc l'àngel que acompanya Beerus. Qui soc?",
-        "answer": "Whis",
+        "q": "Quin lluitador de l'univers 6 està especialment relacionat amb el temps?",
+        "answer": "Hit",
         "wrong": [
-          "Vados",
-          "Shin",
-          "Gowasu"
+          "Cabba",
+          "Frost",
+          "Botamo"
         ],
-        "explanation": "Whis és l'acompanyant i mentor de Beerus."
+        "explanation": "Hit utilitza una tècnica fictícia de salt temporal; el tic-tac és una pista temàtica, no un efecte de la sèrie.",
+        "sound": "clock",
+        "soundDescription": "El tic-tac d'un rellotge."
       }
     ]
   },
@@ -1667,15 +1673,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "drstone-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc un artesà del poble que ajuda a construir els invents de Senku. Qui soc?",
-        "answer": "Kaseki",
+        "q": "Quin personatge de Dr. STONE va treballar amb l'equip associat a aquest so?",
+        "answer": "Ukyo Saionji",
         "wrong": [
-          "Chrome",
-          "Magma",
-          "Gen"
+          "Kaseki",
+          "Gen Asagiri",
+          "Chrome"
         ],
-        "explanation": "Kaseki aporta habilitat artesanal al Regne de la Ciència."
+        "explanation": "Ukyo havia treballat amb sonar i té una oïda excepcional.",
+        "sound": "sonar",
+        "soundDescription": "Pulsos aguts amb eco, com els d'un sonar."
       }
     ]
   },
@@ -1907,15 +1914,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "mob-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Tinc una consultoria d'esperits i treballo amb Mob. Qui soc?",
+        "q": "Quin personatge dirigeix el negoci de consultoria que encaixa amb aquest so d'oficina?",
         "answer": "Arataka Reigen",
         "wrong": [
-          "Ritsu",
-          "Teru",
-          "Musashi"
+          "Ritsu Kageyama",
+          "Teruki Hanazawa",
+          "Musashi Goda"
         ],
-        "explanation": "Reigen és el mentor de Mob i dirigeix la consultoria."
+        "explanation": "Reigen porta la consultoria d'esperits on treballa Mob.",
+        "sound": "telephone",
+        "soundDescription": "Sona un telèfon d'oficina."
       }
     ]
   },
@@ -2147,15 +2155,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "frieren-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc la maga jove que viatja amb Frieren. Qui soc?",
-        "answer": "Fern",
+        "q": "Quin membre de l'antic grup de Himmel tenia una professió religiosa, associada a aquest so?",
+        "answer": "Heiter",
         "wrong": [
-          "Kanne",
-          "Lawine",
-          "Übel"
+          "Eisen",
+          "Stark",
+          "Himmel"
         ],
-        "explanation": "Fern és l'aprenenta de Frieren."
+        "explanation": "Heiter era el sacerdot del grup original.",
+        "sound": "bell",
+        "soundDescription": "Una campana de ressonància llarga."
       }
     ]
   },
@@ -2603,15 +2612,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "shippuden-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc el líder de la Vila Oculta de la Sorra al començament de Shippuden. Qui soc?",
+        "q": "Quin dels cinc Kage s'associa especialment amb el material que evoca aquest efecte?",
         "answer": "Gaara",
         "wrong": [
-          "Naruto",
-          "Sai",
-          "Yamato"
+          "Tsunade",
+          "Mei Terumī",
+          "Ōnoki"
         ],
-        "explanation": "Gaara ja ocupa el càrrec de Kazekage quan Naruto torna."
+        "explanation": "Gaara és conegut per la seva relació amb la sorra; el so recrea grans arrossegats pel vent.",
+        "sound": "sand",
+        "soundDescription": "Fricció granulosa i una ràfega de vent."
       }
     ]
   },
@@ -2915,15 +2925,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "aot-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "M'interessa estudiar el món dels titans des d'una perspectiva científica. Qui soc?",
-        "answer": "Hange Zoë",
+        "q": "Quin mitjà de transport empren sovint els membres del Cos d'Exploració fora de les muralles?",
+        "answer": "Cavalls",
         "wrong": [
-          "Jean Kirstein",
-          "Connie Springer",
-          "Hannes"
+          "Bicicletes",
+          "Trens elèctrics",
+          "Motocicletes"
         ],
-        "explanation": "Hange destaca per la seva curiositat investigadora."
+        "explanation": "Els cavalls són un mitjà de transport habitual en les expedicions dels exploradors.",
+        "sound": "horse",
+        "soundDescription": "Un patró de cascs d'animal al galop."
       }
     ]
   },
@@ -3227,15 +3238,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "mushoku-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc un company de viatge de Rudeus i Eris. Qui soc?",
-        "answer": "Ruijerd Superdia",
+        "q": "Quina afinitat màgica correspon millor a aquest fenomen natural?",
+        "answer": "Vent",
         "wrong": [
-          "Cliff Grimoire",
-          "Zanoba Shirone",
-          "Luke Greyrat"
+          "Terra",
+          "Aigua",
+          "Foc"
         ],
-        "explanation": "Ruijerd forma part del grup Dead End."
+        "explanation": "La màgia del vent és una de les afinitats elementals de l'univers de Mushoku Tensei.",
+        "sound": "wind",
+        "soundDescription": "Una ràfega d'aire que augmenta i disminueix."
       }
     ]
   },
@@ -3539,15 +3551,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "hxh-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Vull estudiar medicina i soc un dels primers amics de Gon. Qui soc?",
-        "answer": "Leorio",
+        "q": "Quin personatge de Greed Island organitza una prova que gira al voltant d'una pilota?",
+        "answer": "Razor",
         "wrong": [
-          "Killua",
-          "Kurapika",
-          "Ging"
+          "Wing",
+          "Zushi",
+          "Genthru"
         ],
-        "explanation": "La seva vocació mèdica explica part de la seva motivació."
+        "explanation": "Razor és l'administrador de Greed Island vinculat a la prova de pilota. El so és una recreació.",
+        "sound": "basketball",
+        "soundDescription": "Una pilota rebota diverses vegades."
       }
     ]
   },
@@ -3851,15 +3864,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "black-clover-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Soc el capità de l'Alba Daurada. Qui soc?",
-        "answer": "William Vangeance",
+        "q": "Quin membre dels Bous Negres utilitza una màgia associada amb aquest efecte?",
+        "answer": "Luck Voltia",
         "wrong": [
-          "Yami Sukehiro",
-          "Nozel Silva",
-          "Rill Boismortier"
+          "Finral Roulacase",
+          "Vanessa Enoteca",
+          "Gordon Agrippa"
         ],
-        "explanation": "William dirigeix l'esquadró al qual s'incorpora Yuno."
+        "explanation": "Luck fa servir màgia de llamps.",
+        "sound": "electric",
+        "soundDescription": "Un crepitar elèctric amb espetecs suaus."
       }
     ]
   },
@@ -4163,15 +4177,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "death-note-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "M'agraden els puzles i formo part de la investigació després de L. Qui soc?",
-        "answer": "Near",
+        "q": "Quin personatge és especialment aficionat a l'aliment que evoca aquest so?",
+        "answer": "Ryuk",
         "wrong": [
-          "Mello",
-          "Matsuda",
-          "Watari"
+          "Watari",
+          "Near",
+          "Mello"
         ],
-        "explanation": "Near és un dels successors de L."
+        "explanation": "Ryuk és conegut per la seva afició a les pomes.",
+        "sound": "apple",
+        "soundDescription": "Diverses mossegades cruixents d'una fruita."
       }
     ]
   },
@@ -4475,15 +4490,16 @@ window.WHITE_ROOM_BANK = [
       {
         "id": "sao-audio-1",
         "level": 1,
-        "q": "Escolta la pista. De quin personatge es tracta?",
-        "audio": "Treballo com a ferrera en el món virtual d'Aincrad. Qui soc?",
+        "q": "Quin personatge d'Aincrad exerceix l'ofici relacionat amb aquest so?",
         "answer": "Lisbeth",
         "wrong": [
           "Silica",
           "Yui",
           "Leafa"
         ],
-        "explanation": "Lisbeth s'especialitza en equipament virtual."
+        "explanation": "Lisbeth és ferrera i treballa amb equipament virtual.",
+        "sound": "anvil",
+        "soundDescription": "Se senten cops metàl·lics sobre una enclusa."
       }
     ]
   }
