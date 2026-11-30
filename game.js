@@ -38,9 +38,10 @@ function accuracy(){return profile.answered?Math.round(profile.correct/profile.a
 function updateHeader(){$("headerPoints").textContent=profile.points.toLocaleString("ca");$("homePoints").textContent=profile.points.toLocaleString("ca");$("homeWins").textContent=profile.wins;$("homeAccuracy").textContent=accuracy();$("homeDaily").textContent=profile.dailyRuns[currentDay]?"2/2":validRun(profile.active)&&profile.active.day===currentDay?profile.active.partIndex+"/2":"0/2"}
 const COVERS={"one-piece":["https://image.tmdb.org/t/p/w500/y7IozUi2dwICMl8aGvLxjTmJDYZ.jpg","TMDB"],"naruto":["https://static.wikia.nocookie.net/dubbing9585/images/e/eb/Naruto_%28logo_2%29.png/revision/latest?cb=20220828192533","Dubbing Wiki"],"mha":["https://image.tmdb.org/t/p/original/1u4HqgEKOmjXM8ENGtlrF4yXIwp.jpg","TMDB"],"classroom":["https://image.tmdb.org/t/p/w1280/4g8ffrVcIwMRjIDQscq9bQKGRX5.jpg","TMDB"],"pokemon":["https://m.media-amazon.com/images/S/pv-target-images/267e7596674dc1ddd65c4d83e193568afed3e9f1cfb2dd3502113f2809ea9bcc.jpg","Prime Video · imatge"],"dbsuper":["https://fr.dragon-ball-official.com/assets/img/about/img_anime_05.jpg","Dragon Ball Official"],"drstone":["https://images.justwatch.com/poster/279109212/s718/season-1.jpg","JustWatch"],"mob":["https://animeanime.jp/imgs/ogp_f/81765.jpg","Anime! Anime!"],"frieren":["https://ogre.natalie.mu/media/news/comic/2023/0823/frieren_kv0823.jpg?impolicy=pp","Comic Natalie"],"shippuden":["https://www.awn.com/sites/default/files/styles/original/public/image/attached/1026310-narutoshippuden-anime-keyvisual-withlogoandcopy-sm.jpg?itok=WDQI0bhM","Animation World Network"],"hxh":["https://bilder.fernsehserien.de/epg/39b/39b19cabca7dba49711776b3b7d1c3f5be82668e_b.jpg","Fernsehserien"],"black-clover":["https://image.tmdb.org/t/p/original/xoqmJpO3jGxEldDCItXuGj2MVTV.jpg","TMDB"],"sao":["https://m.media-amazon.com/images/M/MV5BZTJkYzY5NmYtZTdjNy00NTc1LTgwNGQtNTJlMmRjNWRlNTBlXkEyXkFqcGc%40._V1_.jpg","IMDb · imatge"]};
 const SCENES={"investigation":{"url":"https://m.media-amazon.com/images/M/MV5BMmRiYTRiNmYtNjRhMC00ZGIxLWIyYTYtNmM2ZGJjZjY5MWFjXkEyXkFqcGc%40._V1_.jpg","source":"IMDb · fotograma"},"water7":{"url":"https://genk.mediacdn.vn/2017/20984f3e2cc2f08d7f96bce46737a6d7c8bc6f20hq-1510905419226.jpg","source":"GameK · fotograma"},"konoha":{"url":"https://miro.medium.com/v2/1%2AfZB1StLcJD7yA2hI7pLP8w.jpeg","source":"Medium · fotograma"},"ishigami":{"url":"https://vignette.wikia.nocookie.net/dr-stone/images/f/f5/Wioska_Ishigami_Anime.png/revision/latest?cb=20190815095841&path-prefix=pl","source":"Dr. Stone Wiki · fotograma"}};
-const catalogImages=new Map(),imageChecks=new Map();
+const catalogImages=new Map(),imageChecks=new Map(),aniImages=new Map();let aniRequest=null;
+function anilistArt(){if(!aniRequest)aniRequest=(async()=>{try{const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),6500);try{const r=await fetch("https://graphql.anilist.co",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({query:"query($ids:[Int]){Page(page:1,perPage:50){media(idMal_in:$ids,type:ANIME,isAdult:false){idMal bannerImage coverImage{extraLarge large}}}}",variables:{ids:BANK.map(a=>a.mal).filter(Number.isInteger)}}),signal:ctrl.signal});if(!r.ok)return;const data=await r.json();for(const x of data.data?.Page?.media||[]){const valid=u=>typeof u==="string"&&u.startsWith("https://s4.anilist.co/");const cover=x.coverImage?.extraLarge||x.coverImage?.large;aniImages.set(x.idMal,{cover:valid(cover)?{url:cover,source:"AniList · portada"}:null,banner:valid(x.bannerImage)?{url:x.bannerImage,source:"AniList · panoràmica"}:null})}}finally{clearTimeout(timer)}}catch{}})();return aniRequest}
 function contextualScene(a,q){
- if(!q)return null;const t=q.q.toLowerCase(),arc=(q.arc||"").toLowerCase();
+ if(!q)return null;const curated=window.WHITE_ROOM_QUESTION_IMAGES?.[q.id];if(curated?.source&&curated?.url&&(/^(https:\/\/|assets\/images\/questions\/)/.test(curated.url)))return curated;const t=q.q.toLowerCase(),arc=(q.arc||"").toLowerCase();
  if(a.id==="death-note"&&q.id==="death-note-8")return SCENES.investigation;
  if(a.id==="one-piece"&&/water 7|enies lobby/.test(arc)&&!/quin poble|quina ciutat|quina illa/.test(t))return SCENES.water7;
  if((a.id==="naruto"||a.id==="shippuden")&&!/poble|vila|hokage|clan/.test(t))return SCENES.konoha;
@@ -63,13 +64,14 @@ async function catalogArt(a){
 }
 async function resolveImage(a,q){
  const contextual=contextualScene(a,q),cover=directArt(a);
- for(const candidate of [contextual,cover])if(candidate&&await loadImage(candidate.url))return candidate;
+ if(contextual&&await loadImage(contextual.url))return contextual;
+ await anilistArt();const ani=aniImages.get(a.mal);for(const candidate of (q?[ani?.banner,ani?.cover,cover]:[ani?.cover,cover,ani?.banner]))if(candidate&&await loadImage(candidate.url))return candidate;
  const data=await catalogArt(a);return data&&await loadImage(data.url)?data:null;
 }
 function artwork(a,cls="anime-art",q=null){
  const host=element("div",cls),img=element("img","anime-image");host.style.setProperty("--art-color",a.color);img.alt="";img.referrerPolicy="no-referrer";img.decoding="async";img.hidden=true;host.append(img);
- if(q)host.hidden=true;else{const label=element("div","art-title",a.title);host.append(label);img.onload=()=>{img.hidden=false;label.hidden=true}}
- resolveImage(a,q).then(data=>{if(!data)return;img.onerror=()=>{img.hidden=true;if(q)host.hidden=true};if(q)img.onload=()=>{img.hidden=false;host.hidden=false};img.src=data.url}).catch(()=>{});
+ if(q)host.hidden=true;else{const label=element("div","art-title",a.title);host.append(label);img.onload=()=>{img.hidden=false;label.hidden=true;host.classList.add("has-art")}}
+ resolveImage(a,q).then(data=>{if(!data)return;img.onerror=()=>{img.hidden=true;if(q)host.hidden=true};if(q)img.onload=()=>{img.hidden=false;host.hidden=false;host.classList.add("has-art")};img.src=data.url}).catch(()=>{});
  return host;
 }
 let visualToken=0;

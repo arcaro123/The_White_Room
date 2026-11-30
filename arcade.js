@@ -10,7 +10,7 @@ const AUDIO=window.WHITE_ROOM_ARCADE_AUDIO||{};
 const L={easy:{name:"Fàcil",count:4,pairs:4,target:3},normal:{name:"Normal",count:5,pairs:6,target:4},expert:{name:"Difícil",count:6,pairs:8,target:5}};
 const M={
 memory:{name:"Memory Match",description:"Troba les parelles d’anime: 8, 12 o 16 cartes.",icon:"▦",image:"naruto",color:"#a2e8b3"},
-opening:{name:"Opening Challenge",description:"Identifica l’anime escoltant els primers 5 segons de l’opening.",icon:"♫",image:"mha",color:"#79d9ff",audio:true},
+opening:{name:"Themes Challenge",description:"Endevina l’anime escoltant els primers 5 segons d’un opening o ending.",icon:"♫",image:"mha",color:"#79d9ff",audio:true},
 sound:{name:"Sound Lab",description:"Identifica sons originals dels animes.",icon:"♪",image:"drstone",color:"#c8a9ff",audio:true},
 fruits:{name:"Devil Fruit Master",description:"Relaciona fruites del diable i els seus usuaris.",icon:"◉",image:"one-piece",color:"#f6c171",daily:true},
 flags:{name:"Jolly Roger",description:"Identifica la tripulació observant la seva bandera.",icon:"⚑",image:"one-piece",color:"#f6c171",daily:true},
@@ -22,25 +22,82 @@ scene:{name:"Scene Echo",description:"Identifica l’escena a partir del seu àu
 const STORE="white-room-arcade-v2";
 let db={records:{},days:{}};try{const s=JSON.parse(localStorage.getItem(STORE)||"null");if(s&&s.records&&s.days)db=s}catch{}
 function save(){try{localStorage.setItem(STORE,JSON.stringify(db))}catch{}}
-let round=null,mem=null,mode=null,level="normal",epoch=0;
+let round=null,mem=null,mode=null,level="normal",epoch=0,theme="mixed",launching=false;
+const THEMES={mixed:"Openings + endings",opening:"Només openings",ending:"Només endings"};
 const day=()=>dateKey();
-function recordKey(m,l){return m+"|"+l}
+function recordKey(m,l,t=theme){return m+"|"+l+(m==="opening"?"|"+t:"") }
 function dailyKey(m,d=day()){return d+"|"+m}
 function current(m){return db.days[dailyKey(m)]}
-function audioPool(m,l){const tier={easy:1,normal:2,expert:3}[l];return (AUDIO[m]||[]).filter(q=>q.level===tier&&q.audioAuthorized===true&&typeof q.source==="string"&&q.source.trim()&&typeof q.license==="string"&&q.license.trim()&&window.WhiteRoomSounds?.eligible(q)&&Array.isArray(q.wrong)&&q.wrong.length===3&&new Set([q.answer,...q.wrong]).size===4&&typeof q.q==="string"&&typeof q.explanation==="string");}
-function ready(m,l){return !M[m].audio||(window.WhiteRoomSounds?.available()&&audioPool(m,l).length>=L[l].count)}
-function modeReady(m){return Object.keys(L).some(l=>ready(m,l))}
+function audioPool(m,l,t=theme){
+ const tier={easy:1,normal:2,expert:3}[l];
+ const items=m==="opening"?[...(AUDIO.opening||[]).map(q=>({...q,kind:"opening"})),...(AUDIO.ending||[]).map(q=>({...q,kind:"ending"}))]:(AUDIO[m]||[]);
+ const seen=new Set();
+ return items.filter(q=>{
+ if(q.level!==tier||q.audioAuthorized!==true||typeof q.source!=="string"||!q.source.trim()||typeof q.license!=="string"||!q.license.trim()||!window.WhiteRoomSounds?.eligible(q)||!Array.isArray(q.wrong)||q.wrong.length!==3||new Set([q.answer,...q.wrong]).size!==4||typeof q.q!=="string"||!q.q.trim()||typeof q.explanation!=="string"||!q.explanation.trim()||!q.answer||q.wrong.some(x=>typeof x!=="string"||!x.trim())||seen.has(q.audioFile))return false;
+ if(m==="opening"&&((t!=="mixed"&&q.kind!==t)||!BANK.some(a=>a.title===q.answer)||!q.wrong.every(x=>BANK.some(a=>a.title===x))))return false;
+ seen.add(q.audioFile);return true;
+ });
+}
+function ready(m,l,t=theme){return !M[m].audio||(!!window.WhiteRoomSounds?.available()&&audioPool(m,l,t).length>=L[l].count)}
+function modeReady(m){return m==="opening"?Object.keys(THEMES).some(t=>Object.keys(L).some(l=>ready(m,l,t))):Object.keys(L).some(l=>ready(m,l))}
+function makeAudioRound(id,l,t=theme){
+ const pool=shuffle(audioPool(id,l,t)),count=L[l].count;
+ let chosen=pool.slice(0,count);
+ if(id==="opening"&&t==="mixed"&&pool.some(q=>q.kind==="opening")&&pool.some(q=>q.kind==="ending")){
+ const first=pool.find(q=>q.kind==="opening"),second=pool.find(q=>q.kind==="ending");
+ chosen=shuffle([first,second,...pool.filter(q=>q!==first&&q!==second).slice(0,count-2)]);
+ }
+ return chosen.map(q=>({...q,options:shuffle([q.answer,...q.wrong])}));
+}
 function stop(){epoch++;window.WhiteRoomSounds?.stop();round=null;mem=null}
 function nav(id,pirate=false){changeView(id);$("navHome").classList.remove("active");$("navStats").classList.remove("active");$("navArcade").classList.toggle("active",!pirate);$("navPirates").classList.toggle("active",pirate)}
 function best(m,l){const v=db.records[recordKey(m,l)];return v===undefined?"Sense rècord":m==="memory"?v+" intents":v+"/"+L[l].count+" encerts"}
-function cards(root,pirate){root.replaceChildren();for(const [id,m] of Object.entries(M)){if(!!m.daily!==pirate)continue;const a=BANK.find(x=>x.id===m.image);const btn=element("button","mode-card");btn.type="button";btn.style.setProperty("--mode",m.color);btn.append(artwork(a,"mode-art"));const body=element("div","mode-copy");body.append(element("span","mode-icon",m.icon),element("span","eyebrow",m.daily?"REPTE DIARI":"ARCADE"),element("h3","",m.name),element("p","",m.description));const d=m.daily?current(id):null;const locked=!modeReady(id);const status=locked?"Pendent d’àudios autoritzats":d?.done?"Completat avui":d?.run?"Partida desada":"3 dificultats";const foot=element("div","mode-foot");foot.append(element("small","",status),element("strong","",locked?"En preparació":d?.done?"Demà":d?.run?"Continua →":"Juga →"));btn.disabled=locked||!!d?.done;btn.onclick=()=>chooseMode(id);body.append(foot);btn.append(body);root.append(btn)}}
+function cards(root,pirate){root.replaceChildren();for(const [id,m] of Object.entries(M)){if(!!m.daily!==pirate)continue;const a=BANK.find(x=>x.id===m.image);const btn=element("button","mode-card");btn.type="button";btn.style.setProperty("--mode",m.color);btn.append(artwork(a,"mode-art"));const body=element("div","mode-copy");body.append(element("span","mode-icon",m.icon),element("span","eyebrow",m.daily?"REPTE DIARI":"ARCADE"),element("h3","",m.name),element("p","",m.description));const d=m.daily?current(id):null;const locked=!modeReady(id);const status=locked?"Pendent d’àudios autoritzats":d?.done?"Completat avui":d?.run?"Partida desada":"3 dificultats";const foot=element("div","mode-foot");foot.append(element("small","",status),element("strong","",locked?"Veure requisits":d?.done?"Demà":d?.run?"Continua →":"Juga →"));btn.disabled=!!d?.done;btn.onclick=()=>chooseMode(id);body.append(foot);btn.append(body);root.append(btn)}}
 function refresh(){cards($("homeModes"),false);cards($("arcadeModes"),false);cards($("pirateModes"),true);const available=Object.keys(M).filter(k=>M[k].daily&&modeReady(k));const done=available.filter(k=>current(k)?.done).length;$("pirateProgress").textContent=done+"/"+available.length+" reptes disponibles completats avui"}
 function open(pirate=false){if(run){profile.active=run;persist();run=null}stopAudio();stop();refresh();nav(pirate?"pirates":"arcade",pirate)}
-function chooseMode(id){const m=M[id];if(!m||!modeReady(id))return;if(m.daily&&current(id)?.done){refresh();return}if(m.daily&&current(id)?.run){start(id,current(id).run.level);return}mode=id;$("modeTitle").textContent=m.name;$("modeDescription").textContent=m.description;const root=$("modeLevels");root.replaceChildren();for(const [key,l] of Object.entries(L)){const card=element("div","difficulty-card");card.append(element("h3","",l.name),element("p","muted",id==="memory"?l.pairs+" parelles · "+(2*l.pairs)+" cartes":l.count+" preguntes · "+l.target+" encerts per superar"));const b=element("button","button primary full","Juga · "+best(id,key));b.type="button";b.disabled=!ready(id,key);if(b.disabled)b.textContent="Pendent de fragments";b.onclick=()=>{$("arcadeDifficulty").close();start(id,key)};card.append(b);root.append(card)}$("arcadeDifficulty").showModal()}
+function chooseMode(id){const m=M[id];if(!m||launching)return;if(m.daily&&current(id)?.done){refresh();return}if(m.daily&&current(id)?.run){start(id,current(id).run.level);return}mode=id;theme="mixed";$("modeTitle").textContent=m.name;$("modeDescription").textContent=m.description;
+ const select=$("themeSelector");select.hidden=id!=="opening";$("themeChoice").value=theme;
+ $("modeStatus").textContent=m.audio?"Només s’utilitzen fragments autoritzats i verificats abans de jugar.":"";
+ renderModeLevels(id);$("arcadeDifficulty").showModal();
+}
+function renderModeLevels(id){
+ const m=M[id],root=$("modeLevels");root.replaceChildren();
+ for(const [key,l] of Object.entries(L)){
+ const card=element("div","difficulty-card");
+ card.append(element("h3","",l.name),element("p","muted",id==="memory"?l.pairs+" parelles · "+(2*l.pairs)+" cartes":l.count+" preguntes · "+l.target+" encerts per superar"));
+ const b=element("button","button primary full","Juga · "+best(id,key));b.type="button";b.disabled=!ready(id,key);
+ if(m.audio){const n=audioPool(id,key).length;card.append(element("p","muted",n+" fragments al banc / "+l.count+" necessaris"));if(b.disabled)b.textContent="Pendent de fragments";}
+ b.onclick=async()=>{if(m.audio){await startAudio(id,key)}else{$("arcadeDifficulty").close();start(id,key)}};
+ card.append(b);root.append(card);
+ }
+}
+$("themeChoice").onchange=()=>{theme=$("themeChoice").value;renderModeLevels("opening")};
+async function startAudio(id,l){
+ if(launching||!ready(id,l))return;
+ const t=theme,d=day(),m=M[id];launching=true;const token=epoch;
+ $("modeStatus").textContent="Comprovant els fragments…";
+ for(const btn of $("modeLevels").querySelectorAll("button"))btn.disabled=true;
+ try{
+ const pool=audioPool(id,l,t),valid=[];
+ // Verify media before creating a daily attempt. Invalid entries are excluded.
+ for(const q of shuffle(pool)){
+ if(token!==epoch||!$("arcadeDifficulty").open)return;
+ try{await window.WhiteRoomSounds.prepare(q.audioFile,id==="opening"?5:null);valid.push(q)}catch{}
+ if(valid.length>=L[l].count&&!(id==="opening"&&t==="mixed"&&pool.some(x=>x.kind==="opening")&&pool.some(x=>x.kind==="ending")&&new Set(valid.map(x=>x.kind)).size<2))break;
+ }
+ if(token!==epoch||!$("arcadeDifficulty").open)return;
+ if(valid.length<L[l].count){$("modeStatus").textContent="No hi ha prou fitxers reproduïbles. No s’ha consumit cap intent.";return}
+ let picked=valid.slice(0,L[l].count);
+ if(id==="opening"&&t==="mixed"&&new Set(valid.map(x=>x.kind)).size===2){const o=valid.find(x=>x.kind==="opening"),e=valid.find(x=>x.kind==="ending");picked=shuffle([o,e,...valid.filter(x=>x!==o&&x!==e).slice(0,L[l].count-2)])}
+ if(m.daily&&d!==day()){$("modeStatus").textContent="El dia ha canviat. Torna a seleccionar el repte.";return}
+ $("arcadeDifficulty").close();start(id,l,picked.map(q=>({...q,options:shuffle([q.answer,...q.wrong])})),t);
+ }catch{$("modeStatus").textContent="No s’ha pogut preparar l’àudio. Torna-ho a provar."}
+ finally{launching=false;if($("arcadeDifficulty").open)renderModeLevels(id)}
+}
 function sampleOptions(answer,others){return shuffle([answer,...shuffle([...new Set(others.filter(x=>x!==answer))]).slice(0,3)])}
 function makeRound(id,l,random=Math.random){
  const target=L[l].count,tier={easy:1,normal:2,expert:3}[l];
- if(M[id]?.audio)return shuffle(audioPool(id,l),random).slice(0,target).map(q=>({...q,options:shuffle([q.answer,...q.wrong],random)}));
+ if(M[id]?.audio)return makeAudioRound(id,l);
  // Normal and hard prefer their own tier, then use adjacent levels if needed.
  const all=F[id];if(!all)return [];
  const pool=[...shuffle(all.filter(x=>x[0]===tier),random),...shuffle(all.filter(x=>x[0]!==tier),random).sort((a,b)=>Math.abs(a[0]-tier)-Math.abs(b[0]-tier)||a[0]-b[0])];
@@ -53,11 +110,11 @@ function makeRound(id,l,random=Math.random){
  return {q,answer,options,explanation,animeId:"one-piece",level:rank};
  });
 }
-function start(id,l){if(!M[id]||!L[l]||!ready(id,l))return;if(run){profile.active=run;persist();run=null}stopAudio();stop();mode=id;level=l;const m=M[id];if(m.daily&&current(id)?.done){open(true);return}if(id==="memory"){startMemory();return}const saved=m.daily?current(id)?.run:null;round=saved||{id,level:l,day:day(),questions:makeRound(id,l),index:0,answers:[]};level=round.level;if(round.questions.length!==L[level].count||round.questions.some(q=>q.options.length!==4)){stop();open(!!m.daily);return}saveRound();nav("arcadePlay",!!m.daily);render()}
+function start(id,l,prepared=null,t=theme){if(!M[id]||!L[l]||!ready(id,l,t))return;if(run){profile.active=run;persist();run=null}stopAudio();stop();mode=id;level=l;const m=M[id];if(m.daily&&current(id)?.done){open(true);return}if(id==="memory"){startMemory();return}const saved=m.daily?current(id)?.run:null;if(m.audio&&!saved&&!prepared)return;round=saved||{id,level:l,theme:t,day:day(),questions:prepared||makeRound(id,l),index:0,answers:[]};level=round.level;theme=round.theme||"mixed";if(round.questions.length!==L[level].count||round.questions.some(q=>q.options.length!==4)){stop();open(!!m.daily);return}saveRound();nav("arcadePlay",!!m.daily);render()}
 function saveRound(){if(round&&M[round.id].daily){db.days[dailyKey(round.id,round.day)]={run:round,done:false};save()}}
-function render(){if(!round)return;const q=round.questions[round.index],m=M[round.id],l=L[round.level],chosen=round.answers[round.index];$("arcadeModeLabel").textContent=m.name+" · "+l.name;$("arcadeCounter").textContent=(round.index+1)+"/"+round.questions.length;$("arcadeProgress").style.width=(round.answers.length/round.questions.length*100)+"%";$("arcadeKind").textContent=(m.daily?"ONE PIECE":"REPTE SONOR")+" · "+l.name;$("arcadeQuestion").textContent=q.q;$("arcadeTarget").textContent=l.target+" de "+l.count+" encerts";window.WhiteRoomSounds?.stop();$("arcadeSound").classList.toggle("hidden",!m.audio);$("arcadeHint").hidden=true;$("arcadeSoundHint").classList.add("hidden");$("arcadeAudioStatus").textContent="";const visual=$("arcadeVisual");visual.replaceChildren();if(m.audio){visual.hidden=true}else{visual.hidden=false}if(!m.audio&&round.id==="flags"){visual.append(flagVisual(q))}else if(!m.audio)visual.append(artwork(BANK.find(a=>a.id==="one-piece"),"arcade-banner",q));const root=$("arcadeAnswers");root.replaceChildren();q.options.forEach((v,i)=>{const b=element("button","answer");b.type="button";b.append(element("span","answer-letter","ABCD"[i]),element("span","",v));b.disabled=!!(m.audio&&!round.heard?.[round.index]);b.setAttribute("aria-pressed",String(chosen===v));if(chosen===v)b.classList.add("selected-answer");b.onclick=()=>{if(!round||(m.audio&&!round.heard?.[round.index]))return;round.answers[round.index]=v;saveRound();render()};root.append(b)});$("arcadeFeedback").textContent=chosen?"Resposta desada. La pots modificar fins a entregar.":"Escull una resposta.";$("arcadePrevious").disabled=round.index===0;$("arcadeNext").disabled=!chosen;$("arcadeNext").textContent=round.index===round.questions.length-1?"Entregar i veure resultats →":"Següent →";const dots=$("arcadeDots");dots.replaceChildren();round.questions.forEach((_,i)=>dots.append(element("span","q-dot "+(round.answers[i]?"answered":i===round.index?"current":""),round.answers[i]?"•":String(i+1))))}
+function render(){if(!round)return;const q=round.questions[round.index],m=M[round.id],l=L[round.level],chosen=round.answers[round.index];$("arcadeModeLabel").textContent=m.name+" · "+l.name+(round.id==="opening"?" · "+THEMES[round.theme||"mixed"]:"");$("arcadeCounter").textContent=(round.index+1)+"/"+round.questions.length;$("arcadeProgress").style.width=(round.answers.length/round.questions.length*100)+"%";$("arcadeKind").textContent=(round.id==="opening"?(q.kind==="ending"?"ENDING":"OPENING"):m.daily?"ONE PIECE":"REPTE SONOR")+" · "+l.name;$("arcadeQuestion").textContent=round.id==="opening"?"A quin anime pertany aquest tema?":q.q;$("arcadeTarget").textContent=l.target+" de "+l.count+" encerts";window.WhiteRoomSounds?.stop();$("arcadeSound").classList.toggle("hidden",!m.audio);$("arcadeHint").hidden=true;$("arcadeSoundHint").classList.add("hidden");$("arcadeAudioStatus").textContent="";$("arcadeListen").textContent=round.id==="opening"?"▶ Escolta 5 segons":"▶ Escolta el fragment";const visual=$("arcadeVisual");visual.replaceChildren();if(m.audio){visual.hidden=true}else{visual.hidden=false}if(!m.audio&&round.id==="flags"){visual.append(flagVisual(q))}else if(!m.audio)visual.append(artwork(BANK.find(a=>a.id==="one-piece"),"arcade-banner",q));const root=$("arcadeAnswers");root.replaceChildren();q.options.forEach((v,i)=>{const b=element("button","answer");b.type="button";b.append(element("span","answer-letter","ABCD"[i]),element("span","",v));b.disabled=!!(m.audio&&!round.heard?.[round.index]);b.setAttribute("aria-pressed",String(chosen===v));if(chosen===v)b.classList.add("selected-answer");b.onclick=()=>{if(!round||(m.audio&&!round.heard?.[round.index]))return;round.answers[round.index]=v;saveRound();render()};root.append(b)});$("arcadeFeedback").textContent=chosen?"Resposta desada. La pots modificar fins a entregar.":"Escull una resposta.";$("arcadePrevious").disabled=round.index===0;$("arcadeNext").disabled=!chosen;$("arcadeNext").textContent=round.index===round.questions.length-1?"Entregar i veure resultats →":"Següent →";const dots=$("arcadeDots");dots.replaceChildren();round.questions.forEach((_,i)=>dots.append(element("span","q-dot "+(round.answers[i]?"answered":i===round.index?"current":""),round.answers[i]?"•":String(i+1))))}
 function result(title,description,score,bestText,pirate){$("arcadeResultTitle").textContent=title;$("arcadeResultText").textContent=description;$("arcadeScore").textContent=score;$("arcadeBest").textContent=bestText;$("arcadeReplay").hidden=pirate;stop();refresh();nav("arcadeResult",pirate)}
-function finish(){if(!round||round.answers.length!==round.questions.length)return;const r=round,l=L[r.level],m=M[r.id],score=r.questions.reduce((n,q,i)=>n+Number(q.answer===r.answers[i]),0),key=recordKey(r.id,r.level);db.records[key]=Math.max(db.records[key]||0,score);if(m.daily)db.days[dailyKey(r.id,r.day)]={done:true,level:r.level,score,total:l.count};save();const review=$("arcadeReview");review.replaceChildren(element("h2","","Revisió de respostes"));r.questions.forEach((q,i)=>{const row=element("article","review-item");row.append(element("strong",r.answers[i]===q.answer?"correct-text":"wrong-text",(r.answers[i]===q.answer?"✓ ":"× ")+(i+1)+". "+q.q));if(q.clue)row.append(element("p","",q.clue));row.append(element("p","","La teva resposta: "+r.answers[i]),element("p","","Resposta correcta: "+q.answer),element("p","explanation",q.explanation));review.append(row)});result(score>=l.target?"Repte superat":"Partida completada",m.name+" · "+l.name+(m.daily?" · Repte disponible de nou demà.":""),score+"/"+l.count,best(r.id,r.level),!!m.daily)}
+function finish(){if(!round||round.answers.length!==round.questions.length)return;const r=round,l=L[r.level],m=M[r.id],score=r.questions.reduce((n,q,i)=>n+Number(q.answer===r.answers[i]),0),key=recordKey(r.id,r.level,r.theme||"mixed");db.records[key]=Math.max(db.records[key]||0,score);if(m.daily)db.days[dailyKey(r.id,r.day)]={done:true,level:r.level,score,total:l.count};save();const review=$("arcadeReview");review.replaceChildren(element("h2","","Revisió de respostes"));r.questions.forEach((q,i)=>{const row=element("article","review-item");row.append(element("strong",r.answers[i]===q.answer?"correct-text":"wrong-text",(r.answers[i]===q.answer?"✓ ":"× ")+(i+1)+". "+q.q));if(q.clue)row.append(element("p","",q.clue));if(q.audioFile&&q.source){row.append(element("p","muted","Font: "+q.source));if(q.license)row.append(element("p","muted","Llicència: "+q.license))}row.append(element("p","","La teva resposta: "+r.answers[i]),element("p","","Resposta correcta: "+q.answer),element("p","explanation",q.explanation));review.append(row)});result(score>=l.target?"Repte superat":"Partida completada",m.name+" · "+l.name+(m.daily?" · Repte disponible de nou demà.":""),score+"/"+l.count,best(r.id,r.level),!!m.daily)}
 function startMemory(){const pairs=L[level].pairs;const a=shuffle(BANK).slice(0,pairs);mem={pairs,count:0,moves:0,first:null,locked:false,cards:shuffle(a.flatMap(x=>[{id:x.id,open:false,matched:false},{id:x.id,open:false,matched:false}]))};$("memoryStatus").textContent="Selecciona dues cartes.";nav("memory");renderMemory()}
 function renderMemory(){if(!mem)return;$("memoryCounter").textContent=mem.count+"/"+mem.pairs+" parelles · "+L[level].name;$("memoryMoves").textContent=mem.moves+" intents";const root=$("memoryGrid");root.replaceChildren();mem.cards.forEach((c,i)=>{const b=element("button","memory-card "+(c.matched?"matched":c.open?"flipped":"closed"));b.type="button";b.disabled=c.matched||c.open||mem.locked;if(c.open||c.matched){const a=BANK.find(x=>x.id===c.id);b.append(artwork(a,"memory-art"),element("strong","",a.title));if(c.matched)b.append(element("span","memory-check","✓"))}else b.append(element("span","memory-symbol","✦"),element("small","","WHITE ROOM"));b.setAttribute("aria-label",c.open||c.matched?BANK.find(x=>x.id===c.id).title:"Carta "+(i+1));b.onclick=()=>flip(i);root.append(b)})}
 function flip(i){if(!mem||mem.locked||mem.cards[i].open||mem.cards[i].matched)return;const c=mem.cards[i];c.open=true;if(mem.first===null){mem.first=i;renderMemory();return}const first=mem.cards[mem.first];mem.moves++;if(first.id===c.id){first.matched=c.matched=true;mem.count++;mem.first=null;$("memoryStatus").textContent="Parella trobada!";renderMemory();if(mem.count===mem.pairs){const key=recordKey("memory",level),moves=mem.moves;db.records[key]=Math.min(db.records[key]??Infinity,moves);save();$("arcadeReview").replaceChildren();result("Totes les parelles trobades!","Memory Match · "+L[level].name,moves+" intents",best("memory",level),false)}return}mem.locked=true;renderMemory();const token=epoch;setTimeout(()=>{if(token!==epoch||!mem)return;first.open=c.open=false;mem.first=null;mem.locked=false;renderMemory()},1050)}
@@ -70,5 +127,5 @@ $("arcadeBack").onclick=()=>open(!!M[mode]?.daily);$("arcadeResultBack").onclick
 for(const id of ["arcadeHome","pirateHome"])$(id).onclick=()=>{stop();$("navArcade").classList.remove("active");$("navPirates").classList.remove("active");goHome()};
 for(const id of ["navHome","brand","navStats"]){const old=$(id).onclick;$(id).onclick=e=>{stop();$("navArcade").classList.remove("active");$("navPirates").classList.remove("active");old?.(e)}}
 refresh();let today=day();setInterval(()=>{if(today!==day()){today=day();refresh()}},30000);
-window.WhiteRoomArcadeTest={makeRound,M,L};
+window.WhiteRoomArcadeTest={makeRound,M,L,audioPool,ready,makeAudioRound};
 })();

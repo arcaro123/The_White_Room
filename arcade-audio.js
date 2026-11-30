@@ -1,2 +1,2 @@
-/* Only add clips with permission to redistribute. Opening clips must begin at the actual opening start. */
-window.WHITE_ROOM_ARCADE_AUDIO={opening:[],sound:[],laugh:[],scene:[]};
+/* Add only original clips explicitly licensed for redistribution. No placeholder media. See MEDIA-GUIDE.md. */
+window.WHITE_ROOM_ARCADE_AUDIO={opening:[],ending:[],sound:[],laugh:[],scene:[]};
