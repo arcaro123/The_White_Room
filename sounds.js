@@ -13,15 +13,16 @@ function gainFor(buffer){
  const rms=Math.sqrt(sum/count),target=Math.pow(10,-22/20),ceiling=Math.pow(10,-3/20);
  return Math.min(target/rms,ceiling/peak,4);
 }
-async function play(file,done=()=>{}){
+async function play(file,done=()=>{},limit=null){
  if(!available()||!eligible({audioAuthorized:true,audioFile:file}))throw Error("Fitxer no admès");
  stop();const token=generation;context=context||new AC();await context.resume();if(token!==generation)return;
  let buffer=cache.get(file);
  if(!buffer){const response=await fetch(file,{credentials:"same-origin"});if(!response.ok)throw Error("Àudio no disponible");const bytes=await response.arrayBuffer();if(bytes.byteLength>8000000)throw Error("Fitxer massa gran");buffer=await context.decodeAudioData(bytes);if(buffer.duration>30)throw Error("Fragment massa llarg");cache.set(file,buffer);}
  if(token!==generation)return;
+ if(limit!==null&&buffer.duration<limit-.02)throw Error("Fragment incomplet");
  const node=context.createBufferSource(),gain=context.createGain(),limiter=context.createDynamicsCompressor();
  node.buffer=buffer;gain.gain.value=gainFor(buffer);limiter.threshold.value=-12;limiter.knee.value=6;limiter.ratio.value=8;limiter.attack.value=.003;limiter.release.value=.15;
- node.connect(gain);gain.connect(limiter);limiter.connect(context.destination);active=node;node.onended=()=>{if(active===node){active=null;done()}};node.start();
+ node.connect(gain);gain.connect(limiter);limiter.connect(context.destination);active=node;node.onended=()=>{if(active===node){active=null;done()}};if(limit===null)node.start();else node.start(0,0,Math.min(limit,buffer.duration));
 }
 window.WhiteRoomSounds={available,eligible,play,stop,gainFor};
 })();

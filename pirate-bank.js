@@ -178,11 +178,6 @@ window.WHITE_ROOM_PIRATES = {
       "Pirates de Gecko Moria"
     ],
     [
-      2,
-      "Baratie",
-      "Restaurant flotant de Zeff"
-    ],
-    [
       3,
       "Perfume Yuda",
       "Pirates Kuja"
@@ -211,6 +206,11 @@ window.WHITE_ROOM_PIRATES = {
       3,
       "Saber of Xebec",
       "Pirates de Barbanegra"
+    ],
+    [
+      2,
+      "Bezan Black",
+      "Pirates del Gat Negre"
     ]
   ],
   "flags": [
@@ -263,6 +263,11 @@ window.WHITE_ROOM_PIRATES = {
       3,
       "Una cara somrient amb la boca cosida, al símbol secundari.",
       "Pirates de Kid"
+    ],
+    [
+      2,
+      "Una calavera amb orelles felines i trets de gat.",
+      "Pirates del Gat Negre"
     ]
   ],
   "places": [
@@ -340,6 +345,11 @@ window.WHITE_ROOM_PIRATES = {
       3,
       "Quina localitat de Wano és la capital del país?",
       "Capital de les Flors"
+    ],
+    [
+      3,
+      "Quina illa és l'escenari del primer encontre amb Dorry i Brogy?",
+      "Little Garden"
     ]
   ]
 };
