@@ -38,74 +38,39 @@ let currentDay=dateKey(),selection=[],run=null,lastRun=null;
 function changeView(id){for(const v of document.querySelectorAll(".view"))v.classList.toggle("hidden",v.id!==id);$("navHome").classList.toggle("active",id!=="stats");$("navStats").classList.toggle("active",id==="stats");window.scrollTo({top:0,behavior:"instant"})}
 function accuracy(){return profile.answered?Math.round(profile.correct/profile.answered*100)+"%":"—"}
 function updateHeader(){$("headerPoints").textContent=profile.points.toLocaleString("ca");$("homePoints").textContent=profile.points.toLocaleString("ca");$("homeWins").textContent=profile.wins;$("homeAccuracy").textContent=accuracy();$("homeDaily").textContent=profile.dailyRuns[currentDay]?"2/2":validRun(profile.active)&&profile.active.day===currentDay?profile.active.partIndex+"/2":"0/2"}
-const artCache=new Map(),artPending=new Map();
-let artBatch=null;
-function imageURL(url){try{const u=new URL(url);return u.protocol==="https:"&&["s4.anilist.co","cdn.myanimelist.net","myanimelist.net"].includes(u.hostname)?u.href:""}catch{return ""}}
-async function jsonArt(url,options={},timeout=8000){
-  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),timeout);
-  try{const r=await fetch(url,{...options,signal:ctrl.signal,credentials:"omit"});if(!r.ok)throw Error("HTTP "+r.status);return await r.json()}finally{clearTimeout(timer)}
-}
-function preloadArt(){
-  if(!artBatch)artBatch=(async()=>{
-    try{
-      const data=await jsonArt("https://graphql.anilist.co",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({query:"query($ids:[Int]){Page(page:1,perPage:50){media(idMal_in:$ids,type:ANIME,isAdult:false){idMal bannerImage coverImage{extraLarge large}}}}",variables:{ids:BANK.map(x=>x.mal)}})});
-      for(const row of data.data?.Page?.media||[]){const anime=BANK.find(a=>a.mal===row.idMal);if(!anime)continue;const banner=imageURL(row.bannerImage),cover=imageURL(row.coverImage?.extraLarge||row.coverImage?.large);if(banner||cover)artCache.set(anime.id,{banner,cover,source:"AniList"})}
-    }catch{}
-  })();
-  return artBatch;
-}
-async function resolveArt(a){
-  if(artCache.has(a.id))return artCache.get(a.id);
-  if(artPending.has(a.id))return artPending.get(a.id);
-  const task=(async()=>{
-    await preloadArt();if(artCache.has(a.id))return artCache.get(a.id);
-    try{const r=await jsonArt("https://api.jikan.moe/v4/anime/"+a.mal);const row=r.data;if(row?.mal_id!==a.mal)return null;const cover=imageURL(row.images?.webp?.large_image_url||row.images?.jpg?.large_image_url);if(cover){const result={cover,source:"Jikan / MyAnimeList"};artCache.set(a.id,result);return result}}catch{}
-    return null;
-  })();
-  artPending.set(a.id,task);task.finally(()=>artPending.delete(a.id));return task;
-}
-function artFallback(host,a){
-  host.classList.add("art-placeholder");host.style.setProperty("--art-color",a.color);
-  const placeholder=element("div","art-title",a.title);host.append(placeholder);return placeholder;
-}
+const COVERS={"one-piece":["https://image.tmdb.org/t/p/w500/y7IozUi2dwICMl8aGvLxjTmJDYZ.jpg","TMDB"],"naruto":["https://static.wikia.nocookie.net/dubbing9585/images/e/eb/Naruto_%28logo_2%29.png/revision/latest?cb=20220828192533","Dubbing Wiki"],"mha":["https://image.tmdb.org/t/p/original/1u4HqgEKOmjXM8ENGtlrF4yXIwp.jpg","TMDB"],"classroom":["https://image.tmdb.org/t/p/w1280/4g8ffrVcIwMRjIDQscq9bQKGRX5.jpg","TMDB"],"pokemon":["https://m.media-amazon.com/images/S/pv-target-images/267e7596674dc1ddd65c4d83e193568afed3e9f1cfb2dd3502113f2809ea9bcc.jpg","Prime Video · imatge"],"dbsuper":["https://fr.dragon-ball-official.com/assets/img/about/img_anime_05.jpg","Dragon Ball Official"],"drstone":["https://images.justwatch.com/poster/279109212/s718/season-1.jpg","JustWatch"],"mob":["https://animeanime.jp/imgs/ogp_f/81765.jpg","Anime! Anime!"],"frieren":["https://ogre.natalie.mu/media/news/comic/2023/0823/frieren_kv0823.jpg?impolicy=pp","Comic Natalie"],"shippuden":["https://www.awn.com/sites/default/files/styles/original/public/image/attached/1026310-narutoshippuden-anime-keyvisual-withlogoandcopy-sm.jpg?itok=WDQI0bhM","Animation World Network"],"hxh":["https://bilder.fernsehserien.de/epg/39b/39b19cabca7dba49711776b3b7d1c3f5be82668e_b.jpg","Fernsehserien"],"black-clover":["https://image.tmdb.org/t/p/original/xoqmJpO3jGxEldDCItXuGj2MVTV.jpg","TMDB"],"sao":["https://m.media-amazon.com/images/M/MV5BZTJkYzY5NmYtZTdjNy00NTc1LTgwNGQtNTJlMmRjNWRlNTBlXkEyXkFqcGc%40._V1_.jpg","IMDb · imatge"]};
+const THEMES={"one-piece":"GRAND LINE","naruto":"VILA DE LA FULLA","mha":"ACADÈMIA","classroom":"ESTRATÈGIA","pokemon":"KANTO","dbsuper":"UNIVERS 7","drstone":"REGNE DE LA CIÈNCIA","mob":"ENERGIA PSÍQUICA","frieren":"VIATGE AL NORD","shippuden":"MÓN NINJA","aot":"DINS LES MURALLES","mushoku":"MÓN DE FANTASIA","hxh":"EXAMEN HUNTER","black-clover":"REGNE DEL TRÈVOL","death-note":"MISTERI","sao":"MÓNS VIRTUALS"};
+function fallbackURL(a){return "assets/arena/"+a.id+".svg"}
+function artData(a){const c=COVERS[a.id];return c?{url:c[0],source:c[1]}:{url:fallbackURL(a),source:"Il·lustració temàtica pròpia"}}
 function artwork(a,cls="anime-art"){
-  const host=element("div",cls),placeholder=artFallback(host,a);
-  const img=element("img","anime-image");img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";img.hidden=true;host.append(img);
-  resolveArt(a).then(data=>{
-    if(!data)return;
-    const url=data.cover||data.banner;
-    img.onload=()=>{img.hidden=false;placeholder.hidden=true;host.classList.remove("art-placeholder")};
-    img.onerror=()=>{img.hidden=true;placeholder.hidden=false;host.classList.add("art-placeholder")};
-    img.src=url;
-  });
+  const host=element("div",cls),img=element("img","anime-image"),data=artData(a);
+  host.style.setProperty("--art-color",a.color);
+  host.style.backgroundImage='url("'+fallbackURL(a)+'")';
+  img.alt="";img.referrerPolicy="no-referrer";img.decoding="async";img.loading="eager";
+  img.onerror=()=>{img.onerror=null;img.src=fallbackURL(a);host.classList.add("themed-art")};
+  if(!COVERS[a.id])host.classList.add("themed-art");
+  img.src=data.url;host.append(img);
   return host;
 }
 let visualToken=0;
 function questionArtwork(a){
-  const token=++visualToken,host=$("questionImage").parentElement,img=$("questionImage"),back=$("questionBackdrop"),fallback=$("questionArtFallback"),caption=$("imageCaption");
-  img.hidden=true;back.hidden=true;fallback.hidden=false;fallback.textContent=a.title;host.style.setProperty("--art-color",a.color);host.classList.remove("panoramic");caption.textContent=a.title+" · IMATGE DE LA SÈRIE";
-  resolveArt(a).then(data=>{
-    if(token!==visualToken||!data)return;
-    const url=data.banner||data.cover;if(!url)return;
-    const apply=()=>{
-      if(token!==visualToken)return;
-      img.hidden=false;fallback.hidden=true;host.classList.toggle("panoramic",!!data.banner);
-      caption.textContent=a.title+" · "+data.source;
-      if(data.cover){back.src=data.cover;back.hidden=false}
-    };
-    img.onload=apply;
-    img.onerror=()=>{
-      if(token!==visualToken)return;
-      if(data.banner&&data.cover&&img.src!==data.cover){img.onload=()=>{if(token!==visualToken)return;img.hidden=false;fallback.hidden=true;host.classList.remove("panoramic");back.src=data.cover;back.hidden=false;caption.textContent=a.title+" · "+data.source};img.src=data.cover;return}
-      img.hidden=true;fallback.hidden=false;back.hidden=true;
-    };
-    img.src=url;if(img.complete&&img.naturalWidth)apply();
-  });
+  const token=++visualToken,host=$("questionImage").parentElement,img=$("questionImage"),back=$("questionBackdrop"),fallback=$("questionArtFallback"),caption=$("imageCaption"),data=artData(a);
+  host.style.setProperty("--art-color",a.color);host.classList.remove("panoramic");
+  host.style.backgroundImage='url("'+fallbackURL(a)+'")';
+  fallback.hidden=true;img.hidden=false;back.hidden=true;
+  const show=()=>{if(token!==visualToken)return;host.classList.toggle("panoramic",img.naturalWidth/img.naturalHeight>1.5);if(COVERS[a.id]){back.src=data.url;back.hidden=false}};
+  img.onload=show;img.onerror=()=>{if(token!==visualToken)return;img.onerror=null;img.onload=()=>{if(token===visualToken)host.classList.add("panoramic")};img.src=fallbackURL(a);back.hidden=true;caption.textContent=a.title+" · gràfic temàtic"};
+  caption.textContent=a.title+" · "+data.source;img.src=data.url;if(img.complete&&img.naturalWidth)show();
 }
-function makeCard(a,i){const card=element("div","anime-card");card.style.setProperty("--tile",a.color);const art=artwork(a);art.append(element("span","anime-index","0"+(i+1)+" / DAILY"));const info=element("div","anime-info");info.append(element("span","tag",a.genre+" · "+a.year),element("h3","",a.title),element("p","",a.questions.length+" preguntes al banc"));card.append(art,info);return {card,info}}
-function renderHome(){currentDay=dateKey();updateHeader();const d=new Date(currentDay+"T12:00:00Z");$("dailyDate").textContent=new Intl.DateTimeFormat("ca-ES",{dateStyle:"medium",timeZone:"Europe/Madrid"}).format(d);$("dateText").textContent=" / "+currentDay;const root=$("animeCards");root.replaceChildren();dailySelection(currentDay).forEach((a,i)=>{const {card}=makeCard(a,i);root.append(card)});const finished=!!profile.dailyRuns[currentDay],active=validRun(profile.active)&&!profile.dailyRuns[profile.active.day];$("playDaily").disabled=finished&&!active;$("playDaily").textContent=active?"Continua el qüestionari →":finished?"Repte completat":"Jugar al qüestionari →";$("dailyStatus").textContent=active?"Tens una partida desada. Continua els mateixos dos qüestionaris.":finished?"✓ Repte diari completat. La pròxima selecció estarà disponible demà a les 00:00.":"Una partida diària: selecciona 2 dels 5 animes."}
+function renderHeroArt(){
+ const root=$("heroCollage");root.replaceChildren();
+ for(const a of dailySelection(currentDay)){const tile=artwork(a,"hero-tile");root.append(tile)}
+ $("heroProgress").textContent=$("homeDaily").textContent.replace("/"," / ");
+}
+function makeCard(a,i){const card=element("div","anime-card");card.style.setProperty("--tile",a.color);const art=artwork(a);art.append(element("span","anime-index","0"+(i+1)+" / ARENA"));const info=element("div","anime-info");info.append(element("span","tag",a.genre+" · "+a.year),element("h3","",a.title),element("p","",a.questions.length+" preguntes · 3 nivells"));card.append(art,info);return {card,info}}
+function renderHome(){currentDay=dateKey();updateHeader();renderHeroArt();const d=new Date(currentDay+"T12:00:00Z");$("dailyDate").textContent=new Intl.DateTimeFormat("ca-ES",{dateStyle:"medium",timeZone:"Europe/Madrid"}).format(d);$("dateText").textContent=" / "+currentDay;const root=$("animeCards");root.replaceChildren();dailySelection(currentDay).forEach((a,i)=>{const {card}=makeCard(a,i);root.append(card)});const finished=!!profile.dailyRuns[currentDay],active=validRun(profile.active)&&!profile.dailyRuns[profile.active.day];$("playDaily").disabled=finished&&!active;$("playDaily").textContent=active?"Continua el qüestionari →":finished?"Repte completat":"Jugar al qüestionari →";$("dailyStatus").textContent=active?"Tens una partida desada. Continua els mateixos dos qüestionaris.":finished?"✓ Repte diari completat. La pròxima selecció estarà disponible demà a les 00:00.":"Una partida diària: selecciona 2 dels 5 animes."}
 function renderSetup(){const root=$("setupCards");root.replaceChildren();dailySelection(currentDay).forEach((a,i)=>{const {card,info}=makeCard(a,i),entry=selection.find(x=>x.animeId===a.id);card.classList.toggle("chosen",!!entry);const choose=element("button","button "+(entry?"primary":"secondary"),entry?"✓ Seleccionat":"Selecciona");choose.type="button";choose.disabled=!entry&&selection.length===2;choose.onclick=()=>{if(entry)selection=selection.filter(x=>x.animeId!==a.id);else if(selection.length<2)selection.push({animeId:a.id,level:"normal"});renderSetup()};info.append(choose);if(entry){const label=element("label","level-label","Dificultat");const select=element("select","level-select");for(const [id,l] of Object.entries(LEVELS)){const opt=element("option","",l.name+" · "+l.count+" preguntes");opt.value=id;select.append(opt)}select.value=entry.level;select.onchange=()=>{entry.level=select.value;updateSetup()};label.append(select);info.append(label)}root.append(card)});updateSetup()}
-function updateSetup(){$("selectionCount").textContent=selection.length+"/2 seleccionats";$("setupSummary").textContent=selection.map(s=>BANK.find(a=>a.id===s.animeId).title+" · "+LEVELS[s.level].name).join(" / ");$("startDaily").disabled=selection.length!==2}
+function updateSetup(){const slots=$("selectionSlots");slots.replaceChildren();for(let i=0;i<2;i++){const s=selection[i],slot=element("div","selection-slot");slot.append(element("span","slot-number","0"+(i+1)));if(s){const a=BANK.find(x=>x.id===s.animeId);slot.append(artwork(a,"slot-art"));const label=element("div","slot-copy");label.append(element("strong","",a.title),element("small","",LEVELS[s.level].name+" · "+LEVELS[s.level].count+" preguntes"));slot.append(label)}else slot.append(element("strong","muted","Escull un anime"));slots.append(slot)}$("selectionCount").textContent=selection.length+"/2 seleccionats";$("setupSummary").textContent=selection.map(s=>BANK.find(a=>a.id===s.animeId).title+" · "+LEVELS[s.level].name).join(" / ");$("startDaily").disabled=selection.length!==2}
 function openSetup(){currentDay=dateKey();if(validRun(profile.active)&&!profile.dailyRuns[profile.active.day]){run=profile.active;changeView("quiz");renderQuestion();return}if(profile.dailyRuns[currentDay]){renderHome();return}selection=[];renderSetup();changeView("setup")}
 function drawDaily(a,level){const seen=profile.seen[a.id]||[];const qs=drawQuestions(a,level,seen);const candidates=a.questions.filter(q=>q.sound||q.audioFile);if(candidates.length&&!qs.some(q=>q.sound||q.audioFile)){const q=shuffle(candidates)[0],idx=qs.findIndex(x=>x.level===q.level);if(idx>=0)qs[idx]={...q,options:shuffle([q.answer,...q.wrong])}}return shuffle(qs)}
 function startDaily(){const today=dateKey();if(today!==currentDay){renderHome();changeView("home");return}if(profile.dailyRuns[today]||validRun(profile.active)||selection.length!==2||new Set(selection.map(s=>s.animeId)).size!==2)return;const allowed=new Set(dailySelection(today).map(a=>a.id));if(selection.some(x=>!allowed.has(x.animeId)||!LEVELS[x.level]))return;run={day:today,partIndex:0,parts:selection.map(s=>{const a=BANK.find(a=>a.id===s.animeId);return {...s,index:0,answers:[],questions:drawDaily(a,s.level)}})};profile.active=run;persist();changeView("quiz");renderQuestion()}
