@@ -1,47 +1,664 @@
 <!doctype html>
-<html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#141414"><title>The White Room · El teu univers anime</title><style>
-:root{color-scheme:dark;--bg:#0e0e16;--panel:#171721;--line:#2c2b39;--text:#f4f3fa;--muted:#a6a4b8;--accent:#a99aff;--hot:#7660f4}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #d5ccff;outline-offset:3px}a{color:inherit;text-decoration:none}button{color:inherit;border:0;background:none}header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:32px;padding:17px max(5vw,20px);background:#101017f2;border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.logo{font-size:23px;font-weight:850;letter-spacing:-1.3px;white-space:nowrap}.logo span{color:var(--accent)}.logo i{font-style:normal;display:inline-grid;place-items:center;background:var(--hot);width:32px;height:32px;border-radius:10px;font-size:18px;margin-right:8px;color:white}nav{display:flex;gap:18px;align-items:center}nav button{color:var(--muted);padding:5px 0;white-space:nowrap}nav button.active{color:var(--text);box-shadow:0 2px var(--accent)}.search{display:flex;gap:8px;align-items:center;margin-left:auto;max-width:430px;width:100%;border:1px solid var(--line);background:#1b1b27;border-radius:12px;padding:5px 6px 5px 14px}.search input{width:100%;min-width:0;background:none;border:0;color:white;outline:none}.search button,.primary{background:var(--hot);color:white;border-radius:8px;font-weight:700;padding:10px 16px}.search button{padding:8px 12px}.wrap{max-width:1440px;margin:auto;padding:28px 5vw 55px}.hero{position:relative;overflow:hidden;isolation:isolate;border:1px solid #38334b;border-radius:24px;min-height:320px;background:radial-gradient(ellipse at 80% 30%,#50347a 0,transparent 58%),linear-gradient(115deg,#161725,#25213e 70%,#1d1730);display:flex;align-items:center;padding:clamp(25px,5vw,65px)}.hero:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#13131f 5%,#13131fe8 35%,transparent 100%)}.hero-art{position:absolute;right:0;top:0;bottom:0;width:58%;z-index:-2;object-fit:cover;object-position:center 25%;opacity:.8}.hero-copy{max-width:590px}.eyebrow{color:#c1b6ff;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(38px,5vw,67px);line-height:1.04;letter-spacing:-2.8px;margin:12px 0 16px}.hero p{color:#c5c2d5;max-width:460px;margin:0 0 24px}.actions{display:flex;gap:10px;flex-wrap:wrap}.ghost{border:1px solid #4b475d;border-radius:8px;padding:10px 15px;font-weight:650;background:#1f1d2c}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:36px 0 16px}.section-head h2{margin:0;font-size:24px;letter-spacing:-.7px}.muted{color:var(--muted)}.small{font-size:12px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:8px 15px;border-radius:30px}.chip.active{background:#332750;color:#e3d9ff;border-color:#7764b2}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:20px}.card{padding:0;text-align:left;min-width:0;position:relative}.poster{aspect-ratio:2/3;border-radius:13px;overflow:hidden;position:relative;background:linear-gradient(145deg,#2c2550,#151522);border:1px solid #353344;display:grid;place-items:center}.poster img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .25s}.card:hover img{transform:scale(1.05)}.poster .initial{font-size:52px;color:#a89cdd;opacity:.5}.score{position:absolute;right:8px;top:8px;background:#11111cdd;padding:4px 8px;border-radius:6px;color:#ffdb91;font-size:12px;font-weight:700}.card h3{font-size:15px;margin:9px 0 3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.card p{margin:0;color:var(--muted);font-size:12px}.status{padding:18px 0;color:var(--muted)}.empty{padding:32px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted)}.detail{display:none;margin-top:30px;border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:clamp(16px,3vw,32px);scroll-margin-top:135px}.detail.open{display:block}.detail-top{display:flex;align-items:start;gap:23px}.detail-top .poster{width:150px;flex-shrink:0}.detail h2{font-size:clamp(24px,4vw,36px);line-height:1.2;margin:5px 0 10px}.detail-title{flex:1;min-width:0}.close{font-size:22px;border-radius:8px;border:1px solid var(--line);padding:3px 12px}.controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin:25px 0}.controls label{display:grid;gap:5px;color:var(--muted);font-size:12px;font-weight:650}.controls select{width:100%;min-width:0;border:1px solid #39374a;border-radius:9px;background:#101019;padding:12px;color:var(--text)}.watch-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}.watch,.episodes{border:1px solid var(--line);border-radius:14px;padding:18px;background:#111119}.watch h3,.episodes h3{margin:0 0 10px;font-size:17px}.provider{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:9px;margin:8px 0;padding:12px;background:#1c1b29}.provider:hover{border-color:var(--accent)}.episode-list{max-height:300px;overflow:auto;display:grid;gap:6px}.ep{padding:10px;text-align:left;border-radius:8px;background:#1b1a28;display:flex;justify-content:space-between;gap:8px}.ep.active{background:#37295c;outline:1px solid #8973d4}.ep span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.local{margin-top:16px;border-top:1px solid var(--line);padding-top:16px}.local summary{cursor:pointer;color:var(--accent)}video{width:100%;margin-top:12px;background:#000;max-height:420px}footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.hidden{display:none!important}.loading .poster{animation:pulse 1.2s infinite alternate}@keyframes pulse{to{opacity:.5}}@media(max-width:760px){header{flex-wrap:wrap;gap:12px;padding:12px 4vw}nav{margin-left:auto;gap:12px}nav button{font-size:13px}.search{max-width:none;flex-basis:100%}.wrap{padding:18px 4vw 35px}.hero{min-height:285px;padding:25px}.hero h1{letter-spacing:-1.7px}.hero-art{width:80%;opacity:.45}.grid{grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:13px}.section-head{margin-top:25px}.detail-top{gap:12px}.detail-top .poster{width:90px}.controls{grid-template-columns:1fr 1fr}.controls label:first-child{grid-column:1/-1}.watch-grid{grid-template-columns:1fr}.detail{scroll-margin-top:125px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>The White Room · Anime Archive</title>
+<link rel="icon" type="image/webp" href="assets/white-room-logo.webp">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0c0c0d;
+  --bg-soft:#131315;
+  --panel:#17171a;
+  --panel-2:#1f1f24;
+  --line:#313138;
+  --text:#f5f1ec;
+  --muted:#b7b0aa;
+  --accent:#c9a89d;
+  --accent-2:#a23647;
+  --accent-3:#7f2230;
+  --gold:#e7c48d;
+  --shadow:0 20px 50px rgba(0,0,0,.28);
+  --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--text);
+  font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(162,54,71,.12), transparent 30%),
+    radial-gradient(circle at 100% 10%, rgba(201,168,157,.10), transparent 24%),
+    linear-gradient(180deg, #111113 0%, #0a0a0b 100%);
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit}
+button,input,select{outline:none}
+button{cursor:pointer;border:0}
+button,a,input,select{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{
+  position:sticky;top:0;z-index:20;
+  display:flex;align-items:center;gap:24px;flex-wrap:wrap;
+  padding:14px max(4vw,20px);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  background:rgba(9,9,11,.82);
+  backdrop-filter:blur(20px);
+}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand img{width:42px;height:42px;border-radius:12px;object-fit:cover;box-shadow:0 10px 20px rgba(0,0,0,.2)}
+.brand-copy{min-width:0}
+.brand-title{font-weight:900;letter-spacing:1.2px;font-size:18px;white-space:nowrap}
+.brand-sub{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:2.3px}
+nav{display:flex;gap:18px;align-items:center}
+nav button{
+  color:var(--muted);padding:8px 0;background:none;
+  border-bottom:2px solid transparent
+}
+nav button.active{color:var(--text);border-color:var(--accent)}
+.search{
+  margin-left:auto;display:flex;gap:8px;align-items:center;
+  width:min(100%,460px);padding:6px 6px 6px 14px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  border-radius:16px;
+}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--text)}
+.search button,.btn-primary,.btn-secondary,.btn-chip,.retry{
+  transition:transform .18s ease, background .18s ease, border-color .18s ease, opacity .18s ease;
+}
+.search button,.btn-primary{background:linear-gradient(135deg,var(--accent-2),#bf4358);color:#fff;padding:11px 16px;border-radius:11px;font-weight:800}
+.search button:hover,.btn-primary:hover{transform:translateY(-1px)}
+.wrap{max-width:1480px;margin:auto;padding:28px max(4vw,18px) 60px}
+.hero{
+  position:relative;overflow:hidden;isolation:isolate;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;
+  min-height:420px;padding:clamp(28px,4vw,56px);
+  border:1px solid rgba(255,255,255,.08);border-radius:30px;
+  background:
+    linear-gradient(115deg, rgba(15,15,18,.96) 0%, rgba(22,22,26,.92) 44%, rgba(55,49,52,.9) 100%),
+    radial-gradient(circle at 80% 30%, rgba(241,231,223,.18), transparent 42%);
+  box-shadow:var(--shadow);
+}
+.hero::before{
+  content:"";position:absolute;inset:-10% auto auto 44%;width:640px;height:640px;
+  background:url('assets/white-room-logo.webp') center/contain no-repeat;
+  opacity:.12;filter:drop-shadow(0 0 40px rgba(255,255,255,.08));
+  pointer-events:none;
+}
+.eyebrow{font-size:12px;font-weight:900;letter-spacing:3px;text-transform:uppercase;color:var(--accent)}
+.hero h1{margin:12px 0 14px;font-size:clamp(42px,6vw,82px);line-height:.95;letter-spacing:-3px}
+.hero p{margin:0 0 24px;max-width:600px;color:#ddd5cf;font-size:clamp(15px,1.6vw,19px)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn-secondary{
+  background:rgba(255,255,255,.03);color:var(--text);padding:11px 16px;border-radius:11px;font-weight:750;
+  border:1px solid rgba(255,255,255,.14)
+}
+.hero-side{display:grid;gap:18px;align-content:center;justify-items:end}
+.mini-card{
+  width:min(100%,360px);padding:18px;border-radius:22px;
+  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
+  border:1px solid rgba(255,255,255,.08)
+}
+.mini-card h3{margin:0 0 8px;font-size:16px}
+.mini-card p{margin:0;color:var(--muted);font-size:13px}
+.hero-logo{
+  width:min(100%,320px);aspect-ratio:1;border-radius:30px;padding:22px;
+  background:radial-gradient(circle at 50% 50%, rgba(255,255,255,.08), rgba(255,255,255,.01));
+  border:1px solid rgba(255,255,255,.08)
+}
+.hero-logo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 32px rgba(255,255,255,.09))}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:36px 0 14px}
+.section-head h2{margin:4px 0 0;font-size:30px;letter-spacing:-1px}
+.section-head p{margin:0;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.btn-chip{
+  background:var(--panel);color:var(--muted);border:1px solid var(--line);
+  padding:10px 14px;border-radius:999px
+}
+.btn-chip.active{background:rgba(162,54,71,.18);color:var(--text);border-color:#91515c}
+.status-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:13px;min-height:22px;margin-bottom:16px}
+.retry{display:none;background:none;color:var(--accent);padding:0;border-bottom:1px solid transparent}
+.retry.show{display:inline-block}
+.retry:hover{border-color:currentColor}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:18px}
+.card{background:none;padding:0;text-align:left}
+.poster{
+  position:relative;overflow:hidden;border-radius:18px;aspect-ratio:2/3;
+  background:linear-gradient(145deg,#26242a,#151519);
+  border:1px solid rgba(255,255,255,.08);
+}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .22s ease}
+.card:hover .poster img{transform:scale(1.04)}
+.poster .fallback{position:absolute;inset:0;display:grid;place-items:center;padding:18px;font-size:38px;font-weight:900;color:#d9cbc3;opacity:.35;text-align:center}
+.badge{position:absolute;left:10px;top:10px;background:#101011d9;border:1px solid rgba(255,255,255,.08);padding:4px 8px;border-radius:999px;font-size:11px;color:var(--gold);font-weight:800}
+.progress{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.68);border-radius:999px;padding:5px 8px;font-size:11px;font-weight:800}
+.card h3{font-size:15px;line-height:1.3;margin:10px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:39px}
+.card p{margin:0;color:var(--muted);font-size:12px}
+.empty{padding:34px;border:1px dashed rgba(255,255,255,.14);border-radius:20px;text-align:center;color:var(--muted)}
+.detail{
+  display:none;margin-top:34px;padding:24px;border-radius:28px;
+  background:linear-gradient(180deg,var(--panel),#111113);
+  border:1px solid rgba(255,255,255,.08);
+  box-shadow:var(--shadow);scroll-margin-top:120px
+}
+.detail.open{display:block}
+.detail-grid{display:grid;grid-template-columns:190px 1fr auto;gap:22px;align-items:start}
+.detail .poster{width:190px}
+.detail h2{margin:6px 0 10px;font-size:clamp(28px,4vw,42px);line-height:1.05;letter-spacing:-1.2px}
+.detail-meta,.synopsis,.note{color:var(--muted)}
+.synopsis{max-width:880px;margin:8px 0 18px}
+.favorite-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.favorite,.ghost-btn,.close-btn,.watch-mark{
+  background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12);
+  color:var(--text);padding:10px 14px;border-radius:12px
+}
+.favorite.active{background:rgba(162,54,71,.18);border-color:#91515c}
+.close-btn{font-size:24px;padding:6px 14px}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin:22px 0}
+.controls label{display:grid;gap:6px;color:var(--muted);font-size:12px;font-weight:700}
+.controls select{padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:#101013;color:var(--text)}
+.watch-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.box{padding:18px;border-radius:18px;background:#101013;border:1px solid rgba(255,255,255,.08)}
+.box h3{margin:0 0 8px;font-size:18px}
+.provider{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:#17171b}
+.provider:hover{border-color:#8d515d}
+.episode-list{display:grid;gap:8px;max-height:360px;overflow:auto;padding-right:4px}
+.ep{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:12px;background:#18181d;color:var(--text);border:1px solid transparent;text-align:left}
+.ep.active{background:rgba(162,54,71,.18);border-color:#91515c}
+.ep span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.local{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+.local summary{cursor:pointer;color:var(--accent)}
+video{width:100%;margin-top:12px;background:#000;max-height:420px;border-radius:12px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:12px}
+.hidden{display:none !important}
+.skeleton .poster,.skeleton .line{position:relative;overflow:hidden;background:#202026}
+.skeleton .poster::after,.skeleton .line::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent);animation:shimmer 1.4s infinite}
+.skeleton .poster{aspect-ratio:2/3;border-radius:18px;border:1px solid rgba(255,255,255,.06)}
+.skeleton .line{height:12px;margin-top:10px;border-radius:8px}.skeleton .line.w2{width:72%}
+@keyframes shimmer{100%{transform:translateX(100%)}}
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-side{justify-items:start}
+  .hero::before{inset:auto -80px -100px auto;width:380px;height:380px;opacity:.09}
+  .detail-grid{grid-template-columns:140px 1fr;grid-template-areas:"poster title" "close close"}
+}
+@media (max-width:760px){
+  header{gap:12px;padding:12px 14px}
+  .brand img{width:36px;height:36px}
+  .brand-title{font-size:16px}
+  nav{order:3;width:100%}
+  .search{order:2;margin-left:0;width:100%}
+  .wrap{padding:18px 14px 40px}
+  .hero{padding:26px 20px;border-radius:26px}
+  .hero h1{letter-spacing:-2px}
+  .hero-logo{width:220px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
+  .detail{padding:18px;border-radius:22px}
+  .detail-grid{display:block}
+  .detail .poster{width:120px;margin-bottom:14px}
+  .controls{grid-template-columns:1fr}
+  .watch-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important;animation:none !important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#" id="home">
+    <img src="assets/white-room-logo.webp" alt="The White Room logo">
+    <div class="brand-copy">
+      <div class="brand-title">THE WHITE ROOM</div>
+      <div class="brand-sub">Anime archive</div>
+    </div>
+  </a>
+  <nav aria-label="Navegació principal">
+    <button class="active" id="discover">Descobreix</button>
+    <button id="saved">La meva llista</button>
+  </nav>
+  <form class="search" id="searchForm">
+    <span aria-hidden="true">⌕</span>
+    <input id="query" type="search" placeholder="Busca un anime..." aria-label="Cerca un anime" maxlength="100">
+    <button type="submit">Cerca</button>
+  </form>
+</header>
 
-/* White Room — editorial monochrome / burgundy */
-:root{--bg:#111113;--panel:#1b1b1e;--line:#303035;--text:#f4f2ee;--muted:#b6b2b0;--accent:#e0c3bb;--hot:#a03346}
-body{background:radial-gradient(ellipse at 70% 0%,#252125 0,transparent 42%),var(--bg)}
-header{background:#141416f5;gap:26px}.logo{font-size:19px;letter-spacing:1.6px;font-weight:850}.logo i{background:#f1eee8;color:#242126;border-radius:4px;margin-right:10px}.logo span{color:#f1eee8}
-.search{background:#222225;border-color:#39393d}.search button,.primary{background:#a03346;color:#fff}.ghost{background:#252427;border-color:#61575a}
-.hero{background:linear-gradient(115deg,#161618 24%,#343034 61%,#e0dbd2 100%);border-color:#3e3a3b;border-radius:8px;min-height:380px}
-.hero:after{background:linear-gradient(90deg,#18181b 4%,#18181bf7 27%,#18181b70 61%,#18181b25 100%)}
-.hero-art{opacity:.68;filter:saturate(.6);object-position:center 25%}
-.hero h1{font-weight:850;letter-spacing:-.055em}.eyebrow{color:#e0c3bb;letter-spacing:2.6px}.hero p{color:#d8d3d0}
-.poster{background:linear-gradient(145deg,#343034,#1d1d21);border-color:#454045;border-radius:7px}.poster .initial{color:#d7c4c0}.score{background:#171719e5;color:#f1d8b7}
-.chip{border-radius:5px}.chip.active{background:#4a2630;border-color:#a85c69;color:#fff0ef}
-.detail{border-radius:10px}.controls select{background:#202024;border-color:#48434a}.watch,.episodes{background:#161618}.provider,.ep{background:#232326}.ep.active{background:#502934;outline-color:#ab6370}
-button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline-color:#f0c4c7}
-@media(max-width:760px){header{gap:10px}.logo{font-size:14px;letter-spacing:.7px}.logo i{width:26px;height:26px;margin-right:6px}.hero{min-height:310px}.hero-art{opacity:.43}.hero h1{font-size:clamp(34px,8vw,48px)}nav{gap:10px}}
-</style></head><body><header><a class="logo" href="#" id="home"><i aria-hidden="true">◈</i>THE WHITE<span> ROOM</span></a><nav aria-label="Navegació"><button class="active" id="discover">Descobreix</button><button id="saved">La meva llista</button></nav><form class="search" id="searchForm"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Busca un anime..." aria-label="Cerca un anime" maxlength="100"><button>Cerca</button></form></header><main class="wrap"><section class="hero"><img id="heroArt" class="hero-art hidden" alt=""><div class="hero-copy"><div class="eyebrow">WHITE ROOM / ANIME ARCHIVE</div><h1>Cada història.<br>Un nou món.</h1><p>Descobreix noves sèries, tria la temporada i el capítol, i troba on veure'ls de manera oficial.</p><div class="actions"><button class="primary" id="explore">Explora el catàleg →</button><button class="ghost" id="featured">Classroom of the Elite</button></div></div></section><section id="catalog"><div class="section-head"><div><div class="eyebrow">CATÀLEG</div><h2 id="catalogTitle">Animes populars</h2></div><span class="muted small" id="count"></span></div><div class="filters" id="filters"><button class="chip active" data-genre="">Tots</button><button class="chip" data-genre="2">Aventura</button><button class="chip" data-genre="4">Comèdia</button><button class="chip" data-genre="10">Fantasia</button><button class="chip" data-genre="30">Esports</button><button class="chip" data-genre="36">Vida quotidiana</button></div><div class="status" id="status" role="status" aria-live="polite"></div><div class="grid" id="cards"></div><div class="actions" style="margin-top:22px"><button class="ghost hidden" id="more">Carrega més animes</button></div></section><section class="detail" id="detail" aria-label="Detalls de l'anime"><div class="detail-top"><div class="poster" id="detailPoster"></div><div class="detail-title"><div class="eyebrow">FITXA DE LA SÈRIE</div><h2 id="detailName"></h2><p class="muted" id="detailMeta"></p><button class="ghost" id="favorite">＋ Desa a la meva llista</button></div><button class="close" id="close" aria-label="Tanca la fitxa">×</button></div><div class="controls"><label>Temporada / part<select id="season"></select></label><label>Capítol<select id="episode"></select></label><label>Idioma preferit<select id="language"><option value="ja">Japonès</option><option value="ca">Català</option><option value="es">Castellà</option><option value="en">Anglès</option><option value="fr">Francès</option><option value="es-419">Espanyol llatí</option></select></label></div><div class="watch-grid"><div class="watch"><h3 id="watchTitle">On veure'l</h3><p class="muted small" id="watchNote"></p><div id="providers"></div><button class="ghost" id="watched">Marca el capítol com a vist</button><details class="local"><summary>Reprodueix un fitxer de vídeo propi o autoritzat</summary><p class="small muted">El fitxer es reprodueix només al teu dispositiu, sense pujar-lo a cap servidor.</p><input type="file" id="videoFile" accept="video/*" aria-label="Fitxer de vídeo"><video controls playsinline class="hidden" id="player"></video></details></div><div class="episodes"><h3>Capítols</h3><div id="episodeList" class="episode-list"></div></div></div></section><footer>The White Room · Web sense anuncis propis. Metadades de <a href="https://jikan.moe/" target="_blank" rel="noopener noreferrer">Jikan</a> / MyAnimeList. La disponibilitat, l'àudio i els anuncis de plataformes externes poden variar segons el país i el pla. No allotgem capítols.</footer></main>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">White Room / Anime Archive</div>
+      <h1>Cada història.<br>Un nou món.</h1>
+      <p>Descobreix el teu pròxim anime. Explora el catàleg, troba la temporada i el capítol i consulta les plataformes oficials.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" id="explore">Explora el catàleg →</button>
+        <button class="btn-secondary" id="featured">Classroom of the Elite</button>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="hero-logo"><img src="assets/white-room-logo.webp" alt="Símbol de The White Room"></div>
+      <div class="mini-card">
+        <h3>El teu espai anime</h3>
+        <p>Desa les teves sèries preferides i continua des de l’últim capítol.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Catàleg</div>
+        <h2 id="catalogTitle">Animes populars</h2>
+        <p id="subTitle">Explora títols aptes i filtra per gènere.</p>
+      </div>
+      <div class="muted" id="count">0 animes</div>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="btn-chip active" data-genre="">Tots</button>
+      <button class="btn-chip" data-genre="2">Aventura</button>
+      <button class="btn-chip" data-genre="4">Comèdia</button>
+      <button class="btn-chip" data-genre="10">Fantasia</button>
+      <button class="btn-chip" data-genre="30">Esports</button>
+      <button class="btn-chip" data-genre="36">Vida quotidiana</button>
+      <button class="btn-chip" data-genre="22">Romanç</button>
+      <button class="btn-chip" data-genre="8">Drama</button>
+    </div>
+
+    <div class="status-bar">
+      <div id="status" role="status" aria-live="polite">Preparant catàleg...</div>
+      <button class="retry" id="retryBtn" type="button">Torna-ho a provar</button>
+    </div>
+
+    <div class="grid" id="cards"></div>
+    <div class="hero-actions" style="margin-top:20px">
+      <button class="btn-secondary hidden" id="more" type="button">Carrega més</button>
+    </div>
+  </section>
+
+  <section class="detail" id="detail" aria-label="Detalls de l’anime">
+    <div class="detail-grid">
+      <div class="poster" id="detailPoster"></div>
+      <div>
+        <div class="eyebrow">Fitxa de la sèrie</div>
+        <h2 id="detailName"></h2>
+        <div class="detail-meta" id="detailMeta"></div>
+        <p class="synopsis" id="detailSynopsis"></p>
+        <div class="favorite-row">
+          <button class="favorite" id="favorite" type="button">＋ Desa a la meva llista</button>
+          <button class="watch-mark" id="watched" type="button">Marca el capítol com a vist</button>
+        </div>
+      </div>
+      <button class="close-btn" id="close" type="button" aria-label="Tanca la fitxa">×</button>
+    </div>
+
+    <div class="controls">
+      <label>Temporada / part<select id="season"></select></label>
+      <label>Capítol<select id="episode"></select></label>
+      <label>Idioma preferit<select id="language">
+        <option value="ja">Japonès</option>
+        <option value="ca">Català</option>
+        <option value="es">Castellà</option>
+        <option value="en">Anglès</option>
+        <option value="fr">Francès</option>
+        <option value="es-419">Espanyol llatí</option>
+      </select></label>
+    </div>
+
+    <div class="watch-grid">
+      <div class="box">
+        <h3 id="watchTitle">On veure’l</h3>
+        <p class="note" id="watchNote"></p>
+        <div id="providers"></div>
+        <details class="local">
+          <summary>Reprodueix un fitxer de vídeo propi o autoritzat</summary>
+          <p class="note">El fitxer només es reprodueix al teu dispositiu. No es puja a cap servidor.</p>
+          <input type="file" id="videoFile" accept="video/*" aria-label="Fitxer de vídeo">
+          <video controls playsinline class="hidden" id="player"></video>
+        </details>
+      </div>
+      <div class="box">
+        <h3>Capítols</h3>
+        <div class="episode-list" id="episodeList"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    THE WHITE ROOM · Metadades de Jikan / MyAnimeList. Aquesta web no allotja capítols. La disponibilitat del doblatge, la temporada concreta i els anuncis depenen de cada plataforma externa.
+  </footer>
+</main>
+
 <script>
 'use strict';
-const $=id=>document.getElementById(id), API='https://api.jikan.moe/v4';
-const ratings=new Set(['G - All Ages','PG - Children','PG-13 - Teens 13 or older']);
-const safe=a=>a&&ratings.has(a.rating)&&!(a.genres||[]).concat(a.explicit_genres||[]).some(g=>[9,12,49,28].includes(g.mal_id));
-const name=a=>a.title_english||a.title||'Anime';
-function stored(key,fallback){try{return JSON.parse(localStorage.getItem('av-'+key))??fallback}catch{return fallback}}
-function save(key,value){try{localStorage.setItem('av-'+key,JSON.stringify(value))}catch{}}
-let favorites=stored('favorites',{}),history=stored('history',{});let items=[],page=1,genre='',term='',mode='discover',current=null,parts=[],episodes=[],providers=[],searchSeq=0,detailSeq=0,videoUrl=null;let cache=new Map(),queue=Promise.resolve(),last=0;
-function api(path){if(cache.has(path))return cache.get(path);const task=queue.catch(()=>{}).then(async()=>{let delay=Math.max(0,420-(Date.now()-last));if(delay)await new Promise(r=>setTimeout(r,delay));last=Date.now();const res=await fetch(API+path,{signal:AbortSignal.timeout(15000)});if(!res.ok)throw Error(res.status===429?'Massa peticions. Torna-ho a provar.':'No es pot consultar el catàleg.');return res.json()});queue=task;cache.set(path,task);task.catch(()=>cache.delete(path));return task}
-function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
-function photo(a){return a.images?.webp?.large_image_url||a.images?.jpg?.large_image_url||''}
-function poster(node,a){node.replaceChildren(el('span','initial',name(a).slice(0,1)));const src=photo(a);if(src&&/^https:\/\/cdn\.myanimelist\.net\//.test(src)){const im=el('img');im.src=src;im.alt='';im.loading='lazy';im.onerror=()=>im.remove();node.append(im)}}
-function metadata(a){return [a.type,a.year||a.aired?.prop?.from?.year,a.episodes?a.episodes+' cap.':null].filter(Boolean).join(' · ')}
-function render(){const root=$('cards');root.replaceChildren();$('count').textContent=items.length+' animes';for(const a of items){const card=el('button','card');card.type='button';const p=el('div','poster');poster(p,a);if(a.score)p.append(el('span','score','★ '+a.score.toFixed(1)));card.append(p,el('h3','',name(a)),el('p','',metadata(a)));card.onclick=()=>openAnime(a);root.append(card)}if(!items.length)root.append(el('div','empty',mode==='saved'?'Encara no has desat cap anime.':'No hi ha resultats disponibles. Prova un altre títol.'))}
-async function load(reset=true){const seq=++searchSeq;if(reset){page=1;items=[];render()}$('status').textContent='Carregant catàleg…';$('more').classList.add('hidden');try{const params=new URLSearchParams({sfw:'true',limit:'24',page:String(page),order_by:term?'popularity':'members',sort:term?'asc':'desc'});if(term)params.set('q',term);if(genre)params.set('genres',genre);const r=await api('/anime?'+params);if(seq!==searchSeq)return;const next=(r.data||[]).filter(safe);items=[...new Map([...items,...next].map(a=>[a.mal_id,a])).values()];render();$('status').textContent=items.length?'':'No hi ha resultats aptes en aquesta pàgina.';if(r.pagination?.has_next_page)$('more').classList.remove('hidden');if(!term&&!genre&&items[0]){const src=photo(items[0]);if(/^https:\/\/cdn\.myanimelist\.net\//.test(src)){$('heroArt').src=src;$('heroArt').classList.remove('hidden')}}}catch(e){if(seq===searchSeq)$('status').textContent='No s’ha pogut carregar el catàleg. '+e.message+' Torna a prémer Cerca.'}}
-function nav(newMode){mode=newMode;$('discover').classList.toggle('active',mode==='discover');$('saved').classList.toggle('active',mode==='saved');$('filters').classList.toggle('hidden',mode==='saved');$('more').classList.add('hidden');if(mode==='saved'){++searchSeq;items=Object.values(favorites).filter(safe);$('catalogTitle').textContent='La meva llista';$('status').textContent='';render()}else{$('catalogTitle').textContent=term?'Resultats de «'+term+'»':'Animes populars';load()}}
-function selectOptions(node,choices){node.replaceChildren(...choices.map(([value,label])=>{const o=el('option','',label);o.value=value;return o}));node.disabled=!choices.length}
-function updateFavorite(){if(current)$('favorite').textContent=favorites[current.mal_id]?'✓ Desat · Treu de la llista':'＋ Desa a la meva llista'}
-async function openAnime(a){if(!safe(a))return;const seq=++detailSeq;current=a;parts=[a];episodes=[];providers=[];$('detail').classList.add('open');$('detail').scrollIntoView({behavior:'smooth',block:'start'});showPart(a);selectOptions($('season'),[[a.mal_id,name(a)]]);try{const r=await api('/anime/'+a.mal_id+'/full');if(seq!==detailSeq)return;const full=r.data;if(!safe(full))return;current=full;parts=[full];showPart(full);loadPartData(full,seq);const related=(full.relations||[]).filter(x=>['Prequel','Sequel'].includes(x.relation)).flatMap(x=>x.entry||[]).filter(x=>x.type==='anime').slice(0,8);for(const ref of related){if(seq!==detailSeq)break;try{const rr=await api('/anime/'+ref.mal_id);if(seq!==detailSeq)return;if(safe(rr.data)&&!parts.some(p=>p.mal_id===rr.data.mal_id))parts.push(rr.data)}catch{}}if(seq!==detailSeq)return;parts.sort((x,y)=>(x.aired?.from||'9999').localeCompare(y.aired?.from||'9999'));selectOptions($('season'),parts.map(p=>[p.mal_id,name(p)+(p.year?' ('+p.year+')':'')]));$('season').value=String(current.mal_id)}catch(e){if(seq===detailSeq){$('watchNote').textContent='No s’han pogut carregar les dades completes.';loadPartData(a,seq)}}}
-function showPart(a){current=a;poster($('detailPoster'),a);$('detailName').textContent=name(a);$('detailMeta').textContent=[metadata(a),a.rating,(a.genres||[]).map(g=>g.name).join(' / ')].filter(Boolean).join(' · ');updateFavorite();selectOptions($('episode'),[]);$('episodeList').replaceChildren(el('p','muted small','Carregant capítols…'));$('providers').replaceChildren();$('watchNote').textContent='Buscant fonts oficials…';$('watched').disabled=true}
-const allowed=['crunchyroll.com','netflix.com','primevideo.com','amazon.com','disneyplus.com','hulu.com','hidive.com','animeonegai.com','3cat.cat','rtve.es','youtube.com','youtu.be','bilibili.tv','tubitv.com','pluto.tv','apple.com','max.com','adn.moe','animedigitalnetwork.fr','hoopladigital.com'];
-function official(s){try{const u=new URL(s.url);return u.protocol==='https:'&&allowed.some(d=>u.hostname===d||u.hostname.endsWith('.'+d))}catch{return false}}
-async function loadPartData(a,seq){let stream=[],list=[];try{stream=(a.streaming||[]).filter(official);if(!stream.length)stream=((await api('/anime/'+a.mal_id+'/streaming')).data||[]).filter(official)}catch{}if(seq!==detailSeq)return;providers=stream;try{const r=await api('/anime/'+a.mal_id+'/episodes?page=1');list=r.data||[]}catch{}if(seq!==detailSeq)return;const total=Math.min(a.episodes||list.length,2000);episodes=Array.from({length:total},(_,i)=>({id:i+1,title:''}));for(const e of list){if(e.mal_id>=1&&e.mal_id<=total)episodes[e.mal_id-1].title=e.title||''}selectOptions($('episode'),episodes.map(e=>[e.id,'Capítol '+e.id]));const last=history[a.mal_id];if(last&&last<total)$('episode').value=String(last+1);renderWatch();if(!episodes.length)$('episodeList').replaceChildren(el('p','muted small','No hi ha capítols registrats.'));else renderEpisodes()}
-function renderEpisodes(){const root=$('episodeList');root.replaceChildren();const selected=Number($('episode').value);for(const e of episodes){const btn=el('button','ep'+(selected===e.id?' active':''));btn.append(el('span','',''+String(e.id).padStart(2,'0')+' · '+(e.title||'Capítol '+e.id)),el('span','',e.id<=Number(history[current.mal_id]||0)?'✓':'›'));btn.onclick=()=>{$('episode').value=String(e.id);renderWatch();renderEpisodes()};root.append(btn)}}
-function renderWatch(){const e=$('episode').value,language=$('language').selectedOptions[0]?.textContent||'Japonès';$('watchTitle').textContent=e?'Capítol '+e+' · '+language:'On veure’l';$('watchNote').textContent='Idioma preferit: '+language+'. Les fonts següents són enllaços de la sèrie, no capítols verificats. Comprova l’idioma, la temporada i els anuncis a la plataforma.';$('providers').replaceChildren();if(!providers.length)$('providers').append(el('p','muted small','No hi ha fonts oficials verificables al catàleg per a aquesta sèrie.'));for(const s of providers){const a=el('a','provider');a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';a.append(el('span','',s.name||'Plataforma oficial'),el('span','small','Obre ↗'));$('providers').append(a)}$('watched').disabled=!e;$('watched').textContent=e&&Number(history[current.mal_id]||0)>=Number(e)?'✓ Capítol vist':'Marca el capítol com a vist'}
-$('season').onchange=async()=>{const p=parts.find(x=>String(x.mal_id)===$('season').value);if(p){const seq=++detailSeq;showPart(p);await loadPartData(p,seq)}};$('episode').onchange=()=>{renderWatch();renderEpisodes()};$('language').value=stored('language','ja');$('language').onchange=()=>{save('language',$('language').value);if(current)renderWatch()};$('favorite').onclick=()=>{if(!current)return;if(favorites[current.mal_id])delete favorites[current.mal_id];else favorites[current.mal_id]=current;save('favorites',favorites);updateFavorite();if(mode==='saved')nav('saved')};$('watched').onclick=()=>{if(current&&$('episode').value){history[current.mal_id]=Math.max(Number(history[current.mal_id]||0),Number($('episode').value));save('history',history);renderWatch();renderEpisodes()}};$('close').onclick=()=>{++detailSeq;$('detail').classList.remove('open');$('player').pause()};$('videoFile').onchange=()=>{const f=$('videoFile').files[0];if(!f)return;if(videoUrl)URL.revokeObjectURL(videoUrl);videoUrl=URL.createObjectURL(f);$('player').src=videoUrl;$('player').classList.remove('hidden')};$('searchForm').onsubmit=e=>{e.preventDefault();term=$('query').value.trim();nav('discover');$('catalog').scrollIntoView({behavior:'smooth'})};$('discover').onclick=()=>{term='';$('query').value='';nav('discover')};$('saved').onclick=()=>nav('saved');$('home').onclick=e=>{e.preventDefault();$('discover').click();window.scrollTo({top:0,behavior:'smooth'})};$('explore').onclick=()=>$('catalog').scrollIntoView({behavior:'smooth'});$('featured').onclick=()=>{genre='';for(const c of $('filters').children)c.classList.toggle('active',c.dataset.genre==='');$('query').value='Classroom of the Elite';$('searchForm').requestSubmit()};$('filters').onclick=e=>{const b=e.target.closest('button[data-genre]');if(!b)return;genre=b.dataset.genre;for(const c of $('filters').children)c.classList.toggle('active',c===b);load()};$('more').onclick=()=>{page++;load(false)};nav('discover');
-</script></body></html>
+const $ = (id) => document.getElementById(id);
+const API = 'https://api.jikan.moe/v4';
+const ratings = new Set(['G - All Ages','PG - Children','PG-13 - Teens 13 or older']);
+const allowedDomains = ['crunchyroll.com','netflix.com','primevideo.com','amazon.com','disneyplus.com','hulu.com','hidive.com','animeonegai.com','3cat.cat','rtve.es','youtube.com','youtu.be','bilibili.tv','tubitv.com','pluto.tv','apple.com','max.com','adn.moe','animedigitalnetwork.fr','hoopladigital.com'];
+const state = { favorites: stored('favorites',{}), history: stored('history',{}), language: stored('language','ja'), items: [], page:1, genre:'', term:'', mode:'discover', current:null, parts:[], episodes:[], providers:[], searchToken:0, detailToken:0, videoUrl:null, cache:new Map(), chain:Promise.resolve(), lastReq:0 };
+$('language').value = state.language;
+function stored(key, fallback){ try{ const raw = localStorage.getItem('twr-'+key) || localStorage.getItem('av-'+key); return raw ? JSON.parse(raw) : fallback; }catch{ return fallback; } }
+function save(key, value){ try{ localStorage.setItem('twr-'+key, JSON.stringify(value)); }catch{} }
+function safeAnime(a){ return a && ratings.has(a.rating) && !((a.genres||[]).concat(a.explicit_genres||[]).some(g => [9,12,49,28].includes(g.mal_id))); }
+function animeName(a){ return a?.title_english || a?.title || a?.title_japanese || 'Anime'; }
+function photo(a){ return a?.images?.webp?.large_image_url || a?.images?.jpg?.large_image_url || ''; }
+function meta(a){ return [a?.type, a?.year || a?.aired?.prop?.from?.year, a?.episodes ? a.episodes + ' cap.' : null].filter(Boolean).join(' · '); }
+function officialProvider(item){ try{ const u = new URL(item.url); return u.protocol === 'https:' && allowedDomains.some(d => u.hostname === d || u.hostname.endsWith('.'+d)); }catch{ return false; } }
+async function api(path){
+  if(state.cache.has(path)) return state.cache.get(path);
+  const task = state.chain.catch(()=>{}).then(async()=>{
+    const wait = Math.max(0, 450 - (Date.now() - state.lastReq));
+    if(wait) await new Promise(r=>setTimeout(r, wait));
+    state.lastReq = Date.now();
+    let res;
+    try{
+      if(typeof AbortSignal !== 'undefined' && AbortSignal.timeout){
+        res = await fetch(API + path, { signal: AbortSignal.timeout(15000) });
+      }else{
+        const ctrl = new AbortController();
+        const to = setTimeout(()=>ctrl.abort(), 15000);
+        res = await fetch(API + path, { signal: ctrl.signal });
+        clearTimeout(to);
+      }
+    }catch(err){
+      throw new Error('No s’ha pogut connectar amb el catàleg.');
+    }
+    if(!res.ok){
+      if(res.status === 429) throw new Error('Massa peticions. Espera uns segons i torna-ho a provar.');
+      throw new Error('Error ' + res.status + ' en carregar el catàleg.');
+    }
+    return res.json();
+  });
+  state.chain = task;
+  state.cache.set(path, task);
+  task.catch(()=>state.cache.delete(path));
+  return task;
+}
+function create(tag, cls, text){ const n = document.createElement(tag); if(cls) n.className = cls; if(text !== undefined) n.textContent = text; return n; }
+function setStatus(text, retry=false){ $('status').textContent = text; $('retryBtn').classList.toggle('show', retry); }
+function renderSkeleton(){
+  const root = $('cards'); root.replaceChildren();
+  for(let i=0;i<8;i++){
+    const card = create('div','skeleton');
+    card.append(create('div','poster'), create('div','line'), create('div','line w2'));
+    root.append(card);
+  }
+}
+function fillPoster(node, anime){
+  node.innerHTML = '';
+  node.append(create('div','fallback', animeName(anime).split(/\s+/).slice(0,2).map(x=>x[0]||'').join('')));
+  const src = photo(anime);
+  if(/^https:\/\/cdn\.myanimelist\.net\//.test(src)){
+    const im = create('img');
+    im.src = src;
+    im.alt = animeName(anime);
+    im.loading = 'lazy';
+    im.onerror = ()=> im.remove();
+    node.append(im);
+  }
+}
+function renderCards(){
+  const root = $('cards');
+  root.replaceChildren();
+  $('count').textContent = state.items.length + ' animes';
+  if(!state.items.length){
+    root.append(create('div','empty', state.mode === 'saved' ? 'Encara no has desat cap anime.' : 'No hi ha resultats. Prova una altra cerca o canvia el filtre.'));
+    return;
+  }
+  for(const anime of state.items){
+    const card = create('button','card');
+    card.type = 'button';
+    const poster = create('div','poster');
+    fillPoster(poster, anime);
+    if(anime.score) poster.append(create('div','badge','★ ' + Number(anime.score).toFixed(1)));
+    const seen = Number(state.history[anime.mal_id] || 0);
+    if(seen) poster.append(create('div','progress','Vist fins al ' + seen));
+    card.append(poster, create('h3','',animeName(anime)), create('p','',meta(anime)));
+    card.onclick = ()=> openAnime(anime);
+    root.append(card);
+  }
+}
+async function loadCatalog(reset=true){
+  const token = ++state.searchToken;
+  if(reset){ state.page = 1; state.items = []; renderSkeleton(); }
+  $('more').classList.add('hidden');
+  setStatus('Carregant catàleg...');
+  try{
+    const params = new URLSearchParams({ sfw:'true', limit:'24', page:String(state.page) });
+    let path;
+    if(state.term){
+      params.set('q', state.term);
+      params.set('order_by','popularity');
+      params.set('sort','asc');
+      if(state.genre) params.set('genres', state.genre);
+      path = '/anime?' + params.toString();
+    }else{
+      params.set('order_by','members');
+      params.set('sort','desc');
+      if(state.genre) params.set('genres', state.genre);
+      path = '/anime?' + params.toString();
+    }
+    const json = await api(path);
+    if(token !== state.searchToken) return;
+    const incoming = (json.data || []).filter(safeAnime);
+    const map = new Map([...state.items, ...incoming].map(a=>[a.mal_id,a]));
+    state.items = [...map.values()];
+    renderCards();
+    setStatus(state.items.length ? '' : 'No hi ha resultats en aquesta pàgina.');
+    $('more').classList.toggle('hidden', !json.pagination?.has_next_page);
+    if(!state.term){
+      const featured = state.items.find(a => photo(a));
+      if(featured){
+        const art = $('heroArt');
+      }
+    }
+  }catch(err){
+    if(token !== state.searchToken) return;
+    renderCards();
+    setStatus(err.message + ' Pots tornar-ho a provar.', true);
+  }
+}
+function setMode(mode){
+  state.mode = mode;
+  $('discover').classList.toggle('active', mode === 'discover');
+  $('saved').classList.toggle('active', mode === 'saved');
+  $('filters').classList.toggle('hidden', mode === 'saved');
+  $('subTitle').textContent = mode === 'saved' ? 'Animes desats per tu.' : 'Explora títols aptes i filtra per gènere.';
+  $('catalogTitle').textContent = mode === 'saved' ? 'La meva llista' : (state.term ? 'Resultats de “' + state.term + '”' : 'Animes populars');
+  if(mode === 'saved'){
+    ++state.searchToken;
+    state.items = Object.values(state.favorites).filter(safeAnime);
+    setStatus('');
+    $('more').classList.add('hidden');
+    renderCards();
+  }else loadCatalog(true);
+}
+function setOptions(select, options){
+  select.innerHTML = '';
+  for(const [value,label] of options){
+    const o = create('option','',label);
+    o.value = value;
+    select.append(o);
+  }
+  select.disabled = !options.length;
+}
+function updateFavoriteButton(){
+  const active = !!state.favorites[state.current?.mal_id];
+  $('favorite').classList.toggle('active', active);
+  $('favorite').textContent = active ? '✓ Desat · Treu de la llista' : '＋ Desa a la meva llista';
+}
+function markWatchedLabel(){
+  const ep = Number($('episode').value || 0);
+  if(!state.current || !ep){ $('watched').textContent = 'Marca el capítol com a vist'; return; }
+  $('watched').textContent = Number(state.history[state.current.mal_id] || 0) >= ep ? '✓ Capítol vist' : 'Marca el capítol com a vist';
+}
+function showPart(anime){
+  state.current = anime;
+  fillPoster($('detailPoster'), anime);
+  $('detailName').textContent = animeName(anime);
+  $('detailMeta').textContent = [meta(anime), anime.rating, (anime.genres||[]).map(g=>g.name).join(' / ')].filter(Boolean).join(' · ');
+  $('detailSynopsis').textContent = anime.synopsis || 'No hi ha sinopsi disponible.';
+  setOptions($('season'), state.parts.map(p=>[p.mal_id,animeName(p)])); $('season').value=String(anime.mal_id);
+  setOptions($('episode'), []);
+  $('episodeList').replaceChildren(create('p','note','Carregant capítols...'));
+  $('providers').replaceChildren();
+  $('watchTitle').textContent = 'On veure’l';
+  $('watchNote').textContent = 'Buscant plataformes oficials i informació dels capítols...';
+  updateFavoriteButton();
+  markWatchedLabel();
+}
+async function openAnime(anime){
+  if(!safeAnime(anime)) return;
+  const token = ++state.detailToken;
+  state.parts = [anime]; state.providers = []; state.episodes = [];
+  $('detail').classList.add('open');
+  $('detail').scrollIntoView({behavior:'smooth', block:'start'});
+  showPart(anime);
+  try{
+    const full = (await api('/anime/' + anime.mal_id + '/full')).data;
+    if(token !== state.detailToken) return;
+    if(full && safeAnime(full)) anime = full;
+    state.current = anime;
+    showPart(anime);
+    const related = (anime.relations || [])
+      .filter(x => ['Prequel','Sequel'].includes(x.relation))
+      .flatMap(x => x.entry || [])
+      .filter(x => x.type === 'anime')
+      .slice(0,8);
+    for(const ref of related){
+      try{
+        const extra = (await api('/anime/' + ref.mal_id)).data;
+        if(token !== state.detailToken) return;
+        if(extra && safeAnime(extra) && !state.parts.some(p => p.mal_id === extra.mal_id)) state.parts.push(extra);
+      }catch{}
+    }
+    state.parts.sort((a,b)=>(a.aired?.from || '9999').localeCompare(b.aired?.from || '9999'));
+    setOptions($('season'), state.parts.map(p => [p.mal_id, animeName(p) + (p.year ? ' ('+p.year+')' : '')]));
+    $('season').value = String(anime.mal_id);
+    await loadPartData(anime, token);
+  }catch{
+    if(token !== state.detailToken) return;
+    await loadPartData(anime, token);
+  }
+}
+async function loadPartData(anime, token){
+  let streaming = [];
+  let eps = [];
+  try{
+    streaming = (anime.streaming || []).filter(officialProvider);
+    if(!streaming.length){
+      const s = await api('/anime/' + anime.mal_id + '/streaming');
+      streaming = (s.data || []).filter(officialProvider);
+    }
+  }catch{}
+  if(token !== state.detailToken) return;
+  state.providers = streaming;
+  try{
+    const firstPage = await api('/anime/' + anime.mal_id + '/episodes?page=1');
+    eps = firstPage.data || [];
+  }catch{}
+  if(token !== state.detailToken) return;
+  const total = Math.min(anime.episodes || eps.length || 0, 500);
+  state.episodes = Array.from({length: total}, (_,i)=>({id:i+1,title:''}));
+  for(const e of eps){
+    if(e.mal_id >= 1 && e.mal_id <= total) state.episodes[e.mal_id - 1].title = e.title || '';
+  }
+  setOptions($('episode'), state.episodes.map(e => [e.id, 'Capítol ' + e.id]));
+  if(state.episodes.length){
+    const next = Math.min(Number(state.history[anime.mal_id] || 0) + 1, state.episodes.length);
+    $('episode').value = String(next || 1);
+  }
+  renderProviders();
+  renderEpisodes();
+  markWatchedLabel();
+}
+function renderProviders(){
+  const lang = $('language').selectedOptions[0]?.textContent || 'Japonès';
+  const ep = $('episode').value;
+  $('watchTitle').textContent = ep ? 'Capítol ' + ep + ' · ' + lang : 'On veure’l';
+  $('watchNote').textContent = 'Idioma preferit: ' + lang + '. Les plataformes següents són enllaços oficials de la sèrie; comprova-hi l’idioma, la temporada exacta i la disponibilitat.';
+  const root = $('providers');
+  root.innerHTML = '';
+  if(!state.providers.length){
+    root.append(create('p','note','No hi ha fonts oficials verificades disponibles a les dades públiques d’aquesta sèrie.'));
+    return;
+  }
+  for(const item of state.providers){
+    const a = create('a','provider');
+    a.href = item.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.append(create('span','', item.name || 'Plataforma oficial'), create('span','', 'Obre ↗'));
+    root.append(a);
+  }
+}
+function renderEpisodes(){
+  const root = $('episodeList');
+  root.innerHTML = '';
+  if(!state.episodes.length){ root.append(create('p','note','No hi ha capítols registrats per a aquesta sèrie.')); return; }
+  const selected = Number($('episode').value || 1);
+  const watched = Number(state.history[state.current?.mal_id] || 0);
+  for(const ep of state.episodes){
+    const btn = create('button','ep' + (selected === ep.id ? ' active' : ''));
+    btn.type = 'button';
+    btn.append(create('span','', String(ep.id).padStart(2,'0') + ' · ' + (ep.title || 'Capítol ' + ep.id)), create('span','', ep.id <= watched ? '✓' : '›'));
+    btn.onclick = ()=>{ $('episode').value = String(ep.id); renderProviders(); renderEpisodes(); markWatchedLabel(); };
+    root.append(btn);
+  }
+}
+$('retryBtn').onclick = ()=> loadCatalog(true);
+$('searchForm').onsubmit = (e)=>{ e.preventDefault(); state.term = $('query').value.trim(); setMode('discover'); $('catalog').scrollIntoView({behavior:'smooth'}); };
+$('discover').onclick = ()=>{ state.term = ''; $('query').value = ''; setMode('discover'); };
+$('saved').onclick = ()=> setMode('saved');
+$('home').onclick = (e)=>{ e.preventDefault(); $('discover').click(); window.scrollTo({top:0,behavior:'smooth'}); };
+$('explore').onclick = ()=> $('catalog').scrollIntoView({behavior:'smooth'});
+$('featured').onclick = async()=>{
+  $('query').value = 'Classroom of the Elite';
+  state.term = 'Classroom of the Elite';
+  state.genre='';
+  [...$('filters').children].forEach(ch=>ch.classList.toggle('active',ch.dataset.genre===''));
+  setMode('discover');
+  $('catalog').scrollIntoView({behavior:'smooth'});
+};
+$('filters').onclick = (e)=>{
+  const btn = e.target.closest('button[data-genre]');
+  if(!btn) return;
+  state.genre = btn.dataset.genre;
+  [...$('filters').children].forEach(ch => ch.classList.toggle('active', ch === btn));
+  loadCatalog(true);
+};
+$('more').onclick = ()=>{ state.page += 1; loadCatalog(false); };
+$('close').onclick = ()=>{ ++state.detailToken; $('detail').classList.remove('open'); $('player').pause(); };
+$('favorite').onclick = ()=>{
+  const current = state.current; if(!current) return;
+  if(state.favorites[current.mal_id]) delete state.favorites[current.mal_id]; else state.favorites[current.mal_id] = current;
+  save('favorites', state.favorites); updateFavoriteButton(); if(state.mode === 'saved') setMode('saved');
+};
+$('season').onchange = async()=>{
+  const part = state.parts.find(p => String(p.mal_id) === $('season').value);
+  if(!part) return;
+  const token = ++state.detailToken;
+  showPart(part);
+  await loadPartData(part, token);
+};
+$('episode').onchange = ()=>{ renderProviders(); renderEpisodes(); markWatchedLabel(); };
+$('language').onchange = ()=>{ state.language = $('language').value; save('language', state.language); renderProviders(); };
+$('watched').onclick = ()=>{
+  const current = state.current, ep = Number($('episode').value || 0);
+  if(!current || !ep) return;
+  state.history[current.mal_id] = Math.max(Number(state.history[current.mal_id] || 0), ep);
+  save('history', state.history);
+  markWatchedLabel(); renderEpisodes(); renderCards();
+};
+$('videoFile').onchange = ()=>{
+  const f = $('videoFile').files[0]; if(!f) return;
+  if(state.videoUrl) URL.revokeObjectURL(state.videoUrl);
+  state.videoUrl = URL.createObjectURL(f);
+  $('player').src = state.videoUrl;
+  $('player').classList.remove('hidden');
+};
+renderSkeleton();
+loadCatalog(true);
+</script>
+</body>
+</html>
