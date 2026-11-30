@@ -75,42 +75,23 @@ nav button.active{color:var(--text);border-color:var(--accent)}
 .wrap{max-width:1480px;margin:auto;padding:28px max(4vw,18px) 60px}
 .hero{
   position:relative;overflow:hidden;isolation:isolate;
-  display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;
-  min-height:420px;padding:clamp(28px,4vw,56px);
-  border:1px solid rgba(255,255,255,.08);border-radius:30px;
-  background:
-    linear-gradient(115deg, rgba(15,15,18,.96) 0%, rgba(22,22,26,.92) 44%, rgba(55,49,52,.9) 100%),
-    radial-gradient(circle at 80% 30%, rgba(241,231,223,.18), transparent 42%);
+  display:flex;align-items:center;min-height:350px;
+  padding:clamp(28px,4vw,55px);
+  border:1px solid rgba(255,255,255,.09);border-radius:22px;
+  background:linear-gradient(115deg,#161619 15%,#292329 70%,#412a30);
   box-shadow:var(--shadow);
 }
-.hero::before{
-  content:"";position:absolute;inset:-10% auto auto 44%;width:640px;height:640px;
-  background:url('assets/white-room-logo.webp') center/contain no-repeat;
-  opacity:.12;filter:drop-shadow(0 0 40px rgba(255,255,255,.08));
-  pointer-events:none;
-}
-.eyebrow{font-size:12px;font-weight:900;letter-spacing:3px;text-transform:uppercase;color:var(--accent)}
-.hero h1{margin:12px 0 14px;font-size:clamp(42px,6vw,82px);line-height:.95;letter-spacing:-3px}
-.hero p{margin:0 0 24px;max-width:600px;color:#ddd5cf;font-size:clamp(15px,1.6vw,19px)}
+.hero-artwork{position:absolute;inset:0 0 0 auto;width:67%;height:100%;object-fit:cover;object-position:center;z-index:-3;opacity:.94}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:repeating-linear-gradient(115deg,transparent 0 100px,#ffffff06 101px 102px),radial-gradient(ellipse at 87% 35%,#9c536733,transparent 58%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101013 0%,#101013f5 25%,#101013cb 43%,#10101324 76%,#10101315 100%),linear-gradient(0deg,#101013b0,transparent 45%);pointer-events:none}
+.hero-copy{max-width:570px;position:relative;z-index:1}
+.eyebrow{font-size:11px;font-weight:850;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent)}
+.hero h1{margin:12px 0 14px;font-size:clamp(38px,4.7vw,68px);line-height:1.04;letter-spacing:-.05em}
+.hero p{margin:0 0 24px;max-width:470px;color:#ddd5cf;font-size:clamp(14px,1.3vw,17px)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
-.btn-secondary{
-  background:rgba(255,255,255,.03);color:var(--text);padding:11px 16px;border-radius:11px;font-weight:750;
-  border:1px solid rgba(255,255,255,.14)
-}
-.hero-side{display:grid;gap:18px;align-content:center;justify-items:end}
-.mini-card{
-  width:min(100%,360px);padding:18px;border-radius:22px;
-  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
-  border:1px solid rgba(255,255,255,.08)
-}
-.mini-card h3{margin:0 0 8px;font-size:16px}
-.mini-card p{margin:0;color:var(--muted);font-size:13px}
-.hero-logo{
-  width:min(100%,320px);aspect-ratio:1;border-radius:30px;padding:22px;
-  background:radial-gradient(circle at 50% 50%, rgba(255,255,255,.08), rgba(255,255,255,.01));
-  border:1px solid rgba(255,255,255,.08)
-}
-.hero-logo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 32px rgba(255,255,255,.09))}
+.btn-secondary{background:rgba(255,255,255,.06);color:var(--text);padding:11px 16px;border-radius:11px;font-weight:750;border:1px solid rgba(255,255,255,.2)}
+.hero-credit{position:absolute;right:20px;bottom:15px;color:#fff;font-size:11px;text-shadow:0 1px 5px #000;opacity:.85}
+.hero-credit:hover{text-decoration:underline}
 .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:36px 0 14px}
 .section-head h2{margin:4px 0 0;font-size:30px;letter-spacing:-1px}
 .section-head p{margin:0;color:var(--muted)}
@@ -181,9 +162,8 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(255,255,255,.0
 .skeleton .line{height:12px;margin-top:10px;border-radius:8px}.skeleton .line.w2{width:72%}
 @keyframes shimmer{100%{transform:translateX(100%)}}
 @media (max-width:980px){
-  .hero{grid-template-columns:1fr;min-height:auto}
-  .hero-side{justify-items:start}
-  .hero::before{inset:auto -80px -100px auto;width:380px;height:380px;opacity:.09}
+  .hero{min-height:315px}
+  .hero-artwork{width:80%;object-position:70% center}
   .detail-grid{grid-template-columns:140px 1fr;grid-template-areas:"poster title" "close close"}
 }
 @media (max-width:760px){
@@ -193,9 +173,12 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(255,255,255,.0
   nav{order:3;width:100%}
   .search{order:2;margin-left:0;width:100%}
   .wrap{padding:18px 14px 40px}
-  .hero{padding:26px 20px;border-radius:26px}
-  .hero h1{letter-spacing:-2px}
-  .hero-logo{width:220px}
+  .hero{padding:150px 20px 34px;border-radius:18px;min-height:0}
+  .hero-artwork{width:100%;height:220px;object-position:center 35%}
+  .hero::after{background:linear-gradient(0deg,#101013 0%,#101013 35%,#101013e8 52%,#10101318 90%)}
+  .hero h1{letter-spacing:-1.6px;font-size:clamp(34px,8vw,48px)}
+  .hero-credit{right:12px;bottom:9px;font-size:9px}
+  .hero-copy{max-width:100%}
   .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
   .detail{padding:18px;border-radius:22px}
   .detail-grid{display:block}
@@ -228,7 +211,8 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(255,255,255,.0
 
 <main class="wrap">
   <section class="hero">
-    <div>
+    <img id="heroArt" class="hero-artwork" src="https://i.ytimg.com/vi/iYsx6w5PNno/maxresdefault.jpg" alt="" fetchpriority="high" referrerpolicy="no-referrer">
+    <div class="hero-copy">
       <div class="eyebrow">White Room / Anime Archive</div>
       <h1>Cada història.<br>Un nou món.</h1>
       <p>Descobreix el teu pròxim anime. Explora el catàleg, troba la temporada i el capítol i consulta les plataformes oficials.</p>
@@ -237,13 +221,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(255,255,255,.0
         <button class="btn-secondary" id="featured">Classroom of the Elite</button>
       </div>
     </div>
-    <div class="hero-side">
-      <div class="hero-logo"><img src="assets/white-room-logo.webp" alt="Símbol de The White Room"></div>
-      <div class="mini-card">
-        <h3>El teu espai anime</h3>
-        <p>Desa les teves sèries preferides i continua des de l’últim capítol.</p>
-      </div>
-    </div>
+    <a class="hero-credit" href="https://www.youtube.com/watch?v=iYsx6w5PNno" target="_blank" rel="noopener noreferrer">Classroom of the Elite · tràiler oficial de KADOKAWA ↗</a>
   </section>
 
   <section id="catalog">
@@ -448,12 +426,7 @@ async function loadCatalog(reset=true){
     renderCards();
     setStatus(state.items.length ? '' : 'No hi ha resultats en aquesta pàgina.');
     $('more').classList.toggle('hidden', !json.pagination?.has_next_page);
-    if(!state.term){
-      const featured = state.items.find(a => photo(a));
-      if(featured){
-        const art = $('heroArt');
-      }
-    }
+
   }catch(err){
     if(token !== state.searchToken) return;
     renderCards();
@@ -657,6 +630,12 @@ $('videoFile').onchange = ()=>{
   $('player').src = state.videoUrl;
   $('player').classList.remove('hidden');
 };
+const artwork=$('heroArt');
+artwork.addEventListener('error',()=>{
+  if(!artwork.dataset.fallback){artwork.dataset.fallback='1';artwork.src='https://i.ytimg.com/vi/iYsx6w5PNno/hqdefault.jpg';}
+  else {artwork.hidden=true; document.querySelector('.hero-credit').hidden=true;}
+});
+if(artwork.complete && !artwork.naturalWidth) artwork.dispatchEvent(new Event('error'));
 renderSkeleton();
 loadCatalog(true);
 </script>
