@@ -2,10 +2,10 @@
 /* Original, synthesized foley. No dialogue, samples, or melodies from anime. */
 (function(){
 "use strict";
-let context=null,active=null,master=null,endTimer=null;
+let context=null,active=null,generation=0;
 const AC=window.AudioContext||window.webkitAudioContext;
 function available(){return !!AC}
-function stop(){if(endTimer!==null){clearTimeout(endTimer);endTimer=null}if(active){try{active.stop()}catch{}active=null}}
+function stop(){generation++;if(active){const node=active;active=null;try{node.stop()}catch{}}}
 function tone(out,t,d,f,amp,type="sine",end=f){
  const osc=context.createOscillator(),gain=context.createGain();
  osc.type=type;osc.frequency.setValueAtTime(f,t);osc.frequency.exponentialRampToValueAtTime(Math.max(20,end),t+d);
@@ -69,13 +69,13 @@ function build(name,out,t){
 }
 async function play(name,done=()=>{}){
  if(!AC)throw Error("Àudio no disponible");
- stop();context=context||new AC();await context.resume();
+ stop();const token=generation;context=context||new AC();await context.resume();if(token!==generation)return;
  // Render into a separate offline buffer so stopping cancels every layer at once.
  const live=context,Offline=window.OfflineAudioContext||window.webkitOfflineAudioContext;
  if(!Offline)throw Error("Àudio no disponible");
  const rate=22050,offline=new Offline(1,rate*4,rate);
  context=offline;try{const output=offline.createGain();output.gain.value=.6;output.connect(offline.destination);build(name,output,.05)}finally{context=live}
- const buffer=await offline.startRendering();
+ const buffer=await offline.startRendering();if(token!==generation)return;
  const node=live.createBufferSource(),volume=live.createGain();node.buffer=buffer;volume.gain.value=.75;node.connect(volume);volume.connect(live.destination);active=node;
  node.onended=()=>{if(active===node){active=null;done()}};
  node.start();
