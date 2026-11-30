@@ -39,12 +39,12 @@ function makeRound(id,l,random=Math.random){
  if(M[id]?.audio)return shuffle(audioPool(id,l),random).slice(0,target).map(q=>({...q,options:shuffle([q.answer,...q.wrong],random)}));
  // Normal and hard prefer their own tier, then use adjacent levels if needed.
  const all=F[id];if(!all)return [];
- const pool=[...shuffle(all.filter(x=>x[0]===tier),random),...shuffle(all.filter(x=>x[0]!==tier),random)];
+ const pool=[...shuffle(all.filter(x=>x[0]===tier),random),...shuffle(all.filter(x=>x[0]!==tier),random).sort((a,b)=>Math.abs(a[0]-tier)-Math.abs(b[0]-tier)||a[0]-b[0])];
  return pool.slice(0,target).map((row,i)=>{
  const [rank,x,y]=row;let q,answer,options,explanation;
  if(id==="fruits"){const reverse=l==="expert"||(l==="normal"&&i%2===1);answer=reverse?y:x;q=reverse?"Quina fruita té "+x+"?":"Qui té la fruita "+y+"?";options=sampleOptions(answer,all.filter(z=>l==="easy"?z[0]===1:z[0]===tier).map(z=>z[reverse?2:1]));explanation=x+" és l’usuari de la "+y+"."}
  else if(id==="ships"){answer=y;q="A qui pertany el vaixell "+x+"?";options=sampleOptions(answer,all.map(z=>z[2]));explanation=x+" està associat a "+y+"."}
- else if(id==="flags"){answer=y;q="Quina tripulació té aquesta bandera?";options=sampleOptions(answer,all.map(z=>z[2]));explanation="La descripció correspon a "+y+".";return {q,answer,options,explanation,clue:x,animeId:"one-piece",level:rank}}
+ else if(id==="flags"){answer=y;q="Quina tripulació té aquesta bandera?";options=sampleOptions(answer,[...all.filter(z=>z[0]===rank),...all.filter(z=>z[0]!==rank)].slice(0,Math.max(4,all.filter(z=>z[0]===rank).length)).map(z=>z[2]));explanation="La descripció correspon a "+y+".";return {q,answer,options,explanation,clue:x,animeId:"one-piece",level:rank}}
  else{answer=y;q=x;options=sampleOptions(answer,all.map(z=>z[2]));explanation="L’escenari correcte és "+y+"."}
  return {q,answer,options,explanation,animeId:"one-piece",level:rank};
  });

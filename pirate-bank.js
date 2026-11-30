@@ -268,6 +268,26 @@ window.WHITE_ROOM_PIRATES = {
       2,
       "Una calavera amb orelles felines i trets de gat.",
       "Pirates del Gat Negre"
+    ],
+    [
+      3,
+      "Un crani vermell amb cabells verds punxeguts.",
+      "Barto Club"
+    ],
+    [
+      3,
+      "Una calavera amb orelles de guineu i un nas allargat, a la bandera original.",
+      "Pirates de Foxy"
+    ],
+    [
+      3,
+      "Un sol estilitzat com a emblema de la tripulació.",
+      "Pirates del Sol"
+    ],
+    [
+      3,
+      "Una calavera acompanyada de rellotges de sorra.",
+      "Pirates de Krieg"
     ]
   ],
   "places": [
