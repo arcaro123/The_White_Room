@@ -17,7 +17,8 @@ window.WHITE_ROOM_BANK = [
           "Roronoa Zoro",
           "Usopp",
           "Sanji"
-        ]
+        ],
+        "explanation": "La tripulació es forma al voltant del capità de barret de palla."
       },
       {
         "id": "one-piece-2",
@@ -28,7 +29,8 @@ window.WHITE_ROOM_BANK = [
           "Ser el millor cuiner",
           "Cartografiar el món",
           "Ser almirall"
-        ]
+        ],
+        "explanation": "El seu viatge gira al voltant de trobar el tresor i assolir aquest títol."
       },
       {
         "id": "one-piece-3",
@@ -39,7 +41,8 @@ window.WHITE_ROOM_BANK = [
           "Robin",
           "Vivi",
           "Perona"
-        ]
+        ],
+        "explanation": "S'encarrega de llegir mapes i orientar el vaixell."
       },
       {
         "id": "one-piece-4",
@@ -50,7 +53,8 @@ window.WHITE_ROOM_BANK = [
           "Franky",
           "Brook",
           "Jinbe"
-        ]
+        ],
+        "explanation": "Va treballar al restaurant flotant Baratie abans d'unir-se al grup."
       },
       {
         "id": "one-piece-5",
@@ -61,7 +65,8 @@ window.WHITE_ROOM_BANK = [
           "Un llop",
           "Un ós",
           "Un gat"
-        ]
+        ],
+        "explanation": "És el metge de la tripulació i prové de Drum."
       },
       {
         "id": "one-piece-6",
@@ -72,7 +77,8 @@ window.WHITE_ROOM_BANK = [
           "Trompeta",
           "Arpa",
           "Flauta"
-        ]
+        ],
+        "explanation": "És el músic del grup."
       },
       {
         "id": "one-piece-7",
@@ -83,7 +89,8 @@ window.WHITE_ROOM_BANK = [
           "Thousand Sunny",
           "Red Force",
           "Moby Dick"
-        ]
+        ],
+        "explanation": "La tripulació el rep a Syrup Village abans de tenir el Sunny."
       },
       {
         "id": "one-piece-8",
@@ -94,7 +101,8 @@ window.WHITE_ROOM_BANK = [
           "Dressrosa",
           "Zou",
           "Water 7"
-        ]
+        ],
+        "explanation": "L'arc té lloc entre núvols i illes del cel."
       },
       {
         "id": "one-piece-9",
@@ -105,7 +113,8 @@ window.WHITE_ROOM_BANK = [
           "Shanks",
           "Coby",
           "Garp"
-        ]
+        ],
+        "explanation": "L'entrenament té lloc durant el període de separació del grup."
       },
       {
         "id": "one-piece-10",
@@ -116,7 +125,8 @@ window.WHITE_ROOM_BANK = [
           "Metge",
           "Navegant",
           "Arqueòleg"
-        ]
+        ],
+        "explanation": "Construeix el Thousand Sunny i en fa el manteniment."
       },
       {
         "id": "one-piece-11",
@@ -127,7 +137,8 @@ window.WHITE_ROOM_BANK = [
           "Ace",
           "Coby",
           "Law"
-        ]
+        ],
+        "explanation": "És una figura destacada de l'organització revolucionària."
       },
       {
         "id": "one-piece-12",
@@ -138,7 +149,8 @@ window.WHITE_ROOM_BANK = [
           "Nami",
           "Franky",
           "Usopp"
-        ]
+        ],
+        "explanation": "Va aprendre a interpretar inscripcions antigues a Ohara."
       },
       {
         "id": "one-piece-13",
@@ -149,7 +161,8 @@ window.WHITE_ROOM_BANK = [
           "Neptune",
           "Riku Doldo III",
           "Kozuki Oden"
-        ]
+        ],
+        "explanation": "És el rei d'Alabasta durant l'arc del regne."
       },
       {
         "id": "one-piece-14",
@@ -160,7 +173,8 @@ window.WHITE_ROOM_BANK = [
           "Foosha Village",
           "Orange Town",
           "Shells Town"
-        ]
+        ],
+        "explanation": "Allà coneixem Kaya i els amics d'Usopp."
       },
       {
         "id": "one-piece-15",
@@ -171,7 +185,8 @@ window.WHITE_ROOM_BANK = [
           "Baroque Works",
           "Germa 66",
           "CP9"
-        ]
+        ],
+        "explanation": "Iceburg està al capdavant d'aquesta empresa."
       },
       {
         "id": "one-piece-16",
@@ -182,7 +197,8 @@ window.WHITE_ROOM_BANK = [
           "Laboon",
           "Surume",
           "Hattori"
-        ]
+        ],
+        "explanation": "És el company animal de Mohji."
       },
       {
         "id": "one-piece-17",
@@ -193,7 +209,8 @@ window.WHITE_ROOM_BANK = [
           "Banaro Island",
           "Jaya",
           "Little Garden"
-        ]
+        ],
+        "explanation": "És una illa hivernal amb una tradició mèdica important."
       },
       {
         "id": "one-piece-18",
@@ -204,7 +221,21 @@ window.WHITE_ROOM_BANK = [
           "Crocus",
           "Kureha",
           "Hogback"
-        ]
+        ],
+        "explanation": "Va acollir Chopper i li va transmetre el seu somni de ser metge."
+      },
+      {
+        "id": "one-piece-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Em dedico a orientar el vaixell i dibuixar mapes. Qui soc?",
+        "answer": "Nami",
+        "wrong": [
+          "Robin",
+          "Vivi",
+          "Perona"
+        ],
+        "explanation": "És la navegant dels Barret de Palla."
       }
     ]
   },
@@ -226,7 +257,8 @@ window.WHITE_ROOM_BANK = [
           "Uchiha",
           "Hyūga",
           "Nara"
-        ]
+        ],
+        "explanation": "El protagonista porta el cognom del clan de la seva mare."
       },
       {
         "id": "naruto-2",
@@ -237,7 +269,8 @@ window.WHITE_ROOM_BANK = [
           "Suna",
           "Kiri",
           "Iwa"
-        ]
+        ],
+        "explanation": "És la Vila Oculta de la Fulla."
       },
       {
         "id": "naruto-3",
@@ -248,7 +281,8 @@ window.WHITE_ROOM_BANK = [
           "Asuma",
           "Guy",
           "Kurenai"
-        ]
+        ],
+        "explanation": "L'equip es forma sota la supervisió d'aquest jōnin."
       },
       {
         "id": "naruto-4",
@@ -259,7 +293,8 @@ window.WHITE_ROOM_BANK = [
           "Sushi",
           "Tempura",
           "Mochi"
-        ]
+        ],
+        "explanation": "El restaurant Ichiraku és un dels seus llocs preferits."
       },
       {
         "id": "naruto-5",
@@ -270,7 +305,8 @@ window.WHITE_ROOM_BANK = [
           "Hinata",
           "Ino",
           "Tenten"
-        ]
+        ],
+        "explanation": "Els tres estudiants formen l'equip inicial de Kakashi."
       },
       {
         "id": "naruto-6",
@@ -281,7 +317,8 @@ window.WHITE_ROOM_BANK = [
           "Kazekage",
           "Raikage",
           "Mizukage"
-        ]
+        ],
+        "explanation": "És el títol del líder de Konoha."
       },
       {
         "id": "naruto-7",
@@ -292,7 +329,8 @@ window.WHITE_ROOM_BANK = [
           "Akimichi",
           "Aburame",
           "Inuzuka"
-        ]
+        ],
+        "explanation": "El clan destaca per les tècniques d'ombra."
       },
       {
         "id": "naruto-8",
@@ -303,7 +341,8 @@ window.WHITE_ROOM_BANK = [
           "Iruka",
           "Kakashi",
           "Asuma"
-        ]
+        ],
+        "explanation": "El mestre li ensenya a concentrar chakra en una esfera."
       },
       {
         "id": "naruto-9",
@@ -314,7 +353,8 @@ window.WHITE_ROOM_BANK = [
           "Pakkun",
           "Gamabunta",
           "Katsuyu"
-        ]
+        ],
+        "explanation": "El gos i Kiba són companys inseparables."
       },
       {
         "id": "naruto-10",
@@ -325,7 +365,8 @@ window.WHITE_ROOM_BANK = [
           "Shino",
           "Kankurō",
           "Chōji"
-        ]
+        ],
+        "explanation": "Entrena sota la direcció de Might Guy."
       },
       {
         "id": "naruto-11",
@@ -336,7 +377,8 @@ window.WHITE_ROOM_BANK = [
           "Mei",
           "Kurenai",
           "Shizune"
-        ]
+        ],
+        "explanation": "Succeeix Hiruzen com a líder del poble."
       },
       {
         "id": "naruto-12",
@@ -347,7 +389,8 @@ window.WHITE_ROOM_BANK = [
           "Yamanaka",
           "Sarutobi",
           "Haruno"
-        ]
+        ],
+        "explanation": "El clan és conegut pel Byakugan."
       },
       {
         "id": "naruto-13",
@@ -358,7 +401,8 @@ window.WHITE_ROOM_BANK = [
           "Inari",
           "Gatō",
           "Zabuza"
-        ]
+        ],
+        "explanation": "La seva petició porta l'equip al País de les Ones."
       },
       {
         "id": "naruto-14",
@@ -369,7 +413,8 @@ window.WHITE_ROOM_BANK = [
           "Obito",
           "Shisui",
           "Madara"
-        ]
+        ],
+        "explanation": "La relació entre els germans és central en la història de Sasuke."
       },
       {
         "id": "naruto-15",
@@ -380,7 +425,8 @@ window.WHITE_ROOM_BANK = [
           "Nara",
           "Yamanaka",
           "Aburame"
-        ]
+        ],
+        "explanation": "Els membres del clan tenen tècniques relacionades amb la mida corporal."
       },
       {
         "id": "naruto-16",
@@ -391,7 +437,8 @@ window.WHITE_ROOM_BANK = [
           "Anko Mitarashi",
           "Shizune",
           "Tsunade"
-        ]
+        ],
+        "explanation": "Dirigeix l'equip 8."
       },
       {
         "id": "naruto-17",
@@ -402,7 +449,8 @@ window.WHITE_ROOM_BANK = [
           "Yakiniku Q",
           "Amaguriama",
           "Dango Shop"
-        ]
+        ],
+        "explanation": "Teuchi i Ayame treballen en aquest restaurant."
       },
       {
         "id": "naruto-18",
@@ -413,7 +461,21 @@ window.WHITE_ROOM_BANK = [
           "Gaara",
           "Kankurō",
           "Baki"
-        ]
+        ],
+        "explanation": "És la germana de Gaara i Kankurō."
+      },
+      {
+        "id": "naruto-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc el professor inicial de l'equip 7. Qui soc?",
+        "answer": "Kakashi",
+        "wrong": [
+          "Asuma",
+          "Guy",
+          "Iruka"
+        ],
+        "explanation": "Kakashi dirigeix l'equip de Naruto, Sakura i Sasuke."
       }
     ]
   },
@@ -435,7 +497,8 @@ window.WHITE_ROOM_BANK = [
           "Katsuki Bakugō",
           "Shōto Todoroki",
           "Tenya Iida"
-        ]
+        ],
+        "explanation": "També és conegut pel seu nom d'heroi, Deku."
       },
       {
         "id": "mha-2",
@@ -446,7 +509,8 @@ window.WHITE_ROOM_BANK = [
           "Endeavor",
           "Hawks",
           "Present Mic"
-        ]
+        ],
+        "explanation": "És el símbol de la pau que Midoriya admira."
       },
       {
         "id": "mha-3",
@@ -457,7 +521,8 @@ window.WHITE_ROOM_BANK = [
           "All For One",
           "Half-Cold Half-Hot",
           "Engine"
-        ]
+        ],
+        "explanation": "El rep del seu mentor All Might."
       },
       {
         "id": "mha-4",
@@ -468,7 +533,8 @@ window.WHITE_ROOM_BANK = [
           "Shiketsu",
           "Ketsubutsu",
           "Seirin"
-        ]
+        ],
+        "explanation": "La institució forma futurs herois professionals."
       },
       {
         "id": "mha-5",
@@ -479,7 +545,8 @@ window.WHITE_ROOM_BANK = [
           "Ingenium",
           "Red Riot",
           "Chargebolt"
-        ]
+        ],
+        "explanation": "Acaba adoptant el sobrenom com a identitat heroica."
       },
       {
         "id": "mha-6",
@@ -490,7 +557,8 @@ window.WHITE_ROOM_BANK = [
           "Denki Kaminari",
           "Eijirō Kirishima",
           "Fumikage Tokoyami"
-        ]
+        ],
+        "explanation": "El seu do combina dues capacitats tèrmiques."
       },
       {
         "id": "mha-7",
@@ -501,7 +569,8 @@ window.WHITE_ROOM_BANK = [
           "Creation",
           "Acid",
           "Frog"
-        ]
+        ],
+        "explanation": "El seu do altera la gravetat dels objectes que toca."
       },
       {
         "id": "mha-8",
@@ -512,7 +581,8 @@ window.WHITE_ROOM_BANK = [
           "Toshinori Yagi",
           "Hizashi Yamada",
           "Nezu"
-        ]
+        ],
+        "explanation": "És conegut també com a Eraser Head."
       },
       {
         "id": "mha-9",
@@ -523,7 +593,8 @@ window.WHITE_ROOM_BANK = [
           "Explosion",
           "Erasure",
           "Tape"
-        ]
+        ],
+        "explanation": "Pot crear objectes a partir del seu cos."
       },
       {
         "id": "mha-10",
@@ -534,7 +605,8 @@ window.WHITE_ROOM_BANK = [
           "Cellophane",
           "Tailman",
           "Anima"
-        ]
+        ],
+        "explanation": "El seu do li permet endurir el cos."
       },
       {
         "id": "mha-11",
@@ -545,7 +617,8 @@ window.WHITE_ROOM_BANK = [
           "Mashirao Ojiro",
           "Mezō Shōji",
           "Hanta Sero"
-        ]
+        ],
+        "explanation": "Dark Shadow és una entitat vinculada al seu do."
       },
       {
         "id": "mha-12",
@@ -556,7 +629,8 @@ window.WHITE_ROOM_BANK = [
           "Recovery Girl",
           "Cementoss",
           "Snipe"
-        ]
+        ],
+        "explanation": "És un animal intel·ligent que dirigeix l'acadèmia."
       },
       {
         "id": "mha-13",
@@ -567,7 +641,8 @@ window.WHITE_ROOM_BANK = [
           "Enji Todoroki",
           "Shōta Aizawa",
           "Mirai Sasaki"
-        ]
+        ],
+        "explanation": "És la identitat civil de l'heroi."
       },
       {
         "id": "mha-14",
@@ -578,7 +653,8 @@ window.WHITE_ROOM_BANK = [
           "Best Jeanist",
           "Gunhead",
           "Edgeshot"
-        ]
+        ],
+        "explanation": "Havia estat mentor d'All Might."
       },
       {
         "id": "mha-15",
@@ -589,7 +665,8 @@ window.WHITE_ROOM_BANK = [
           "Sero",
           "Ojiro",
           "Kōda"
-        ]
+        ],
+        "explanation": "És un alumne de la classe 1-A."
       },
       {
         "id": "mha-16",
@@ -600,7 +677,8 @@ window.WHITE_ROOM_BANK = [
           "Tōya Todoroki",
           "Tamaki Amajiki",
           "Mirio Togata"
-        ]
+        ],
+        "explanation": "Era l'heroi conegut com a Ingenium abans de Tenya."
       },
       {
         "id": "mha-17",
@@ -611,7 +689,8 @@ window.WHITE_ROOM_BANK = [
           "Nejire Hadō",
           "Itsuka Kendō",
           "Setsuna Tokage"
-        ]
+        ],
+        "explanation": "Estudia al departament de suport i fabrica aparells."
       },
       {
         "id": "mha-18",
@@ -622,7 +701,21 @@ window.WHITE_ROOM_BANK = [
           "Shōta Aizawa",
           "Sekijirō Kan",
           "Nemuri Kayama"
-        ]
+        ],
+        "explanation": "També treballa com a professor a la U.A."
+      },
+      {
+        "id": "mha-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc el director de l'acadèmia U.A. Qui soc?",
+        "answer": "Nezu",
+        "wrong": [
+          "Aizawa",
+          "All Might",
+          "Present Mic"
+        ],
+        "explanation": "Nezu dirigeix l'acadèmia d'herois."
       }
     ]
   },
@@ -644,7 +737,8 @@ window.WHITE_ROOM_BANK = [
           "Kakeru Ryūen",
           "Yōsuke Hirata",
           "Ken Sudō"
-        ]
+        ],
+        "explanation": "La història segueix la seva experiència a l'escola."
       },
       {
         "id": "classroom-2",
@@ -655,7 +749,8 @@ window.WHITE_ROOM_BANK = [
           "Classe A",
           "Classe B",
           "Classe C"
-        ]
+        ],
+        "explanation": "Els alumnes comencen en aquesta classe i poden ascendir."
       },
       {
         "id": "classroom-3",
@@ -666,7 +761,8 @@ window.WHITE_ROOM_BANK = [
           "Honami Ichinose",
           "Arisu Sakayanagi",
           "Mio Ibuki"
-        ]
+        ],
+        "explanation": "La relació entre tots dos s'inicia en les primeres jornades."
       },
       {
         "id": "classroom-4",
@@ -677,7 +773,8 @@ window.WHITE_ROOM_BANK = [
           "Euros",
           "Cupons de menjador",
           "Crèdits de biblioteca"
-        ]
+        ],
+        "explanation": "El sistema permet pagar serveis dins del recinte."
       },
       {
         "id": "classroom-5",
@@ -688,7 +785,8 @@ window.WHITE_ROOM_BANK = [
           "Yōsuke Hirata",
           "Kōenji",
           "Kakeru Ryūen"
-        ]
+        ],
+        "explanation": "Forma part del consell d'estudiants."
       },
       {
         "id": "classroom-6",
@@ -699,7 +797,8 @@ window.WHITE_ROOM_BANK = [
           "Ser capitana de bàsquet",
           "Fer-se professora",
           "Canviar d'institut"
-        ]
+        ],
+        "explanation": "Vol que la seva classe millori la posició."
       },
       {
         "id": "classroom-7",
@@ -710,7 +809,8 @@ window.WHITE_ROOM_BANK = [
           "Chie Hoshinomiya",
           "Maya Satō",
           "Airi Sakura"
-        ]
+        ],
+        "explanation": "És la responsable de la classe inicial del protagonista."
       },
       {
         "id": "classroom-8",
@@ -721,7 +821,8 @@ window.WHITE_ROOM_BANK = [
           "Katsuragi",
           "Hirata",
           "Ishizaki"
-        ]
+        ],
+        "explanation": "És un estrateg de la classe C."
       },
       {
         "id": "classroom-9",
@@ -732,7 +833,8 @@ window.WHITE_ROOM_BANK = [
           "Kei Karuizawa",
           "Suzune Horikita",
           "Kikyō Kushida"
-        ]
+        ],
+        "explanation": "És coneguda pel seu paper de lideratge i cooperació."
       },
       {
         "id": "classroom-10",
@@ -743,7 +845,8 @@ window.WHITE_ROOM_BANK = [
           "Voleibol",
           "Tennis",
           "Natació"
-        ]
+        ],
+        "explanation": "La seva activitat esportiva influeix en la vida escolar."
       },
       {
         "id": "classroom-11",
@@ -754,7 +857,8 @@ window.WHITE_ROOM_BANK = [
           "Kanji Ike",
           "Yōsuke Hirata",
           "Haruki Yamauchi"
-        ]
+        ],
+        "explanation": "Sovint es manté al marge dels plans del grup."
       },
       {
         "id": "classroom-12",
@@ -765,7 +869,8 @@ window.WHITE_ROOM_BANK = [
           "Miyabi",
           "Kiyotaka",
           "Kōhei"
-        ]
+        ],
+        "explanation": "El germà de Suzune té un paper destacat al consell."
       },
       {
         "id": "classroom-13",
@@ -776,7 +881,8 @@ window.WHITE_ROOM_BANK = [
           "Mio",
           "Airi",
           "Haruka"
-        ]
+        ],
+        "explanation": "És una companya de classe d'Ayanokōji."
       },
       {
         "id": "classroom-14",
@@ -787,7 +893,8 @@ window.WHITE_ROOM_BANK = [
           "Maya Satō",
           "Satsuki Shinohara",
           "Chiaki Matsushita"
-        ]
+        ],
+        "explanation": "La fotografia és un dels seus interessos."
       },
       {
         "id": "classroom-15",
@@ -798,7 +905,8 @@ window.WHITE_ROOM_BANK = [
           "Sae Chabashira",
           "Arisu Sakayanagi",
           "Suzune Horikita"
-        ]
+        ],
+        "explanation": "És la professora responsable d'una classe rival."
       },
       {
         "id": "classroom-16",
@@ -809,7 +917,8 @@ window.WHITE_ROOM_BANK = [
           "Honami",
           "Suzune",
           "Kei"
-        ]
+        ],
+        "explanation": "Es presenta com una companya sociable."
       },
       {
         "id": "classroom-17",
@@ -820,7 +929,8 @@ window.WHITE_ROOM_BANK = [
           "Kakeru Ryūen",
           "Rokusuke Kōenji",
           "Yōsuke Hirata"
-        ]
+        ],
+        "explanation": "És un dels estrategs de la classe A."
       },
       {
         "id": "classroom-18",
@@ -831,7 +941,21 @@ window.WHITE_ROOM_BANK = [
           "Horikita",
           "Ichinose",
           "Karuizawa"
-        ]
+        ],
+        "explanation": "És la família d'una alumna destacada de la classe A."
+      },
+      {
+        "id": "classroom-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc el germà gran de Suzune i formo part del consell d'estudiants. Qui soc?",
+        "answer": "Manabu Horikita",
+        "wrong": [
+          "Kakeru Ryūen",
+          "Yōsuke Hirata",
+          "Kiyotaka Ayanokōji"
+        ],
+        "explanation": "Manabu té un paper destacat al consell."
       }
     ]
   },
@@ -853,7 +977,8 @@ window.WHITE_ROOM_BANK = [
           "Charmander",
           "Squirtle",
           "Bulbasaur"
-        ]
+        ],
+        "explanation": "L'acompanya des del primer episodi."
       },
       {
         "id": "pokemon-2",
@@ -864,7 +989,8 @@ window.WHITE_ROOM_BANK = [
           "Ciutat Blau",
           "Ciutat Celeste",
           "Ciutat Carmí"
-        ]
+        ],
+        "explanation": "És la localitat on es troba el laboratori d'Oak."
       },
       {
         "id": "pokemon-3",
@@ -875,7 +1001,8 @@ window.WHITE_ROOM_BANK = [
           "Professor Elm",
           "Professor Birch",
           "Professor Rowan"
-        ]
+        ],
+        "explanation": "El professor investiga Pokémon i orienta nous entrenadors."
       },
       {
         "id": "pokemon-4",
@@ -886,7 +1013,8 @@ window.WHITE_ROOM_BANK = [
           "Psyduck",
           "Wobbuffet",
           "Eevee"
-        ]
+        ],
+        "explanation": "Forma equip amb Jessie i James."
       },
       {
         "id": "pokemon-5",
@@ -897,7 +1025,8 @@ window.WHITE_ROOM_BANK = [
           "May",
           "Dawn",
           "Iris"
-        ]
+        ],
+        "explanation": "És una de les primeres companyes de viatge."
       },
       {
         "id": "pokemon-6",
@@ -908,7 +1037,8 @@ window.WHITE_ROOM_BANK = [
           "Pokédex",
           "Medalla",
           "Mapa"
-        ]
+        ],
+        "explanation": "Permet als entrenadors capturar i transportar els seus companys."
       },
       {
         "id": "pokemon-7",
@@ -919,7 +1049,8 @@ window.WHITE_ROOM_BANK = [
           "Foc",
           "Aigua",
           "Planta"
-        ]
+        ],
+        "explanation": "Les seves capacitats principals estan relacionades amb l'electricitat."
       },
       {
         "id": "pokemon-8",
@@ -930,7 +1061,8 @@ window.WHITE_ROOM_BANK = [
           "Roca",
           "Elèctric",
           "Volador"
-        ]
+        ],
+        "explanation": "És una entrenadora especialitzada en Pokémon aquàtics."
       },
       {
         "id": "pokemon-9",
@@ -941,7 +1073,8 @@ window.WHITE_ROOM_BANK = [
           "Bulbasaur",
           "Squirtle",
           "Pidgey"
-        ]
+        ],
+        "explanation": "És la primera fase de l'evolució de Charizard."
       },
       {
         "id": "pokemon-10",
@@ -952,18 +1085,20 @@ window.WHITE_ROOM_BANK = [
           "Paul",
           "Trip",
           "Barry"
-        ]
+        ],
+        "explanation": "Tots dos comencen el viatge des del mateix poble."
       },
       {
         "id": "pokemon-11",
         "level": 2,
-        "q": "Quin gimnàs dirigeix Brock al principi?",
-        "answer": "Ciutat Platejada",
+        "q": "De quin gimnàs és líder Brock quan Ash el coneix?",
+        "answer": "Ciutat Platejada (Pewter City)",
         "wrong": [
           "Ciutat Celeste",
           "Ciutat Safrà",
           "Ciutat Fúcsia"
-        ]
+        ],
+        "explanation": "És el gimnàs associat al tipus roca de Brock."
       },
       {
         "id": "pokemon-12",
@@ -974,7 +1109,8 @@ window.WHITE_ROOM_BANK = [
           "Staryu",
           "Goldeen",
           "Poliwag"
-        ]
+        ],
+        "explanation": "És un company aquàtic de Misty amb aquesta peculiaritat."
       },
       {
         "id": "pokemon-13",
@@ -985,7 +1121,8 @@ window.WHITE_ROOM_BANK = [
           "Lugia",
           "Articuno",
           "Zapdos"
-        ]
+        ],
+        "explanation": "Ash veu una criatura llegendària en el cel després de començar el viatge."
       },
       {
         "id": "pokemon-14",
@@ -996,7 +1133,8 @@ window.WHITE_ROOM_BANK = [
           "Lliga Silver",
           "Lliga Hoenn",
           "Lliga Sinnoh"
-        ]
+        ],
+        "explanation": "És la competició de la primera regió de la sèrie."
       },
       {
         "id": "pokemon-15",
@@ -1007,7 +1145,8 @@ window.WHITE_ROOM_BANK = [
           "Giovanni",
           "Butch",
           "Cassidy"
-        ]
+        ],
+        "explanation": "És membre del trio recurrent del Team Rocket."
       },
       {
         "id": "pokemon-16",
@@ -1018,7 +1157,8 @@ window.WHITE_ROOM_BANK = [
           "Pichu",
           "Cleffa",
           "Igglybuff"
-        ]
+        ],
+        "explanation": "Misty se n'encarrega després de l'eclosió."
       },
       {
         "id": "pokemon-17",
@@ -1029,7 +1169,8 @@ window.WHITE_ROOM_BANK = [
           "Beedrill",
           "Venomoth",
           "Scyther"
-        ]
+        ],
+        "explanation": "És l'evolució final de Caterpie."
       },
       {
         "id": "pokemon-18",
@@ -1040,7 +1181,21 @@ window.WHITE_ROOM_BANK = [
           "Pikachu",
           "Bulbasaur",
           "Charmander"
-        ]
+        ],
+        "explanation": "El seu grup és conegut per les ulleres i la seva actitud."
+      },
+      {
+        "id": "pokemon-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Estudio Pokémon i ajudo els entrenadors quan comencen el viatge. Qui soc?",
+        "answer": "Professor Oak",
+        "wrong": [
+          "Professor Elm",
+          "Brock",
+          "Gary Oak"
+        ],
+        "explanation": "El seu laboratori és al Poble Paleta."
       }
     ]
   },
@@ -1062,7 +1217,8 @@ window.WHITE_ROOM_BANK = [
           "Vegeta",
           "Piccolo",
           "Krilin"
-        ]
+        ],
+        "explanation": "És un saiyà criat a la Terra."
       },
       {
         "id": "dbsuper-2",
@@ -1073,7 +1229,8 @@ window.WHITE_ROOM_BANK = [
           "Yamcha",
           "Tien",
           "Trunks"
-        ]
+        ],
+        "explanation": "Comparteixen un llarg recorregut com a rivals i aliats."
       },
       {
         "id": "dbsuper-3",
@@ -1084,7 +1241,8 @@ window.WHITE_ROOM_BANK = [
           "Champa",
           "Whis",
           "Shin"
-        ]
+        ],
+        "explanation": "És el déu assignat a l'univers dels protagonistes."
       },
       {
         "id": "dbsuper-4",
@@ -1095,7 +1253,8 @@ window.WHITE_ROOM_BANK = [
           "Vados",
           "Marcarita",
           "Korn"
-        ]
+        ],
+        "explanation": "És també el seu mentor."
       },
       {
         "id": "dbsuper-5",
@@ -1106,7 +1265,8 @@ window.WHITE_ROOM_BANK = [
           "Chi-Chi",
           "Videl",
           "18"
-        ]
+        ],
+        "explanation": "És una inventora de la família Brief."
       },
       {
         "id": "dbsuper-6",
@@ -1117,7 +1277,8 @@ window.WHITE_ROOM_BANK = [
           "Goten",
           "Trunks",
           "Pan"
-        ]
+        ],
+        "explanation": "És el germà gran de Goten."
       },
       {
         "id": "dbsuper-7",
@@ -1128,7 +1289,8 @@ window.WHITE_ROOM_BANK = [
           "6",
           "11",
           "2"
-        ]
+        ],
+        "explanation": "La Terra de Goku forma part d'aquest univers."
       },
       {
         "id": "dbsuper-8",
@@ -1139,7 +1301,8 @@ window.WHITE_ROOM_BANK = [
           "Quitela",
           "Belmod",
           "Sidra"
-        ]
+        ],
+        "explanation": "És el déu de la destrucció de l'univers 6."
       },
       {
         "id": "dbsuper-9",
@@ -1150,7 +1313,8 @@ window.WHITE_ROOM_BANK = [
           "Whis",
           "Korn",
           "Cus"
-        ]
+        ],
+        "explanation": "És la germana de Whis."
       },
       {
         "id": "dbsuper-10",
@@ -1161,7 +1325,8 @@ window.WHITE_ROOM_BANK = [
           "Hit",
           "Frost",
           "Botamo"
-        ]
+        ],
+        "explanation": "És un jove saiyà que representa l'univers 6."
       },
       {
         "id": "dbsuper-11",
@@ -1172,7 +1337,8 @@ window.WHITE_ROOM_BANK = [
           "Bra",
           "Marron",
           "Caulifla"
-        ]
+        ],
+        "explanation": "És néta de Goku."
       },
       {
         "id": "dbsuper-12",
@@ -1183,7 +1349,8 @@ window.WHITE_ROOM_BANK = [
           "Kaiōken",
           "Teletransportació",
           "Dansa de fusió"
-        ]
+        ],
+        "explanation": "Es manifesta durant la competició dels universos."
       },
       {
         "id": "dbsuper-13",
@@ -1194,7 +1361,8 @@ window.WHITE_ROOM_BANK = [
           "Gowasu",
           "Shin",
           "Kibito"
-        ]
+        ],
+        "explanation": "És un aprenent del Kaiōshin."
       },
       {
         "id": "dbsuper-14",
@@ -1205,7 +1373,8 @@ window.WHITE_ROOM_BANK = [
           "Beerus",
           "Whis",
           "Champa"
-        ]
+        ],
+        "explanation": "És el Kaiōshin que supervisa Zamasu."
       },
       {
         "id": "dbsuper-15",
@@ -1216,7 +1385,8 @@ window.WHITE_ROOM_BANK = [
           "Gogeta",
           "Vegito",
           "Gotenks"
-        ]
+        ],
+        "explanation": "La fusió es produeix durant el Torneig del Poder."
       },
       {
         "id": "dbsuper-16",
@@ -1227,7 +1397,8 @@ window.WHITE_ROOM_BANK = [
           "Hit",
           "Cabba",
           "Frost"
-        ]
+        ],
+        "explanation": "Pertany a les Pride Troopers."
       },
       {
         "id": "dbsuper-17",
@@ -1238,7 +1409,8 @@ window.WHITE_ROOM_BANK = [
           "7",
           "11",
           "9"
-        ]
+        ],
+        "explanation": "Forma part de l'equip de Champa."
       },
       {
         "id": "dbsuper-18",
@@ -1249,7 +1421,21 @@ window.WHITE_ROOM_BANK = [
           "Zen-ō",
           "Shin",
           "Gowasu"
-        ]
+        ],
+        "explanation": "Proposa la competició entre els dos universos."
+      },
+      {
+        "id": "dbsuper-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc l'àngel que acompanya Beerus. Qui soc?",
+        "answer": "Whis",
+        "wrong": [
+          "Vados",
+          "Shin",
+          "Gowasu"
+        ],
+        "explanation": "Whis és l'acompanyant i mentor de Beerus."
       }
     ]
   },
@@ -1271,7 +1457,8 @@ window.WHITE_ROOM_BANK = [
           "Taiju Ōki",
           "Chrome",
           "Gen Asagiri"
-        ]
+        ],
+        "explanation": "És l'impulsor del Regne de la Ciència."
       },
       {
         "id": "drstone-2",
@@ -1282,7 +1469,8 @@ window.WHITE_ROOM_BANK = [
           "La màgia",
           "La telepatia",
           "Els robots del futur"
-        ]
+        ],
+        "explanation": "Aplica coneixements científics per recuperar la tecnologia."
       },
       {
         "id": "drstone-3",
@@ -1293,7 +1481,8 @@ window.WHITE_ROOM_BANK = [
           "Obliden els noms",
           "Es fan invisibles",
           "Es congelen en gel"
-        ]
+        ],
+        "explanation": "Aquest fenomen és el punt de partida de la història."
       },
       {
         "id": "drstone-4",
@@ -1304,7 +1493,8 @@ window.WHITE_ROOM_BANK = [
           "Gen",
           "Chrome",
           "Kaseki"
-        ]
+        ],
+        "explanation": "Ajuda Senku amb la seva força i constància."
       },
       {
         "id": "drstone-5",
@@ -1315,7 +1505,8 @@ window.WHITE_ROOM_BANK = [
           "Poble Paleta",
           "Poble Nara",
           "Poble Seirin"
-        ]
+        ],
+        "explanation": "El poble té una connexió amb la història del pare de Senku."
       },
       {
         "id": "drstone-6",
@@ -1326,7 +1517,8 @@ window.WHITE_ROOM_BANK = [
           "Suika",
           "Ruri",
           "Yuzuriha"
-        ]
+        ],
+        "explanation": "És germana de Ruri."
       },
       {
         "id": "drstone-7",
@@ -1337,7 +1529,8 @@ window.WHITE_ROOM_BANK = [
           "Kinrō",
           "Ginrō",
           "Magma"
-        ]
+        ],
+        "explanation": "Experimenta amb minerals i materials."
       },
       {
         "id": "drstone-8",
@@ -1348,7 +1541,8 @@ window.WHITE_ROOM_BANK = [
           "Ukyo Saionji",
           "Ryusui Nanami",
           "Tsukasa Shishio"
-        ]
+        ],
+        "explanation": "Utilitza el seu coneixement de psicologia i comunicació."
       },
       {
         "id": "drstone-9",
@@ -1359,7 +1553,8 @@ window.WHITE_ROOM_BANK = [
           "Suika",
           "Yuzuriha",
           "Nikki"
-        ]
+        ],
+        "explanation": "És una figura important per al poble."
       },
       {
         "id": "drstone-10",
@@ -1370,7 +1565,8 @@ window.WHITE_ROOM_BANK = [
           "Kohaku",
           "Ruri",
           "Homura"
-        ]
+        ],
+        "explanation": "El casc forma part del seu disseny característic."
       },
       {
         "id": "drstone-11",
@@ -1381,7 +1577,8 @@ window.WHITE_ROOM_BANK = [
           "Magma",
           "Kokuyō",
           "Jasper"
-        ]
+        ],
+        "explanation": "És essencial per fabricar aparells i eines."
       },
       {
         "id": "drstone-12",
@@ -1392,7 +1589,8 @@ window.WHITE_ROOM_BANK = [
           "Taiju Ōki",
           "Tsukasa Shishio",
           "Xeno"
-        ]
+        ],
+        "explanation": "Era astronauta quan es produeix la petrificació."
       },
       {
         "id": "drstone-13",
@@ -1403,7 +1601,8 @@ window.WHITE_ROOM_BANK = [
           "Ukyo Saionji",
           "Gen Asagiri",
           "Chrome"
-        ]
+        ],
+        "explanation": "Té coneixements de navegació i ambicions comercials."
       },
       {
         "id": "drstone-14",
@@ -1414,7 +1613,8 @@ window.WHITE_ROOM_BANK = [
           "Argonaut",
           "Thousand Sunny",
           "Aurora"
-        ]
+        ],
+        "explanation": "El vaixell permet al grup iniciar una expedició marítima."
       },
       {
         "id": "drstone-15",
@@ -1425,7 +1625,8 @@ window.WHITE_ROOM_BANK = [
           "Nikki Hanada",
           "Minami Hokutōzai",
           "Yuzuriha Ogawa"
-        ]
+        ],
+        "explanation": "Formava part de la tripulació espacial."
       },
       {
         "id": "drstone-16",
@@ -1436,7 +1637,8 @@ window.WHITE_ROOM_BANK = [
           "Kinrō",
           "Magma",
           "Yo Uei"
-        ]
+        ],
+        "explanation": "La seva sensibilitat auditiva el fa útil en el grup."
       },
       {
         "id": "drstone-17",
@@ -1447,7 +1649,8 @@ window.WHITE_ROOM_BANK = [
           "Ishigami",
           "Shishio",
           "Asagiri"
-        ]
+        ],
+        "explanation": "Pertany a una família benestant."
       },
       {
         "id": "drstone-18",
@@ -1458,7 +1661,21 @@ window.WHITE_ROOM_BANK = [
           "Kaseki",
           "Yo",
           "Kokuyō"
-        ]
+        ],
+        "explanation": "És especialista en servei, cuina i organització."
+      },
+      {
+        "id": "drstone-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc un artesà del poble que ajuda a construir els invents de Senku. Qui soc?",
+        "answer": "Kaseki",
+        "wrong": [
+          "Chrome",
+          "Magma",
+          "Gen"
+        ],
+        "explanation": "Kaseki aporta habilitat artesanal al Regne de la Ciència."
       }
     ]
   },
@@ -1480,7 +1697,8 @@ window.WHITE_ROOM_BANK = [
           "Ritsu Kageyama",
           "Arataka Reigen",
           "Teruki Hanazawa"
-        ]
+        ],
+        "explanation": "El sobrenom del protagonista és Mob."
       },
       {
         "id": "mob-2",
@@ -1491,7 +1709,8 @@ window.WHITE_ROOM_BANK = [
           "Volar amb ales",
           "Controlar el temps",
           "Llegir el futur sempre"
-        ]
+        ],
+        "explanation": "La seva vida escolar contrasta amb aquestes capacitats."
       },
       {
         "id": "mob-3",
@@ -1502,7 +1721,8 @@ window.WHITE_ROOM_BANK = [
           "Teruki Hanazawa",
           "Dimple",
           "Ritsu"
-        ]
+        ],
+        "explanation": "Porta una consultoria que tracta fenòmens paranormals."
       },
       {
         "id": "mob-4",
@@ -1513,7 +1733,8 @@ window.WHITE_ROOM_BANK = [
           "Teru",
           "Tome",
           "Musashi"
-        ]
+        ],
+        "explanation": "Els germans tenen una relació important en la història."
       },
       {
         "id": "mob-5",
@@ -1524,7 +1745,8 @@ window.WHITE_ROOM_BANK = [
           "Club de fotografia",
           "Club de bàsquet",
           "Club de ciències"
-        ]
+        ],
+        "explanation": "S'hi apunta per millorar la seva condició física."
       },
       {
         "id": "mob-6",
@@ -1535,7 +1757,8 @@ window.WHITE_ROOM_BANK = [
           "Teru",
           "Reigen",
           "Tome"
-        ]
+        ],
+        "explanation": "És un esperit amb una aparença verda característica."
       },
       {
         "id": "mob-7",
@@ -1546,7 +1769,8 @@ window.WHITE_ROOM_BANK = [
           "Kageyama",
           "Reigen",
           "Kurata"
-        ]
+        ],
+        "explanation": "És conegut sovint com a Teru."
       },
       {
         "id": "mob-8",
@@ -1557,7 +1781,8 @@ window.WHITE_ROOM_BANK = [
           "Tome",
           "Emi",
           "Ichi"
-        ]
+        ],
+        "explanation": "Mob la coneix des de petit."
       },
       {
         "id": "mob-9",
@@ -1568,7 +1793,8 @@ window.WHITE_ROOM_BANK = [
           "Club d'ocultisme nocturn",
           "Club de robòtica",
           "Club d'astronomia"
-        ]
+        ],
+        "explanation": "Tome dirigeix les activitats relacionades amb la telepatia."
       },
       {
         "id": "mob-10",
@@ -1579,7 +1805,8 @@ window.WHITE_ROOM_BANK = [
           "Shigeo Kageyama",
           "Tome Kurata",
           "Arataka Reigen"
-        ]
+        ],
+        "explanation": "Anima els membres a millorar al seu ritme."
       },
       {
         "id": "mob-11",
@@ -1590,7 +1817,8 @@ window.WHITE_ROOM_BANK = [
           "Gimnàs",
           "Botiga d'electrònica",
           "Cafeteria"
-        ]
+        ],
+        "explanation": "Mob l'ajuda en les tasques de la consultoria."
       },
       {
         "id": "mob-12",
@@ -1601,7 +1829,8 @@ window.WHITE_ROOM_BANK = [
           "Mob",
           "Ritsu",
           "Dimple"
-        ]
+        ],
+        "explanation": "És una abreviació del seu nom de pila."
       },
       {
         "id": "mob-13",
@@ -1612,7 +1841,8 @@ window.WHITE_ROOM_BANK = [
           "Tsubomi Takane",
           "Emi",
           "Ichi Mezato"
-        ]
+        ],
+        "explanation": "És aficionada als fenòmens misteriosos."
       },
       {
         "id": "mob-14",
@@ -1623,7 +1853,8 @@ window.WHITE_ROOM_BANK = [
           "Kurata",
           "Kageyama",
           "Hanazawa"
-        ]
+        ],
+        "explanation": "És una antiga coneguda de Mob."
       },
       {
         "id": "mob-15",
@@ -1634,7 +1865,8 @@ window.WHITE_ROOM_BANK = [
           "Tome Kurata",
           "Ritsu Kageyama",
           "Musashi Goda"
-        ]
+        ],
+        "explanation": "S'interessa per Mob com a possible tema periodístic."
       },
       {
         "id": "mob-16",
@@ -1645,7 +1877,8 @@ window.WHITE_ROOM_BANK = [
           "Shigeo",
           "Teruki",
           "Ritsu"
-        ]
+        ],
+        "explanation": "És la identitat civil del seu mentor."
       },
       {
         "id": "mob-17",
@@ -1656,7 +1889,8 @@ window.WHITE_ROOM_BANK = [
           "Shō Suzuki",
           "Toichirō Suzuki",
           "Musashi Goda"
-        ]
+        ],
+        "explanation": "Després de deixar Claw, inicia una etapa professional nova."
       },
       {
         "id": "mob-18",
@@ -1667,7 +1901,21 @@ window.WHITE_ROOM_BANK = [
           "Teruki",
           "Katsuya",
           "Arataka"
-        ]
+        ],
+        "explanation": "És el germà menor del protagonista."
+      },
+      {
+        "id": "mob-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Tinc una consultoria d'esperits i treballo amb Mob. Qui soc?",
+        "answer": "Arataka Reigen",
+        "wrong": [
+          "Ritsu",
+          "Teru",
+          "Musashi"
+        ],
+        "explanation": "Reigen és el mentor de Mob i dirigeix la consultoria."
       }
     ]
   },
@@ -1689,7 +1937,8 @@ window.WHITE_ROOM_BANK = [
           "Humana",
           "Nana",
           "Fada"
-        ]
+        ],
+        "explanation": "La seva longevitat condiciona la manera com viu el temps."
       },
       {
         "id": "frieren-2",
@@ -1700,7 +1949,8 @@ window.WHITE_ROOM_BANK = [
           "Cavallera",
           "Comerciant",
           "Cuinera"
-        ]
+        ],
+        "explanation": "Va formar part del grup d'aventurers d'Himmel."
       },
       {
         "id": "frieren-3",
@@ -1711,7 +1961,8 @@ window.WHITE_ROOM_BANK = [
           "Heiter",
           "Eisen",
           "Stark"
-        ]
+        ],
+        "explanation": "Era el líder humà de l'antic grup."
       },
       {
         "id": "frieren-4",
@@ -1722,7 +1973,8 @@ window.WHITE_ROOM_BANK = [
           "Übel",
           "Lawine",
           "Kanne"
-        ]
+        ],
+        "explanation": "Aprèn màgia sota la seva tutela."
       },
       {
         "id": "frieren-5",
@@ -1733,7 +1985,8 @@ window.WHITE_ROOM_BANK = [
           "Denken",
           "Himmel",
           "Land"
-        ]
+        ],
+        "explanation": "Es va formar amb Eisen."
       },
       {
         "id": "frieren-6",
@@ -1744,7 +1997,8 @@ window.WHITE_ROOM_BANK = [
           "No necessita dormir mai",
           "Pot viatjar en el temps",
           "Canvia d'aspecte cada dia"
-        ]
+        ],
+        "explanation": "La diferència de longevitat és un tema central de la història."
       },
       {
         "id": "frieren-7",
@@ -1755,7 +2009,8 @@ window.WHITE_ROOM_BANK = [
           "Eisen",
           "Himmel",
           "Sein"
-        ]
+        ],
+        "explanation": "Era el membre religiós de l'antic grup."
       },
       {
         "id": "frieren-8",
@@ -1766,7 +2021,8 @@ window.WHITE_ROOM_BANK = [
           "Heiter",
           "Stark",
           "Denken"
-        ]
+        ],
+        "explanation": "És el mentor de Stark."
       },
       {
         "id": "frieren-9",
@@ -1777,7 +2033,8 @@ window.WHITE_ROOM_BANK = [
           "Himmel",
           "Eisen",
           "Flamme"
-        ]
+        ],
+        "explanation": "Va cuidar Fern abans d'encarregar-ne la formació a Frieren."
       },
       {
         "id": "frieren-10",
@@ -1788,7 +2045,8 @@ window.WHITE_ROOM_BANK = [
           "Serie",
           "Fern",
           "Lernen"
-        ]
+        ],
+        "explanation": "La seva mestra humana li va transmetre coneixements de màgia."
       },
       {
         "id": "frieren-11",
@@ -1799,7 +2057,8 @@ window.WHITE_ROOM_BANK = [
           "Himmel",
           "Heiter",
           "Flamme"
-        ]
+        ],
+        "explanation": "Va preparar Stark com a guerrer."
       },
       {
         "id": "frieren-12",
@@ -1810,7 +2069,8 @@ window.WHITE_ROOM_BANK = [
           "Fabricar espases",
           "Criar cavalls",
           "Cuinar pastissos"
-        ]
+        ],
+        "explanation": "Valora fins i tot els encanteris amb usos quotidians."
       },
       {
         "id": "frieren-13",
@@ -1821,7 +2081,8 @@ window.WHITE_ROOM_BANK = [
           "Flamme",
           "Methode",
           "Übel"
-        ]
+        ],
+        "explanation": "És una figura central de l'associació de mags."
       },
       {
         "id": "frieren-14",
@@ -1832,7 +2093,8 @@ window.WHITE_ROOM_BANK = [
           "Äußerst",
           "Graf Granat",
           "Heiter"
-        ]
+        ],
+        "explanation": "El viatge està motivat per la possibilitat de retrobar les ànimes."
       },
       {
         "id": "frieren-15",
@@ -1843,7 +2105,8 @@ window.WHITE_ROOM_BANK = [
           "Kanne",
           "Fern",
           "Übel"
-        ]
+        ],
+        "explanation": "Participa a l'examen amb Kanne."
       },
       {
         "id": "frieren-16",
@@ -1854,7 +2117,8 @@ window.WHITE_ROOM_BANK = [
           "Lawine",
           "Methode",
           "Serie"
-        ]
+        ],
+        "explanation": "Les seves capacitats complementen les de Lawine."
       },
       {
         "id": "frieren-17",
@@ -1865,7 +2129,8 @@ window.WHITE_ROOM_BANK = [
           "Heiter",
           "Laufen",
           "Wirbel"
-        ]
+        ],
+        "explanation": "S'uneix al viatge durant una part de la sèrie."
       },
       {
         "id": "frieren-18",
@@ -1876,7 +2141,21 @@ window.WHITE_ROOM_BANK = [
           "Aureole",
           "Eisen",
           "Ende"
-        ]
+        ],
+        "explanation": "Allà els participants passen diverses proves per obtenir la categoria de primera classe."
+      },
+      {
+        "id": "frieren-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc la maga jove que viatja amb Frieren. Qui soc?",
+        "answer": "Fern",
+        "wrong": [
+          "Kanne",
+          "Lawine",
+          "Übel"
+        ],
+        "explanation": "Fern és l'aprenenta de Frieren."
       }
     ]
   },
@@ -1898,7 +2177,8 @@ window.WHITE_ROOM_BANK = [
           "Iruka",
           "Guy",
           "Asuma"
-        ]
+        ],
+        "explanation": "El retorn de Naruto té lloc després de l'entrenament amb aquest mestre."
       },
       {
         "id": "shippuden-2",
@@ -1909,7 +2189,8 @@ window.WHITE_ROOM_BANK = [
           "ANBU",
           "Equip 7",
           "Consell dels Kage"
-        ]
+        ],
+        "explanation": "Els mantells són un element visual distintiu de l'organització."
       },
       {
         "id": "shippuden-3",
@@ -1920,7 +2201,8 @@ window.WHITE_ROOM_BANK = [
           "Hokage",
           "Raikage",
           "Mizukage"
-        ]
+        ],
+        "explanation": "Ja lidera la Vila Oculta de la Sorra."
       },
       {
         "id": "shippuden-4",
@@ -1931,7 +2213,8 @@ window.WHITE_ROOM_BANK = [
           "Kurenai",
           "Temari",
           "Anko"
-        ]
+        ],
+        "explanation": "La seva formació especialitzada li permet ajudar l'equip."
       },
       {
         "id": "shippuden-5",
@@ -1942,7 +2225,8 @@ window.WHITE_ROOM_BANK = [
           "Mikoto Uchiha",
           "Mito Uzumaki",
           "Yoshino Nara"
-        ]
+        ],
+        "explanation": "Pertany al clan Uzumaki."
       },
       {
         "id": "shippuden-6",
@@ -1953,7 +2237,8 @@ window.WHITE_ROOM_BANK = [
           "Hiruzen Sarutobi",
           "Jiraiya",
           "Kakashi Hatake"
-        ]
+        ],
+        "explanation": "Va ser el Quart Hokage."
       },
       {
         "id": "shippuden-7",
@@ -1964,7 +2249,8 @@ window.WHITE_ROOM_BANK = [
           "Shukaku",
           "Gyūki",
           "Matatabi"
-        ]
+        ],
+        "explanation": "És el nom propi de l'entitat que Naruto coneix millor durant la sèrie."
       },
       {
         "id": "shippuden-8",
@@ -1975,7 +2261,8 @@ window.WHITE_ROOM_BANK = [
           "Pakkun",
           "Tonton",
           "Enma"
-        ]
+        ],
+        "explanation": "Continua sent el seu company animal."
       },
       {
         "id": "shippuden-9",
@@ -1986,7 +2273,8 @@ window.WHITE_ROOM_BANK = [
           "Sakura",
           "Ino",
           "Temari"
-        ]
+        ],
+        "explanation": "La sèrie acaba amb els preparatius i la celebració del casament."
       },
       {
         "id": "shippuden-10",
@@ -1997,7 +2285,8 @@ window.WHITE_ROOM_BANK = [
           "Neji",
           "Rock Lee",
           "Shino"
-        ]
+        ],
+        "explanation": "Arriba com a nou membre de l'equip."
       },
       {
         "id": "shippuden-11",
@@ -2008,7 +2297,8 @@ window.WHITE_ROOM_BANK = [
           "Sai",
           "Yamato",
           "Shino"
-        ]
+        ],
+        "explanation": "Tots tres són germans del País del Vent."
       },
       {
         "id": "shippuden-12",
@@ -2019,7 +2309,8 @@ window.WHITE_ROOM_BANK = [
           "Negre",
           "Blau",
           "Ros"
-        ]
+        ],
+        "explanation": "És un dels trets visuals de Sakura."
       },
       {
         "id": "shippuden-13",
@@ -2030,7 +2321,8 @@ window.WHITE_ROOM_BANK = [
           "Kurama",
           "Shukaku",
           "Saiken"
-        ]
+        ],
+        "explanation": "És la bèstia de vuit cues."
       },
       {
         "id": "shippuden-14",
@@ -2041,7 +2333,8 @@ window.WHITE_ROOM_BANK = [
           "Konohagakure",
           "Sunagakure",
           "Iwagakure"
-        ]
+        ],
+        "explanation": "La vila està situada al País del Llamp."
       },
       {
         "id": "shippuden-15",
@@ -2052,7 +2345,8 @@ window.WHITE_ROOM_BANK = [
           "Obito",
           "Shisui",
           "Madara"
-        ]
+        ],
+        "explanation": "És una figura central en el passat del clan Uchiha."
       },
       {
         "id": "shippuden-16",
@@ -2063,7 +2357,8 @@ window.WHITE_ROOM_BANK = [
           "Esculpir pedra",
           "Tocar la flauta",
           "Fer ceràmica"
-        ]
+        ],
+        "explanation": "La seva tècnica és una aplicació de la tinta."
       },
       {
         "id": "shippuden-17",
@@ -2074,7 +2369,8 @@ window.WHITE_ROOM_BANK = [
           "Tenten",
           "Ino",
           "Karin"
-        ]
+        ],
+        "explanation": "És la germana gran dels altres dos germans de la Sorra."
       },
       {
         "id": "shippuden-18",
@@ -2085,7 +2381,8 @@ window.WHITE_ROOM_BANK = [
           "Iruka",
           "Guy",
           "Shikamaru"
-        ]
+        ],
+        "explanation": "Se li confia l'equip durant una etapa de la història."
       },
       {
         "id": "shippuden-19",
@@ -2096,7 +2393,8 @@ window.WHITE_ROOM_BANK = [
           "Iwagakure",
           "Kirigakure",
           "Sunagakure"
-        ]
+        ],
+        "explanation": "És la Vila Oculta de la Pluja."
       },
       {
         "id": "shippuden-20",
@@ -2107,7 +2405,8 @@ window.WHITE_ROOM_BANK = [
           "Els tres Sannin",
           "Els set espadatxins",
           "Els dotze guardians"
-        ]
+        ],
+        "explanation": "Són els líders de les cinc grans viles ninja."
       },
       {
         "id": "shippuden-21",
@@ -2118,7 +2417,8 @@ window.WHITE_ROOM_BANK = [
           "Karin",
           "Chiyo",
           "Ino"
-        ]
+        ],
+        "explanation": "El paper és la característica principal de les seves habilitats fictícies."
       },
       {
         "id": "shippuden-22",
@@ -2129,7 +2429,8 @@ window.WHITE_ROOM_BANK = [
           "Serps",
           "Cargols",
           "Gossos"
-        ]
+        ],
+        "explanation": "El mont Myōboku està associat amb aquests animals."
       },
       {
         "id": "shippuden-23",
@@ -2140,7 +2441,8 @@ window.WHITE_ROOM_BANK = [
           "Kazekage",
           "Hokage",
           "Tsuchikage"
-        ]
+        ],
+        "explanation": "És el càrrec de líder de la Vila Oculta de la Boira."
       },
       {
         "id": "shippuden-24",
@@ -2151,7 +2453,8 @@ window.WHITE_ROOM_BANK = [
           "Kiba",
           "Rock Lee",
           "Chōji"
-        ]
+        ],
+        "explanation": "Pertany al clan Nara i és un estrateg del grup."
       },
       {
         "id": "shippuden-25",
@@ -2162,7 +2465,8 @@ window.WHITE_ROOM_BANK = [
           "Matatabi",
           "Isobu",
           "Son Gokū"
-        ]
+        ],
+        "explanation": "Està vinculat a Gaara durant part de la història."
       },
       {
         "id": "shippuden-26",
@@ -2173,7 +2477,8 @@ window.WHITE_ROOM_BANK = [
           "Gyūki",
           "Kokuō",
           "Saiken"
-        ]
+        ],
+        "explanation": "És una de les nou bèsties amb cua."
       },
       {
         "id": "shippuden-27",
@@ -2184,7 +2489,8 @@ window.WHITE_ROOM_BANK = [
           "Chōmei",
           "Isobu",
           "Matatabi"
-        ]
+        ],
+        "explanation": "És la bèstia associada a Utakata."
       },
       {
         "id": "shippuden-28",
@@ -2195,7 +2501,8 @@ window.WHITE_ROOM_BANK = [
           "Shibi",
           "Chōza",
           "Inoichi"
-        ]
+        ],
+        "explanation": "És un estrateg del clan Nara."
       },
       {
         "id": "shippuden-29",
@@ -2206,7 +2513,8 @@ window.WHITE_ROOM_BANK = [
           "Himawari",
           "Karin",
           "Mirai"
-        ]
+        ],
+        "explanation": "També forma part del clan Hyūga."
       },
       {
         "id": "shippuden-30",
@@ -2217,7 +2525,8 @@ window.WHITE_ROOM_BANK = [
           "Mū",
           "A",
           "Rasa"
-        ]
+        ],
+        "explanation": "És el líder de la Vila Oculta de la Pedra durant Shippuden."
       },
       {
         "id": "shippuden-31",
@@ -2228,7 +2537,8 @@ window.WHITE_ROOM_BANK = [
           "Yagura",
           "Gengetsu",
           "Hiruzen"
-        ]
+        ],
+        "explanation": "És el pare dels tres germans de la Sorra."
       },
       {
         "id": "shippuden-32",
@@ -2239,7 +2549,8 @@ window.WHITE_ROOM_BANK = [
           "Yugito",
           "Utakata",
           "Rōshi"
-        ]
+        ],
+        "explanation": "Prové de la Vila Oculta de la Cascada."
       },
       {
         "id": "shippuden-33",
@@ -2250,7 +2561,8 @@ window.WHITE_ROOM_BANK = [
           "Fū",
           "Kushina Uzumaki",
           "Mito Uzumaki"
-        ]
+        ],
+        "explanation": "Prové de la Vila Oculta del Núvol."
       },
       {
         "id": "shippuden-34",
@@ -2261,7 +2573,8 @@ window.WHITE_ROOM_BANK = [
           "Shinra",
           "Shibi",
           "Shisui"
-        ]
+        ],
+        "explanation": "La seva relació amb Sai explica part del passat del personatge."
       },
       {
         "id": "shippuden-35",
@@ -2272,7 +2585,8 @@ window.WHITE_ROOM_BANK = [
           "Zetsu",
           "Pain",
           "Sasori"
-        ]
+        ],
+        "explanation": "És un dels noms que fa servir durant la història."
       },
       {
         "id": "shippuden-36",
@@ -2283,7 +2597,21 @@ window.WHITE_ROOM_BANK = [
           "Gamabunta",
           "Gamaken",
           "Gamakichi"
-        ]
+        ],
+        "explanation": "És un dels savis del mont Myōboku."
+      },
+      {
+        "id": "shippuden-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc el líder de la Vila Oculta de la Sorra al començament de Shippuden. Qui soc?",
+        "answer": "Gaara",
+        "wrong": [
+          "Naruto",
+          "Sai",
+          "Yamato"
+        ],
+        "explanation": "Gaara ja ocupa el càrrec de Kazekage quan Naruto torna."
       }
     ]
   },
@@ -2305,7 +2633,8 @@ window.WHITE_ROOM_BANK = [
           "Armin Arlert",
           "Jean Kirstein",
           "Connie Springer"
-        ]
+        ],
+        "explanation": "És el personatge central del trio d'amics."
       },
       {
         "id": "aot-2",
@@ -2316,7 +2645,8 @@ window.WHITE_ROOM_BANK = [
           "Annie Leonhart",
           "Sasha Blouse",
           "Historia Reiss"
-        ]
+        ],
+        "explanation": "La bufanda és un element important de la seva història compartida."
       },
       {
         "id": "aot-3",
@@ -2327,7 +2657,8 @@ window.WHITE_ROOM_BANK = [
           "Jean",
           "Marco",
           "Connie"
-        ]
+        ],
+        "explanation": "Els dos amics comparteixen la curiositat pel món exterior."
       },
       {
         "id": "aot-4",
@@ -2338,7 +2669,8 @@ window.WHITE_ROOM_BANK = [
           "Erwin Smith",
           "Keith Shadis",
           "Hannes"
-        ]
+        ],
+        "explanation": "És un dels membres més coneguts del Cos d'Exploració."
       },
       {
         "id": "aot-5",
@@ -2349,7 +2681,8 @@ window.WHITE_ROOM_BANK = [
           "Ser comerciant",
           "Estudiar música",
           "Construir castells"
-        ]
+        ],
+        "explanation": "La seva curiositat és una motivació important del trio."
       },
       {
         "id": "aot-6",
@@ -2360,7 +2693,8 @@ window.WHITE_ROOM_BANK = [
           "Arròs",
           "Pomes",
           "Formatge"
-        ]
+        ],
+        "explanation": "Aquesta afició és un tret recurrent del personatge."
       },
       {
         "id": "aot-7",
@@ -2371,7 +2705,8 @@ window.WHITE_ROOM_BANK = [
           "Erwin",
           "Kenny",
           "Marco"
-        ]
+        ],
+        "explanation": "És una figura important del passat familiar d'Eren."
       },
       {
         "id": "aot-8",
@@ -2382,7 +2717,8 @@ window.WHITE_ROOM_BANK = [
           "Reiss",
           "Braun",
           "Leonhart"
-        ]
+        ],
+        "explanation": "Comparteix el cognom amb Levi."
       },
       {
         "id": "aot-9",
@@ -2393,7 +2729,8 @@ window.WHITE_ROOM_BANK = [
           "Trost",
           "Stohess",
           "Mitras"
-        ]
+        ],
+        "explanation": "El districte està situat a la muralla exterior."
       },
       {
         "id": "aot-10",
@@ -2404,7 +2741,8 @@ window.WHITE_ROOM_BANK = [
           "Rose",
           "Sina",
           "Paradis"
-        ]
+        ],
+        "explanation": "És una de les tres muralles concèntriques."
       },
       {
         "id": "aot-11",
@@ -2415,7 +2753,8 @@ window.WHITE_ROOM_BANK = [
           "Ymir Fritz",
           "Pieck Finger",
           "Rico Brzenska"
-        ]
+        ],
+        "explanation": "Utilitza aquesta identitat durant les primeres temporades."
       },
       {
         "id": "aot-12",
@@ -2426,7 +2765,8 @@ window.WHITE_ROOM_BANK = [
           "Dot Pixis",
           "Keith Shadis",
           "Darius Zackly"
-        ]
+        ],
+        "explanation": "És el comandant que precedeix Hange."
       },
       {
         "id": "aot-13",
@@ -2437,7 +2777,8 @@ window.WHITE_ROOM_BANK = [
           "Jean Kirstein",
           "Connie Springer",
           "Hitch Dreyse"
-        ]
+        ],
+        "explanation": "Estudia el comportament dels titans."
       },
       {
         "id": "aot-14",
@@ -2448,7 +2789,8 @@ window.WHITE_ROOM_BANK = [
           "Dina",
           "Kuchel",
           "Faye"
-        ]
+        ],
+        "explanation": "És la mare de la família Jaeger."
       },
       {
         "id": "aot-15",
@@ -2459,7 +2801,8 @@ window.WHITE_ROOM_BANK = [
           "Liberio",
           "Stohess",
           "Ragako"
-        ]
+        ],
+        "explanation": "Té un paper important a l'arc de la primera temporada."
       },
       {
         "id": "aot-16",
@@ -2470,7 +2813,8 @@ window.WHITE_ROOM_BANK = [
           "Maria",
           "Rose",
           "Marley"
-        ]
+        ],
+        "explanation": "Protegeix la zona central de les tres muralles."
       },
       {
         "id": "aot-17",
@@ -2481,7 +2825,8 @@ window.WHITE_ROOM_BANK = [
           "Hizuru",
           "Marley",
           "Liberio"
-        ]
+        ],
+        "explanation": "La geografia del món es revela progressivament."
       },
       {
         "id": "aot-18",
@@ -2492,7 +2837,8 @@ window.WHITE_ROOM_BANK = [
           "Shiganshina",
           "Dauper",
           "Stohess"
-        ]
+        ],
+        "explanation": "És el poble natal del personatge."
       },
       {
         "id": "aot-19",
@@ -2503,7 +2849,8 @@ window.WHITE_ROOM_BANK = [
           "Hoover",
           "Finger",
           "Galliard"
-        ]
+        ],
+        "explanation": "Forma part del grup de cadets inicial."
       },
       {
         "id": "aot-20",
@@ -2514,7 +2861,8 @@ window.WHITE_ROOM_BANK = [
           "Erwin Smith",
           "Hannes",
           "Dot Pixis"
-        ]
+        ],
+        "explanation": "Supervisa l'entrenament dels protagonistes."
       },
       {
         "id": "aot-21",
@@ -2525,7 +2873,8 @@ window.WHITE_ROOM_BANK = [
           "Grisha",
           "Rod",
           "Uri"
-        ]
+        ],
+        "explanation": "Pertany a la família Ackermann."
       },
       {
         "id": "aot-22",
@@ -2536,7 +2885,8 @@ window.WHITE_ROOM_BANK = [
           "Paradis",
           "Trost",
           "Shiganshina"
-        ]
+        ],
+        "explanation": "La temporada final amplia la perspectiva geogràfica de la història."
       },
       {
         "id": "aot-23",
@@ -2547,7 +2897,8 @@ window.WHITE_ROOM_BANK = [
           "Braun",
           "Ackermann",
           "Arlert"
-        ]
+        ],
+        "explanation": "La identitat d'Historia és central en la revelació."
       },
       {
         "id": "aot-24",
@@ -2558,7 +2909,21 @@ window.WHITE_ROOM_BANK = [
           "Pieck Finger",
           "Yelena",
           "Niccolo"
-        ]
+        ],
+        "explanation": "Representa els interessos de Hizuru."
+      },
+      {
+        "id": "aot-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "M'interessa estudiar el món dels titans des d'una perspectiva científica. Qui soc?",
+        "answer": "Hange Zoë",
+        "wrong": [
+          "Jean Kirstein",
+          "Connie Springer",
+          "Hannes"
+        ],
+        "explanation": "Hange destaca per la seva curiositat investigadora."
       }
     ]
   },
@@ -2580,7 +2945,8 @@ window.WHITE_ROOM_BANK = [
           "Ruijerd Superdia",
           "Paul Greyrat",
           "Cliff Grimoire"
-        ]
+        ],
+        "explanation": "És el membre de la família Greyrat que guia la història."
       },
       {
         "id": "mushoku-2",
@@ -2591,7 +2957,8 @@ window.WHITE_ROOM_BANK = [
           "Sylphiette",
           "Eris",
           "Zenith"
-        ]
+        ],
+        "explanation": "És la primera tutora de màgia del protagonista."
       },
       {
         "id": "mushoku-3",
@@ -2602,7 +2969,8 @@ window.WHITE_ROOM_BANK = [
           "Vermell",
           "Verd",
           "Ros"
-        ]
+        ],
+        "explanation": "És un tret distintiu del disseny de Roxy."
       },
       {
         "id": "mushoku-4",
@@ -2613,7 +2981,8 @@ window.WHITE_ROOM_BANK = [
           "Philip",
           "Sauros",
           "Luke"
-        ]
+        ],
+        "explanation": "És membre de la família Greyrat."
       },
       {
         "id": "mushoku-5",
@@ -2624,7 +2993,8 @@ window.WHITE_ROOM_BANK = [
           "Lilia",
           "Hilda",
           "Elinalise"
-        ]
+        ],
+        "explanation": "És una figura central de la família del protagonista."
       },
       {
         "id": "mushoku-6",
@@ -2635,7 +3005,8 @@ window.WHITE_ROOM_BANK = [
           "Eris",
           "Ariel",
           "Nanahoshi"
-        ]
+        ],
+        "explanation": "Els dos personatges són amics d'infància."
       },
       {
         "id": "mushoku-7",
@@ -2646,7 +3017,8 @@ window.WHITE_ROOM_BANK = [
           "La de Roxy",
           "La de Ruijerd",
           "La de Cliff"
-        ]
+        ],
+        "explanation": "Aquest cognom identifica diverses branques de la família."
       },
       {
         "id": "mushoku-8",
@@ -2657,7 +3029,8 @@ window.WHITE_ROOM_BANK = [
           "Música",
           "Agricultura",
           "Arquitectura"
-        ]
+        ],
+        "explanation": "Roxy dirigeix part de la seva educació màgica."
       },
       {
         "id": "mushoku-9",
@@ -2668,7 +3041,8 @@ window.WHITE_ROOM_BANK = [
           "Zanoba Shirone",
           "Cliff Grimoire",
           "Luke Notos Greyrat"
-        ]
+        ],
+        "explanation": "Els acompanya durant el viatge de retorn."
       },
       {
         "id": "mushoku-10",
@@ -2679,7 +3053,8 @@ window.WHITE_ROOM_BANK = [
           "Black Wolves",
           "Counter Arrow",
           "Fangs of the Black Wolf"
-        ]
+        ],
+        "explanation": "És el nom amb què es presenta el grup d'aventurers."
       },
       {
         "id": "mushoku-11",
@@ -2690,7 +3065,8 @@ window.WHITE_ROOM_BANK = [
           "Asura",
           "Shirone",
           "Fittoa"
-        ]
+        ],
+        "explanation": "La universitat és un escenari destacat de la segona temporada."
       },
       {
         "id": "mushoku-12",
@@ -2701,7 +3077,8 @@ window.WHITE_ROOM_BANK = [
           "Roxy",
           "Sara",
           "Linia"
-        ]
+        ],
+        "explanation": "Adopta aquesta identitat mentre acompanya la princesa Ariel."
       },
       {
         "id": "mushoku-13",
@@ -2712,7 +3089,8 @@ window.WHITE_ROOM_BANK = [
           "Hilda",
           "Zenith",
           "Norn"
-        ]
+        ],
+        "explanation": "Està vinculada a la política d'Asura."
       },
       {
         "id": "mushoku-14",
@@ -2723,7 +3101,8 @@ window.WHITE_ROOM_BANK = [
           "Cliff",
           "Luke",
           "Rudeus"
-        ]
+        ],
+        "explanation": "La seva afició a les escultures el connecta amb Rudeus."
       },
       {
         "id": "mushoku-15",
@@ -2734,7 +3113,8 @@ window.WHITE_ROOM_BANK = [
           "Eris",
           "Sara",
           "Pursena"
-        ]
+        ],
+        "explanation": "La seva procedència és rellevant per entendre el misteri de la teleportació."
       },
       {
         "id": "mushoku-16",
@@ -2745,7 +3125,8 @@ window.WHITE_ROOM_BANK = [
           "Festival de Ranoa",
           "Examen de mags",
           "Torneig d'Asura"
-        ]
+        ],
+        "explanation": "L'esdeveniment canvia la ubicació de diversos personatges."
       },
       {
         "id": "mushoku-17",
@@ -2756,7 +3137,8 @@ window.WHITE_ROOM_BANK = [
           "Roa",
           "Rikarisu",
           "Sharia"
-        ]
+        ],
+        "explanation": "És la localitat on es cria Rudeus."
       },
       {
         "id": "mushoku-18",
@@ -2767,7 +3149,8 @@ window.WHITE_ROOM_BANK = [
           "Superd",
           "Elfa",
           "Humana"
-        ]
+        ],
+        "explanation": "La seva raça és una de les que habiten el continent demoníac."
       },
       {
         "id": "mushoku-19",
@@ -2778,7 +3161,8 @@ window.WHITE_ROOM_BANK = [
           "Migurd",
           "Nana",
           "Humana"
-        ]
+        ],
+        "explanation": "El seu origen és important per entendre la reputació del seu poble."
       },
       {
         "id": "mushoku-20",
@@ -2789,7 +3173,8 @@ window.WHITE_ROOM_BANK = [
           "Rikarisu",
           "Roa",
           "Millishion"
-        ]
+        ],
+        "explanation": "La ciutat acull la universitat de màgia."
       },
       {
         "id": "mushoku-21",
@@ -2800,7 +3185,8 @@ window.WHITE_ROOM_BANK = [
           "Lilia",
           "Zenith",
           "Ariel"
-        ]
+        ],
+        "explanation": "Pertany a la branca Boreas de la família Greyrat."
       },
       {
         "id": "mushoku-22",
@@ -2811,7 +3197,8 @@ window.WHITE_ROOM_BANK = [
           "Ruijerd",
           "Paul",
           "Zanoba"
-        ]
+        ],
+        "explanation": "És una figura poderosa de l'univers de la sèrie."
       },
       {
         "id": "mushoku-23",
@@ -2822,7 +3209,8 @@ window.WHITE_ROOM_BANK = [
           "Shirone",
           "Migurdia",
           "Superdia"
-        ]
+        ],
+        "explanation": "Estudia màgia a Ranoa."
       },
       {
         "id": "mushoku-24",
@@ -2833,7 +3221,21 @@ window.WHITE_ROOM_BANK = [
           "Fitz",
           "Roxy",
           "Ariel"
-        ]
+        ],
+        "explanation": "És el pseudònim amb què es presenta en aquesta etapa."
+      },
+      {
+        "id": "mushoku-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc un company de viatge de Rudeus i Eris. Qui soc?",
+        "answer": "Ruijerd Superdia",
+        "wrong": [
+          "Cliff Grimoire",
+          "Zanoba Shirone",
+          "Luke Greyrat"
+        ],
+        "explanation": "Ruijerd forma part del grup Dead End."
       }
     ]
   },
@@ -2855,7 +3257,8 @@ window.WHITE_ROOM_BANK = [
           "Killua Zoldyck",
           "Leorio",
           "Kurapika"
-        ]
+        ],
+        "explanation": "És el fill de Ging i el protagonista de l'adaptació."
       },
       {
         "id": "hxh-2",
@@ -2866,7 +3269,8 @@ window.WHITE_ROOM_BANK = [
           "Hisoka",
           "Ging",
           "Wing"
-        ]
+        ],
+        "explanation": "Es coneixen durant l'examen de Hunters."
       },
       {
         "id": "hxh-3",
@@ -2877,7 +3281,8 @@ window.WHITE_ROOM_BANK = [
           "Silva",
           "Zeno",
           "Isaac"
-        ]
+        ],
+        "explanation": "La recerca del pare és la motivació inicial del viatge."
       },
       {
         "id": "hxh-4",
@@ -2888,7 +3293,8 @@ window.WHITE_ROOM_BANK = [
           "Professor",
           "Cuiner",
           "Pilot"
-        ]
+        ],
+        "explanation": "El seu interès professional explica per què vol obtenir la llicència."
       },
       {
         "id": "hxh-5",
@@ -2899,7 +3305,8 @@ window.WHITE_ROOM_BANK = [
           "Chakra",
           "Ki",
           "Mana"
-        ]
+        ],
+        "explanation": "És el sistema fictici d'energia que aprenen els personatges."
       },
       {
         "id": "hxh-6",
@@ -2910,7 +3317,8 @@ window.WHITE_ROOM_BANK = [
           "Freecss",
           "Kite",
           "Morow"
-        ]
+        ],
+        "explanation": "Pertany a una família coneguda dins de l'univers."
       },
       {
         "id": "hxh-7",
@@ -2921,7 +3329,8 @@ window.WHITE_ROOM_BANK = [
           "Gon",
           "Killua",
           "Leorio"
-        ]
+        ],
+        "explanation": "És un supervivent del clan Kurta i busca recuperar-ne el llegat."
       },
       {
         "id": "hxh-8",
@@ -2932,7 +3341,8 @@ window.WHITE_ROOM_BANK = [
           "Greed Island",
           "Illa Celestial",
           "Illa del Tresor"
-        ]
+        ],
+        "explanation": "És on creix sota la cura de Mito."
       },
       {
         "id": "hxh-9",
@@ -2943,7 +3353,8 @@ window.WHITE_ROOM_BANK = [
           "Biscuit",
           "Kite",
           "Ging"
-        ]
+        ],
+        "explanation": "És el mestre que els guia en aquesta etapa."
       },
       {
         "id": "hxh-10",
@@ -2954,7 +3365,8 @@ window.WHITE_ROOM_BANK = [
           "Heaven's Arena",
           "Yorknew",
           "Election"
-        ]
+        ],
+        "explanation": "El joc és un escenari central de la història."
       },
       {
         "id": "hxh-11",
@@ -2965,7 +3377,8 @@ window.WHITE_ROOM_BANK = [
           "Transmutació",
           "Manipulació",
           "Emissió"
-        ]
+        ],
+        "explanation": "La seva categoria s'associa al reforç de les capacitats."
       },
       {
         "id": "hxh-12",
@@ -2976,7 +3389,8 @@ window.WHITE_ROOM_BANK = [
           "Reforç",
           "Conjuració",
           "Manipulació"
-        ]
+        ],
+        "explanation": "La seva categoria permet transformar les propietats de l'aura fictícia."
       },
       {
         "id": "hxh-13",
@@ -2987,7 +3401,8 @@ window.WHITE_ROOM_BANK = [
           "Mito",
           "Palm",
           "Melody"
-        ]
+        ],
+        "explanation": "És la seva forma habitual de presentar-se."
       },
       {
         "id": "hxh-14",
@@ -2998,7 +3413,8 @@ window.WHITE_ROOM_BANK = [
           "Ging Freecss",
           "Pariston Hill",
           "Morel"
-        ]
+        ],
+        "explanation": "Va presidir l'Associació de Hunters."
       },
       {
         "id": "hxh-15",
@@ -3009,7 +3425,8 @@ window.WHITE_ROOM_BANK = [
           "Zodíacs",
           "Hunters de la Llicència",
           "Grup de Wing"
-        ]
+        ],
+        "explanation": "L'aranya és el símbol del grup."
       },
       {
         "id": "hxh-16",
@@ -3020,18 +3437,20 @@ window.WHITE_ROOM_BANK = [
           "Violí",
           "Guitarra",
           "Piano"
-        ]
+        ],
+        "explanation": "La música és important en la caracterització de Melody."
       },
       {
         "id": "hxh-17",
         "level": 3,
-        "q": "Quin és el nom del germà petit de Killua amb qui marxa al final de la sèrie?",
+        "q": "Quin membre de la família Zoldyck acompanya Killua quan marxa al final de la sèrie?",
         "answer": "Alluka",
         "wrong": [
           "Illumi",
           "Milluki",
           "Kalluto"
-        ]
+        ],
+        "explanation": "És una figura important de la família Zoldyck."
       },
       {
         "id": "hxh-18",
@@ -3042,7 +3461,8 @@ window.WHITE_ROOM_BANK = [
           "Genthru",
           "Wing",
           "Knuckle"
-        ]
+        ],
+        "explanation": "Organitza una de les proves del joc."
       },
       {
         "id": "hxh-19",
@@ -3053,7 +3473,8 @@ window.WHITE_ROOM_BANK = [
           "Gon",
           "Pokkle",
           "Kalluto"
-        ]
+        ],
+        "explanation": "És un estudiant de Wing a l'Arena Celestial."
       },
       {
         "id": "hxh-20",
@@ -3064,7 +3485,8 @@ window.WHITE_ROOM_BANK = [
           "Palm",
           "Biscuit",
           "Melody"
-        ]
+        ],
+        "explanation": "El joc de taula és central en la relació entre aquests personatges."
       },
       {
         "id": "hxh-21",
@@ -3075,7 +3497,8 @@ window.WHITE_ROOM_BANK = [
           "Zushi",
           "Knuckle",
           "Shoot"
-        ]
+        ],
+        "explanation": "La trobada amb Kite és important per a la decisió de Gon de ser Hunter."
       },
       {
         "id": "hxh-22",
@@ -3086,7 +3509,8 @@ window.WHITE_ROOM_BANK = [
           "Knuckle",
           "Shoot",
           "Kite"
-        ]
+        ],
+        "explanation": "La seva habilitat fictícia té una estètica basada en fum."
       },
       {
         "id": "hxh-23",
@@ -3097,7 +3521,8 @@ window.WHITE_ROOM_BANK = [
           "Zaban",
           "Dolle",
           "Sharia"
-        ]
+        ],
+        "explanation": "La ciutat és l'escenari de la subhasta i de la Tropa Fantasma."
       },
       {
         "id": "hxh-24",
@@ -3108,7 +3533,21 @@ window.WHITE_ROOM_BANK = [
           "Hisoka Morow",
           "Zushi",
           "Razor"
-        ]
+        ],
+        "explanation": "És una figura rellevant de l'arc electoral."
+      },
+      {
+        "id": "hxh-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Vull estudiar medicina i soc un dels primers amics de Gon. Qui soc?",
+        "answer": "Leorio",
+        "wrong": [
+          "Killua",
+          "Kurapika",
+          "Ging"
+        ],
+        "explanation": "La seva vocació mèdica explica part de la seva motivació."
       }
     ]
   },
@@ -3130,7 +3569,8 @@ window.WHITE_ROOM_BANK = [
           "Yuno",
           "Yami",
           "Luck"
-        ]
+        ],
+        "explanation": "La seva falta de màgia convencional és una característica central."
       },
       {
         "id": "black-clover-2",
@@ -3141,7 +3581,8 @@ window.WHITE_ROOM_BANK = [
           "Noelle",
           "Magna",
           "Finral"
-        ]
+        ],
+        "explanation": "Tots dos van créixer al mateix orfenat."
       },
       {
         "id": "black-clover-3",
@@ -3152,7 +3593,8 @@ window.WHITE_ROOM_BANK = [
           "Alcalde",
           "Professor",
           "Comerciant"
-        ]
+        ],
+        "explanation": "És la posició que comparteix com a aspiració amb Yuno."
       },
       {
         "id": "black-clover-4",
@@ -3163,7 +3605,8 @@ window.WHITE_ROOM_BANK = [
           "Alba Daurada",
           "Àguiles Platejades",
           "Lleons Carmesins"
-        ]
+        ],
+        "explanation": "És el grup que dirigeix Yami."
       },
       {
         "id": "black-clover-5",
@@ -3174,7 +3617,8 @@ window.WHITE_ROOM_BANK = [
           "Bous Negres",
           "Roses Blaves",
           "Paons Corall"
-        ]
+        ],
+        "explanation": "És el grup que dirigeix William."
       },
       {
         "id": "black-clover-6",
@@ -3185,7 +3629,8 @@ window.WHITE_ROOM_BANK = [
           "Foc",
           "Vent",
           "Terra"
-        ]
+        ],
+        "explanation": "És la característica de la màgia de la família Silva."
       },
       {
         "id": "black-clover-7",
@@ -3196,7 +3641,8 @@ window.WHITE_ROOM_BANK = [
           "William Vangeance",
           "Fuegoleon Vermillion",
           "Nozel Silva"
-        ]
+        ],
+        "explanation": "És una figura de referència per a Asta."
       },
       {
         "id": "black-clover-8",
@@ -3207,7 +3653,8 @@ window.WHITE_ROOM_BANK = [
           "Tres",
           "Quatre",
           "Dues"
-        ]
+        ],
+        "explanation": "És una diferència important respecte al grimori de Yuno."
       },
       {
         "id": "black-clover-9",
@@ -3218,7 +3665,8 @@ window.WHITE_ROOM_BANK = [
           "Nean",
           "Saussy",
           "Kikka"
-        ]
+        ],
+        "explanation": "És un poble del Regne del Trèvol."
       },
       {
         "id": "black-clover-10",
@@ -3229,7 +3677,8 @@ window.WHITE_ROOM_BANK = [
           "Aigua",
           "Foc",
           "Vent"
-        ]
+        ],
+        "explanation": "La seva màgia està relacionada amb l'espai."
       },
       {
         "id": "black-clover-11",
@@ -3240,7 +3689,8 @@ window.WHITE_ROOM_BANK = [
           "Fils",
           "Miralls",
           "Gel"
-        ]
+        ],
+        "explanation": "La seva afinitat màgica es manifesta com a electricitat."
       },
       {
         "id": "black-clover-12",
@@ -3251,7 +3701,8 @@ window.WHITE_ROOM_BANK = [
           "Vermillion",
           "Vangeance",
           "Sukehiro"
-        ]
+        ],
+        "explanation": "Pertany a una família noble."
       },
       {
         "id": "black-clover-13",
@@ -3262,7 +3713,8 @@ window.WHITE_ROOM_BANK = [
           "Yami Sukehiro",
           "Jack",
           "Rill"
-        ]
+        ],
+        "explanation": "Dirigeix l'esquadró al qual s'incorpora Yuno."
       },
       {
         "id": "black-clover-14",
@@ -3273,7 +3725,8 @@ window.WHITE_ROOM_BANK = [
           "Noelle",
           "Charlotte",
           "Vanessa"
-        ]
+        ],
+        "explanation": "És membre de la família Vermillion."
       },
       {
         "id": "black-clover-15",
@@ -3284,7 +3737,8 @@ window.WHITE_ROOM_BANK = [
           "Salamander",
           "Undine",
           "Dryad"
-        ]
+        ],
+        "explanation": "També rep el sobrenom de Bell."
       },
       {
         "id": "black-clover-16",
@@ -3295,7 +3749,8 @@ window.WHITE_ROOM_BANK = [
           "Miralls",
           "Llamps",
           "Foc"
-        ]
+        ],
+        "explanation": "Els fils són la base del seu poder fictici."
       },
       {
         "id": "black-clover-17",
@@ -3306,7 +3761,8 @@ window.WHITE_ROOM_BANK = [
           "Bell",
           "Nero",
           "Liebe"
-        ]
+        ],
+        "explanation": "És la forma animal que adopta una de les seves habilitats."
       },
       {
         "id": "black-clover-18",
@@ -3317,7 +3773,8 @@ window.WHITE_ROOM_BANK = [
           "Dorothy Unsworth",
           "Mereoleona Vermillion",
           "Vanessa Enoteca"
-        ]
+        ],
+        "explanation": "Dirigeix un dels esquadrons de Cavallers Màgics."
       },
       {
         "id": "black-clover-19",
@@ -3328,7 +3785,8 @@ window.WHITE_ROOM_BANK = [
           "Rill Boismortier",
           "Jack the Ripper",
           "Kaiser Granvorka"
-        ]
+        ],
+        "explanation": "És una capitana vinculada a la màgia dels somnis."
       },
       {
         "id": "black-clover-20",
@@ -3339,7 +3797,8 @@ window.WHITE_ROOM_BANK = [
           "Cristall",
           "Vent",
           "Sorra"
-        ]
+        ],
+        "explanation": "La seva màgia està relacionada amb la creació artística."
       },
       {
         "id": "black-clover-21",
@@ -3350,18 +3809,20 @@ window.WHITE_ROOM_BANK = [
           "Sally",
           "Charmy Pappitson",
           "Grey"
-        ]
+        ],
+        "explanation": "És la identitat que es revela al llarg de la sèrie."
       },
       {
         "id": "black-clover-22",
         "level": 3,
-        "q": "Quin és el nom del germà gran de Finral?",
+        "q": "Quin és el nom del germà petit de Finral?",
         "answer": "Langris Vaude",
         "wrong": [
           "Nozel Silva",
           "Leopold Vermillion",
           "Magna Swing"
-        ]
+        ],
+        "explanation": "Tots dos pertanyen a la mateixa família noble."
       },
       {
         "id": "black-clover-23",
@@ -3372,7 +3833,8 @@ window.WHITE_ROOM_BANK = [
           "Regne del Diamant",
           "Regne del Cor",
           "Regne de la Pica"
-        ]
+        ],
+        "explanation": "És la seva terra d'origen, esmentada a la sèrie."
       },
       {
         "id": "black-clover-24",
@@ -3383,7 +3845,21 @@ window.WHITE_ROOM_BANK = [
           "Charlotte",
           "Dorothy",
           "Mereoleona"
-        ]
+        ],
+        "explanation": "És la figura reial que governa el Regne del Cor."
+      },
+      {
+        "id": "black-clover-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Soc el capità de l'Alba Daurada. Qui soc?",
+        "answer": "William Vangeance",
+        "wrong": [
+          "Yami Sukehiro",
+          "Nozel Silva",
+          "Rill Boismortier"
+        ],
+        "explanation": "William dirigeix l'esquadró al qual s'incorpora Yuno."
       }
     ]
   },
@@ -3405,7 +3881,8 @@ window.WHITE_ROOM_BANK = [
           "L Lawliet",
           "Near",
           "Mello"
-        ]
+        ],
+        "explanation": "És el personatge central del relat de misteri."
       },
       {
         "id": "death-note-2",
@@ -3416,7 +3893,8 @@ window.WHITE_ROOM_BANK = [
           "K",
           "N",
           "M"
-        ]
+        ],
+        "explanation": "Utilitza aquesta inicial com a identitat professional."
       },
       {
         "id": "death-note-3",
@@ -3427,7 +3905,8 @@ window.WHITE_ROOM_BANK = [
           "Rem",
           "Sidoh",
           "Gelus"
-        ]
+        ],
+        "explanation": "És la figura sobrenatural que apareix al costat de Light."
       },
       {
         "id": "death-note-4",
@@ -3438,7 +3917,8 @@ window.WHITE_ROOM_BANK = [
           "Peres",
           "Taronges",
           "Plàtans"
-        ]
+        ],
+        "explanation": "És una afició recurrent del personatge."
       },
       {
         "id": "death-note-5",
@@ -3449,7 +3929,8 @@ window.WHITE_ROOM_BANK = [
           "Misa",
           "Kiyomi",
           "Naomi"
-        ]
+        ],
+        "explanation": "És la germana petita del protagonista."
       },
       {
         "id": "death-note-6",
@@ -3460,7 +3941,8 @@ window.WHITE_ROOM_BANK = [
           "Touta",
           "Shuichi",
           "Hideki"
-        ]
+        ],
+        "explanation": "És el pare de la família Yagami i treballa a la policia."
       },
       {
         "id": "death-note-7",
@@ -3471,7 +3953,8 @@ window.WHITE_ROOM_BANK = [
           "Naomi Misora",
           "Kiyomi Takada",
           "Sachiko Yagami"
-        ]
+        ],
+        "explanation": "La seva carrera pública forma part de la història."
       },
       {
         "id": "death-note-8",
@@ -3482,7 +3965,8 @@ window.WHITE_ROOM_BANK = [
           "Watari",
           "Near",
           "Aizawa"
-        ]
+        ],
+        "explanation": "El nom sorgeix arran de la investigació central de la sèrie."
       },
       {
         "id": "death-note-9",
@@ -3493,7 +3977,8 @@ window.WHITE_ROOM_BANK = [
           "Matsuda",
           "Mello",
           "Mogi"
-        ]
+        ],
+        "explanation": "És l'intermediari i ajudant de confiança del detectiu."
       },
       {
         "id": "death-note-10",
@@ -3504,7 +3989,8 @@ window.WHITE_ROOM_BANK = [
           "Touta",
           "Shuichi",
           "Soichiro"
-        ]
+        ],
+        "explanation": "És membre del grup policial que investiga el cas."
       },
       {
         "id": "death-note-11",
@@ -3515,7 +4001,8 @@ window.WHITE_ROOM_BANK = [
           "Mello",
           "Matt",
           "Ryuk"
-        ]
+        ],
+        "explanation": "És un dels candidats a continuar el treball del detectiu."
       },
       {
         "id": "death-note-12",
@@ -3526,7 +4013,8 @@ window.WHITE_ROOM_BANK = [
           "Near",
           "Matsuda",
           "Watari"
-        ]
+        ],
+        "explanation": "La xocolata és un tret distintiu del personatge."
       },
       {
         "id": "death-note-13",
@@ -3537,7 +4025,8 @@ window.WHITE_ROOM_BANK = [
           "Mikage",
           "KaibaCorp",
           "Nerv"
-        ]
+        ],
+        "explanation": "La investigació canvia de focus cap a aquest grup empresarial."
       },
       {
         "id": "death-note-14",
@@ -3548,7 +4037,8 @@ window.WHITE_ROOM_BANK = [
           "Shuichi",
           "Kanzo",
           "Hideki"
-        ]
+        ],
+        "explanation": "És un membre del grup d'investigació japonès."
       },
       {
         "id": "death-note-15",
@@ -3559,7 +4049,8 @@ window.WHITE_ROOM_BANK = [
           "Stephen Gevanni",
           "Anthony Rester",
           "Shuichi Aizawa"
-        ]
+        ],
+        "explanation": "El personatge està vinculat a Naomi Misora."
       },
       {
         "id": "death-note-16",
@@ -3570,7 +4061,8 @@ window.WHITE_ROOM_BANK = [
           "Waseda",
           "Seirin",
           "Ranoa"
-        ]
+        ],
+        "explanation": "Els dos personatges es troben en aquesta institució."
       },
       {
         "id": "death-note-17",
@@ -3581,7 +4073,8 @@ window.WHITE_ROOM_BANK = [
           "Mihael Keehl",
           "Mail Jeevas",
           "Quillsh Wammy"
-        ]
+        ],
+        "explanation": "És la identitat real del personatge conegut com Near."
       },
       {
         "id": "death-note-18",
@@ -3592,7 +4085,8 @@ window.WHITE_ROOM_BANK = [
           "Nate River",
           "Mail Jeevas",
           "Teru Mikami"
-        ]
+        ],
+        "explanation": "És la identitat real del personatge conegut com Mello."
       },
       {
         "id": "death-note-19",
@@ -3603,7 +4097,8 @@ window.WHITE_ROOM_BANK = [
           "L Lawliet",
           "Kanzo Mogi",
           "Shuichi Aizawa"
-        ]
+        ],
+        "explanation": "És la identitat real de l'assistent de L."
       },
       {
         "id": "death-note-20",
@@ -3614,7 +4109,8 @@ window.WHITE_ROOM_BANK = [
           "To-Oh Academy",
           "Yotsuba House",
           "Eden Academy"
-        ]
+        ],
+        "explanation": "És l'orfenat que forma joves amb grans capacitats intel·lectuals."
       },
       {
         "id": "death-note-21",
@@ -3625,7 +4121,8 @@ window.WHITE_ROOM_BANK = [
           "Naomi Misora",
           "Misa Amane",
           "Sayu Yagami"
-        ]
+        ],
+        "explanation": "La relació amb Light és part de la trama de la segona meitat."
       },
       {
         "id": "death-note-22",
@@ -3636,7 +4133,8 @@ window.WHITE_ROOM_BANK = [
           "Nate River",
           "Mihael Keehl",
           "Quillsh Wammy"
-        ]
+        ],
+        "explanation": "És un personatge que acompanya Mello en l'etapa final."
       },
       {
         "id": "death-note-23",
@@ -3647,7 +4145,8 @@ window.WHITE_ROOM_BANK = [
           "WISE",
           "ANBU",
           "U.A."
-        ]
+        ],
+        "explanation": "És el grup que lidera Near en la investigació."
       },
       {
         "id": "death-note-24",
@@ -3658,7 +4157,21 @@ window.WHITE_ROOM_BANK = [
           "Touta",
           "Kanzo",
           "Soichiro"
-        ]
+        ],
+        "explanation": "És un dels detectius de l'equip japonès."
+      },
+      {
+        "id": "death-note-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "M'agraden els puzles i formo part de la investigació després de L. Qui soc?",
+        "answer": "Near",
+        "wrong": [
+          "Mello",
+          "Matsuda",
+          "Watari"
+        ],
+        "explanation": "Near és un dels successors de L."
       }
     ]
   },
@@ -3680,7 +4193,8 @@ window.WHITE_ROOM_BANK = [
           "Klein",
           "Agil",
           "Eugeo"
-        ]
+        ],
+        "explanation": "És el nom que Kazuto utilitza dins dels mons virtuals."
       },
       {
         "id": "sao-2",
@@ -3691,7 +4205,8 @@ window.WHITE_ROOM_BANK = [
           "Leafa",
           "Sinon",
           "Alice"
-        ]
+        ],
+        "explanation": "És una figura central de la història d'Aincrad."
       },
       {
         "id": "sao-3",
@@ -3702,7 +4217,8 @@ window.WHITE_ROOM_BANK = [
           "Underworld",
           "Alfheim",
           "Gungale"
-        ]
+        ],
+        "explanation": "El món inicial es desenvolupa en aquest castell de pisos."
       },
       {
         "id": "sao-4",
@@ -3713,7 +4229,8 @@ window.WHITE_ROOM_BANK = [
           "Akihiko Kayaba",
           "Ryōtarō Tsuboi",
           "Andrew Gilbert Mills"
-        ]
+        ],
+        "explanation": "És la identitat del protagonista al món real."
       },
       {
         "id": "sao-5",
@@ -3724,7 +4241,8 @@ window.WHITE_ROOM_BANK = [
           "AmuSphere",
           "Augma",
           "Soul Translator"
-        ]
+        ],
+        "explanation": "És el dispositiu que permet la immersió inicial."
       },
       {
         "id": "sao-6",
@@ -3735,7 +4253,8 @@ window.WHITE_ROOM_BANK = [
           "Silica",
           "Leafa",
           "Lisbeth"
-        ]
+        ],
+        "explanation": "És un personatge virtual amb una relació especial amb la parella protagonista."
       },
       {
         "id": "sao-7",
@@ -3746,7 +4265,8 @@ window.WHITE_ROOM_BANK = [
           "Sinon",
           "Silica",
           "Alice"
-        ]
+        ],
+        "explanation": "És el nom que utilitza Suguha dins d'ALfheim Online."
       },
       {
         "id": "sao-8",
@@ -3757,7 +4277,8 @@ window.WHITE_ROOM_BANK = [
           "Aincrad",
           "Alfheim",
           "GGO"
-        ]
+        ],
+        "explanation": "És l'entorn virtual del projecte Alicization."
       },
       {
         "id": "sao-9",
@@ -3768,7 +4289,8 @@ window.WHITE_ROOM_BANK = [
           "Asuna Kirigaya",
           "Asuna Asada",
           "Asuna Shino"
-        ]
+        ],
+        "explanation": "És la identitat real de la protagonista."
       },
       {
         "id": "sao-10",
@@ -3779,7 +4301,8 @@ window.WHITE_ROOM_BANK = [
           "Cuinera",
           "Metgessa",
           "Navegant"
-        ]
+        ],
+        "explanation": "El seu ofici la porta a treballar amb equipament virtual."
       },
       {
         "id": "sao-11",
@@ -3790,7 +4313,8 @@ window.WHITE_ROOM_BANK = [
           "Leafa",
           "Silica",
           "Lisbeth"
-        ]
+        ],
+        "explanation": "És la identitat que fa servir a Gun Gale Online."
       },
       {
         "id": "sao-12",
@@ -3801,7 +4325,8 @@ window.WHITE_ROOM_BANK = [
           "Yui",
           "Kuro",
           "Haku"
-        ]
+        ],
+        "explanation": "És una petita criatura que l'acompanya a Aincrad."
       },
       {
         "id": "sao-13",
@@ -3812,7 +4337,8 @@ window.WHITE_ROOM_BANK = [
           "Sword Art Online",
           "Gun Gale Online",
           "Underworld"
-        ]
+        ],
+        "explanation": "És el món virtual amb races de fades."
       },
       {
         "id": "sao-14",
@@ -3823,7 +4349,8 @@ window.WHITE_ROOM_BANK = [
           "Klein",
           "Agil",
           "Heathcliff"
-        ]
+        ],
+        "explanation": "Creix al poble de Rulid."
       },
       {
         "id": "sao-15",
@@ -3834,7 +4361,8 @@ window.WHITE_ROOM_BANK = [
           "Kazuto Kirigaya",
           "Nobuyuki Sugou",
           "Shōichi Shinkawa"
-        ]
+        ],
+        "explanation": "És una figura central en la creació del joc inicial."
       },
       {
         "id": "sao-16",
@@ -3845,7 +4373,8 @@ window.WHITE_ROOM_BANK = [
           "Moonlit Black Cats",
           "Fuurinkazan",
           "Laughing Coffin"
-        ]
+        ],
+        "explanation": "És un dels gremis més importants d'Aincrad."
       },
       {
         "id": "sao-17",
@@ -3856,7 +4385,8 @@ window.WHITE_ROOM_BANK = [
           "Andrew Gilbert Mills",
           "Kazuto Kirigaya",
           "Akihiko Kayaba"
-        ]
+        ],
+        "explanation": "És la identitat real del company conegut com Klein."
       },
       {
         "id": "sao-18",
@@ -3867,7 +4397,8 @@ window.WHITE_ROOM_BANK = [
           "Keiko Ayano",
           "Shino Asada",
           "Suguha Kirigaya"
-        ]
+        ],
+        "explanation": "És la identitat real de la ferrera virtual."
       },
       {
         "id": "sao-19",
@@ -3878,7 +4409,8 @@ window.WHITE_ROOM_BANK = [
           "Rika Shinozaki",
           "Asuna Yuuki",
           "Shino Asada"
-        ]
+        ],
+        "explanation": "És la identitat real de Silica."
       },
       {
         "id": "sao-20",
@@ -3889,7 +4421,8 @@ window.WHITE_ROOM_BANK = [
           "Centoria",
           "Selmburg",
           "Tolbana"
-        ]
+        ],
+        "explanation": "És la localitat on comença la història d'Alicization."
       },
       {
         "id": "sao-21",
@@ -3900,7 +4433,8 @@ window.WHITE_ROOM_BANK = [
           "Synthesis",
           "Kirigaya",
           "Yuuki"
-        ]
+        ],
+        "explanation": "És el cognom de la família d'Alice al poble de Rulid."
       },
       {
         "id": "sao-22",
@@ -3911,7 +4445,8 @@ window.WHITE_ROOM_BANK = [
           "Seed",
           "Aincrad",
           "Ordinal Scale"
-        ]
+        ],
+        "explanation": "És el nom del projecte que desenvolupa el món virtual."
       },
       {
         "id": "sao-23",
@@ -3922,7 +4457,8 @@ window.WHITE_ROOM_BANK = [
           "Asuna",
           "Rika",
           "Keiko"
-        ]
+        ],
+        "explanation": "És una figura important en els records de Yuuki."
       },
       {
         "id": "sao-24",
@@ -3933,7 +4469,21 @@ window.WHITE_ROOM_BANK = [
           "Knights of the Blood",
           "Fuurinkazan",
           "Moonlit Black Cats"
-        ]
+        ],
+        "explanation": "És el gremi vinculat a l'arc Mother's Rosario."
+      },
+      {
+        "id": "sao-audio-1",
+        "level": 1,
+        "q": "Escolta la pista. De quin personatge es tracta?",
+        "audio": "Treballo com a ferrera en el món virtual d'Aincrad. Qui soc?",
+        "answer": "Lisbeth",
+        "wrong": [
+          "Silica",
+          "Yui",
+          "Leafa"
+        ],
+        "explanation": "Lisbeth s'especialitza en equipament virtual."
       }
     ]
   }
