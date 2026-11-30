@@ -418,424 +418,6 @@ window.WHITE_ROOM_BANK = [
     ]
   },
   {
-    "id": "haikyuu",
-    "title": "Haikyu!!",
-    "year": 2014,
-    "genre": "Esports",
-    "color": "#e27f46",
-    "mal": 20583,
-    "scope": "Sèrie i temporades de televisió",
-    "questions": [
-      {
-        "id": "haikyuu-1",
-        "level": 1,
-        "q": "Quin esport practica Hinata?",
-        "answer": "Voleibol",
-        "wrong": [
-          "Bàsquet",
-          "Futbol",
-          "Handbol"
-        ]
-      },
-      {
-        "id": "haikyuu-2",
-        "level": 1,
-        "q": "A quin institut juga Hinata?",
-        "answer": "Karasuno",
-        "wrong": [
-          "Nekoma",
-          "Aoba Johsai",
-          "Shiratorizawa"
-        ]
-      },
-      {
-        "id": "haikyuu-3",
-        "level": 1,
-        "q": "Qui és el col·locador que forma parella amb Hinata?",
-        "answer": "Kageyama",
-        "wrong": [
-          "Tsukishima",
-          "Tanaka",
-          "Nishinoya"
-        ]
-      },
-      {
-        "id": "haikyuu-4",
-        "level": 1,
-        "q": "Quin animal representa Karasuno?",
-        "answer": "Corb",
-        "wrong": [
-          "Gat",
-          "Mussol",
-          "Guineu"
-        ]
-      },
-      {
-        "id": "haikyuu-5",
-        "level": 1,
-        "q": "Qui és el lliure de Karasuno?",
-        "answer": "Nishinoya",
-        "wrong": [
-          "Daichi",
-          "Asahi",
-          "Sugawara"
-        ]
-      },
-      {
-        "id": "haikyuu-6",
-        "level": 1,
-        "q": "Quin és el cognom de Shōyō?",
-        "answer": "Hinata",
-        "wrong": [
-          "Kageyama",
-          "Yamaguchi",
-          "Tanaka"
-        ]
-      },
-      {
-        "id": "haikyuu-7",
-        "level": 2,
-        "q": "Qui és el capità de Karasuno al principi?",
-        "answer": "Daichi Sawamura",
-        "wrong": [
-          "Keishin Ukai",
-          "Kōshi Sugawara",
-          "Ryūnosuke Tanaka"
-        ]
-      },
-      {
-        "id": "haikyuu-8",
-        "level": 2,
-        "q": "Quin institut és conegut pels gats?",
-        "answer": "Nekoma",
-        "wrong": [
-          "Fukurodani",
-          "Date Tech",
-          "Inarizaki"
-        ]
-      },
-      {
-        "id": "haikyuu-9",
-        "level": 2,
-        "q": "Qui és el col·locador de Nekoma?",
-        "answer": "Kenma Kozume",
-        "wrong": [
-          "Tetsurō Kuroo",
-          "Morisuke Yaku",
-          "Lev Haiba"
-        ]
-      },
-      {
-        "id": "haikyuu-10",
-        "level": 2,
-        "q": "Quin jugador és conegut com el rei de la pista al principi?",
-        "answer": "Kageyama",
-        "wrong": [
-          "Oikawa",
-          "Ushijima",
-          "Bokuto"
-        ]
-      },
-      {
-        "id": "haikyuu-11",
-        "level": 2,
-        "q": "Qui és el professor assessor del club de Karasuno?",
-        "answer": "Ittetsu Takeda",
-        "wrong": [
-          "Keishin Ukai",
-          "Nekomata",
-          "Washijō"
-        ]
-      },
-      {
-        "id": "haikyuu-12",
-        "level": 2,
-        "q": "Quina posició juga Tsukishima habitualment?",
-        "answer": "Bloquejador central",
-        "wrong": [
-          "Lliure",
-          "Col·locador",
-          "Entrenador"
-        ]
-      },
-      {
-        "id": "haikyuu-13",
-        "level": 3,
-        "q": "Quin és el nom de pila d'Oikawa?",
-        "answer": "Tōru",
-        "wrong": [
-          "Hajime",
-          "Tobio",
-          "Wakatoshi"
-        ]
-      },
-      {
-        "id": "haikyuu-14",
-        "level": 3,
-        "q": "Qui és el col·locador de Fukurodani?",
-        "answer": "Keiji Akaashi",
-        "wrong": [
-          "Kōtarō Bokuto",
-          "Atsumu Miya",
-          "Kenma Kozume"
-        ]
-      },
-      {
-        "id": "haikyuu-15",
-        "level": 3,
-        "q": "Quin jugador de Karasuno practica el servei flotant amb Makoto Shimada?",
-        "answer": "Tadashi Yamaguchi",
-        "wrong": [
-          "Kei Tsukishima",
-          "Chikara Ennoshita",
-          "Hisashi Kinoshita"
-        ]
-      },
-      {
-        "id": "haikyuu-16",
-        "level": 3,
-        "q": "Quin institut té el sobrenom del Mur de Ferro?",
-        "answer": "Date Tech",
-        "wrong": [
-          "Nekoma",
-          "Johzenji",
-          "Tsubakihara"
-        ]
-      },
-      {
-        "id": "haikyuu-17",
-        "level": 3,
-        "q": "Qui és el germà bessó d'Atsumu Miya?",
-        "answer": "Osamu",
-        "wrong": [
-          "Shinsuke",
-          "Rintarō",
-          "Aran"
-        ]
-      },
-      {
-        "id": "haikyuu-18",
-        "level": 3,
-        "q": "Quin és el cognom de l'entrenador Keishin?",
-        "answer": "Ukai",
-        "wrong": [
-          "Takeda",
-          "Nekomata",
-          "Washijō"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "spy-family",
-    "title": "SPY × FAMILY",
-    "year": 2022,
-    "genre": "Comèdia",
-    "color": "#72a89b",
-    "mal": 50265,
-    "scope": "Sèrie de televisió",
-    "questions": [
-      {
-        "id": "spy-family-1",
-        "level": 1,
-        "q": "Com es diu la filla adoptiva dels Forger?",
-        "answer": "Anya",
-        "wrong": [
-          "Becky",
-          "Fiona",
-          "Yor"
-        ]
-      },
-      {
-        "id": "spy-family-2",
-        "level": 1,
-        "q": "Quina és l'habilitat secreta d'Anya?",
-        "answer": "Llegir pensaments",
-        "wrong": [
-          "Volar",
-          "Teletransportar-se",
-          "Fer-se invisible"
-        ]
-      },
-      {
-        "id": "spy-family-3",
-        "level": 1,
-        "q": "Com es diu el pare adoptiu d'Anya?",
-        "answer": "Loid",
-        "wrong": [
-          "Yuri",
-          "Damian",
-          "Franky"
-        ]
-      },
-      {
-        "id": "spy-family-4",
-        "level": 1,
-        "q": "Com es diu el gos dels Forger?",
-        "answer": "Bond",
-        "wrong": [
-          "Max",
-          "Lucky",
-          "Pochi"
-        ]
-      },
-      {
-        "id": "spy-family-5",
-        "level": 1,
-        "q": "Quin aliment li agrada especialment a Anya?",
-        "answer": "Cacauets",
-        "wrong": [
-          "Galetes",
-          "Formatge",
-          "Poma"
-        ]
-      },
-      {
-        "id": "spy-family-6",
-        "level": 1,
-        "q": "Quin cognom utilitza la família protagonista?",
-        "answer": "Forger",
-        "wrong": [
-          "Desmond",
-          "Blackbell",
-          "Briar"
-        ]
-      },
-      {
-        "id": "spy-family-7",
-        "level": 2,
-        "q": "Quin nom té la missió principal de Loid?",
-        "answer": "Operació Strix",
-        "wrong": [
-          "Operació Bond",
-          "Operació Eden",
-          "Operació Stella"
-        ]
-      },
-      {
-        "id": "spy-family-8",
-        "level": 2,
-        "q": "A quina escola estudia Anya?",
-        "answer": "Acadèmia Eden",
-        "wrong": [
-          "Acadèmia U.A.",
-          "Acadèmia Seirin",
-          "Acadèmia Ostan"
-        ]
-      },
-      {
-        "id": "spy-family-9",
-        "level": 2,
-        "q": "Com es diu la millor amiga d'Anya?",
-        "answer": "Becky Blackbell",
-        "wrong": [
-          "Fiona Frost",
-          "Sylvia Sherwood",
-          "Camilla"
-        ]
-      },
-      {
-        "id": "spy-family-10",
-        "level": 2,
-        "q": "Qui és el germà de Yor?",
-        "answer": "Yuri Briar",
-        "wrong": [
-          "Franky Franklin",
-          "Henry Henderson",
-          "Damian Desmond"
-        ]
-      },
-      {
-        "id": "spy-family-11",
-        "level": 2,
-        "q": "Quin nom en clau utilitza Loid?",
-        "answer": "Twilight",
-        "wrong": [
-          "Nightfall",
-          "Daybreak",
-          "Starlight"
-        ]
-      },
-      {
-        "id": "spy-family-12",
-        "level": 2,
-        "q": "Quina recompensa escolar intenta aconseguir Anya?",
-        "answer": "Estrelles Stella",
-        "wrong": [
-          "Medalles Eden",
-          "Claus daurades",
-          "Insígnies roses"
-        ]
-      },
-      {
-        "id": "spy-family-13",
-        "level": 3,
-        "q": "Quin és el cognom de la família de Damian?",
-        "answer": "Desmond",
-        "wrong": [
-          "Blackbell",
-          "Forger",
-          "Briar"
-        ]
-      },
-      {
-        "id": "spy-family-14",
-        "level": 3,
-        "q": "Qui és la superior de Loid coneguda com a Handler?",
-        "answer": "Sylvia Sherwood",
-        "wrong": [
-          "Fiona Frost",
-          "Martha Marriott",
-          "Camilla"
-        ]
-      },
-      {
-        "id": "spy-family-15",
-        "level": 3,
-        "q": "Quin és el nom del professor que valora especialment l'elegància?",
-        "answer": "Henry Henderson",
-        "wrong": [
-          "Benedict Goodfellow",
-          "Donovan Desmond",
-          "Franky Franklin"
-        ]
-      },
-      {
-        "id": "spy-family-16",
-        "level": 3,
-        "q": "Quin nom en clau utilitza Fiona Frost?",
-        "answer": "Nightfall",
-        "wrong": [
-          "Twilight",
-          "Daybreak",
-          "Thorn Princess"
-        ]
-      },
-      {
-        "id": "spy-family-17",
-        "level": 3,
-        "q": "Quin és el nom de l'organització d'espionatge de Loid?",
-        "answer": "WISE",
-        "wrong": [
-          "Eden",
-          "SSS",
-          "Garden"
-        ]
-      },
-      {
-        "id": "spy-family-18",
-        "level": 3,
-        "q": "Quin país és la base de Loid com a agent?",
-        "answer": "Westalis",
-        "wrong": [
-          "Ostania",
-          "Amestris",
-          "Paradís"
-        ]
-      }
-    ]
-  },
-  {
     "id": "mha",
     "title": "My Hero Academia",
     "year": 2016,
@@ -1249,215 +831,6 @@ window.WHITE_ROOM_BANK = [
           "Horikita",
           "Ichinose",
           "Karuizawa"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "ippo",
-    "title": "Hajime no Ippo",
-    "year": 2000,
-    "genre": "Esports",
-    "color": "#d29d70",
-    "mal": 263,
-    "scope": "Sèrie i temporades de televisió",
-    "questions": [
-      {
-        "id": "ippo-1",
-        "level": 1,
-        "q": "Quin esport practica Ippo?",
-        "answer": "Boxa",
-        "wrong": [
-          "Judo",
-          "Karate",
-          "Lluita lliure"
-        ]
-      },
-      {
-        "id": "ippo-2",
-        "level": 1,
-        "q": "Quin és el cognom d'Ippo?",
-        "answer": "Makunouchi",
-        "wrong": [
-          "Takamura",
-          "Miyata",
-          "Sendō"
-        ]
-      },
-      {
-        "id": "ippo-3",
-        "level": 1,
-        "q": "Qui introdueix Ippo al món de la boxa?",
-        "answer": "Mamoru Takamura",
-        "wrong": [
-          "Takeshi Sendō",
-          "Ichirō Miyata",
-          "Tatsuya Kimura"
-        ]
-      },
-      {
-        "id": "ippo-4",
-        "level": 1,
-        "q": "Com es diu el gimnàs on entrena Ippo?",
-        "answer": "Kamogawa",
-        "wrong": [
-          "Nekota",
-          "Miyata",
-          "Naniwa"
-        ]
-      },
-      {
-        "id": "ippo-5",
-        "level": 1,
-        "q": "Quin negoci familiar ajuda a portar Ippo?",
-        "answer": "Lloguer de barques de pesca",
-        "wrong": [
-          "Restaurant de ramen",
-          "Botiga de bicicletes",
-          "Llibreria"
-        ]
-      },
-      {
-        "id": "ippo-6",
-        "level": 1,
-        "q": "Qui és el seu entrenador principal?",
-        "answer": "Genji Kamogawa",
-        "wrong": [
-          "Ginpachi Nekota",
-          "Date Eiji",
-          "Miguel Zale"
-        ]
-      },
-      {
-        "id": "ippo-7",
-        "level": 2,
-        "q": "Quin és el nom de pila de Miyata?",
-        "answer": "Ichirō",
-        "wrong": [
-          "Takeshi",
-          "Mamoru",
-          "Masaru"
-        ]
-      },
-      {
-        "id": "ippo-8",
-        "level": 2,
-        "q": "Quin sobrenom té Takeshi Sendō?",
-        "answer": "El tigre de Naniwa",
-        "wrong": [
-          "El falcó de Tòquio",
-          "El llop de Sapporo",
-          "El lleó de Kyoto"
-        ]
-      },
-      {
-        "id": "ippo-9",
-        "level": 2,
-        "q": "Qui és el company de gimnàs conegut per la seva tècnica de cop de granota?",
-        "answer": "Masaru Aoki",
-        "wrong": [
-          "Tatsuya Kimura",
-          "Manabu Itagaki",
-          "Mamoru Takamura"
-        ]
-      },
-      {
-        "id": "ippo-10",
-        "level": 2,
-        "q": "Com es diu la noia que agrada a Ippo?",
-        "answer": "Kumi Mashiba",
-        "wrong": [
-          "Tomiko",
-          "Nanako Itagaki",
-          "Mari Iimura"
-        ]
-      },
-      {
-        "id": "ippo-11",
-        "level": 2,
-        "q": "Quin és el cognom del germà de Kumi?",
-        "answer": "Mashiba",
-        "wrong": [
-          "Miyata",
-          "Sawamura",
-          "Volg"
-        ]
-      },
-      {
-        "id": "ippo-12",
-        "level": 2,
-        "q": "Quin moviment característic desenvolupa Ippo?",
-        "answer": "Dempsey Roll",
-        "wrong": [
-          "Flicker Jab",
-          "White Fang",
-          "Smash"
-        ]
-      },
-      {
-        "id": "ippo-13",
-        "level": 3,
-        "q": "Quin és el nom complet de Volg?",
-        "answer": "Alexander Volg Zangief",
-        "wrong": [
-          "Vladimir Volg Ivanov",
-          "Alexei Volg Petrov",
-          "Sergei Volg Romanov"
-        ]
-      },
-      {
-        "id": "ippo-14",
-        "level": 3,
-        "q": "Quin és el nom de pila de Mashiba?",
-        "answer": "Ryō",
-        "wrong": [
-          "Takeshi",
-          "Ichirō",
-          "Masaru"
-        ]
-      },
-      {
-        "id": "ippo-15",
-        "level": 3,
-        "q": "Quin entrenador és un vell amic de Kamogawa i viu a la muntanya?",
-        "answer": "Nekota",
-        "wrong": [
-          "Miyata Sr.",
-          "Date",
-          "Zale"
-        ]
-      },
-      {
-        "id": "ippo-16",
-        "level": 3,
-        "q": "Quin és el nom de pila de Kimura?",
-        "answer": "Tatsuya",
-        "wrong": [
-          "Mamoru",
-          "Manabu",
-          "Genji"
-        ]
-      },
-      {
-        "id": "ippo-17",
-        "level": 3,
-        "q": "Quin rival d'Ippo és conegut per la tècnica White Fang?",
-        "answer": "Volg Zangief",
-        "wrong": [
-          "Eiji Date",
-          "Randy Boy Jr.",
-          "Hayami"
-        ]
-      },
-      {
-        "id": "ippo-18",
-        "level": 3,
-        "q": "Quin és el nom de pila de l'entrenador Kamogawa?",
-        "answer": "Genji",
-        "wrong": [
-          "Ginpachi",
-          "Hiroshi",
-          "Masaru"
         ]
       }
     ]
@@ -2090,215 +1463,6 @@ window.WHITE_ROOM_BANK = [
     ]
   },
   {
-    "id": "kuroko",
-    "title": "Kuroko's Basketball",
-    "year": 2012,
-    "genre": "Esports",
-    "color": "#759ed3",
-    "mal": 11771,
-    "scope": "Tres temporades de televisió",
-    "questions": [
-      {
-        "id": "kuroko-1",
-        "level": 1,
-        "q": "Quin esport és el centre de la sèrie?",
-        "answer": "Bàsquet",
-        "wrong": [
-          "Voleibol",
-          "Futbol",
-          "Tennis"
-        ]
-      },
-      {
-        "id": "kuroko-2",
-        "level": 1,
-        "q": "Quin és el cognom del protagonista Tetsuya?",
-        "answer": "Kuroko",
-        "wrong": [
-          "Kagami",
-          "Kise",
-          "Aomine"
-        ]
-      },
-      {
-        "id": "kuroko-3",
-        "level": 1,
-        "q": "A quin institut juga Kuroko?",
-        "answer": "Seirin",
-        "wrong": [
-          "Kaijō",
-          "Shūtoku",
-          "Tōō"
-        ]
-      },
-      {
-        "id": "kuroko-4",
-        "level": 1,
-        "q": "Qui és el company de Kuroko que destaca pels salts?",
-        "answer": "Taiga Kagami",
-        "wrong": [
-          "Ryōta Kise",
-          "Shintarō Midorima",
-          "Atsushi Murasakibara"
-        ]
-      },
-      {
-        "id": "kuroko-5",
-        "level": 1,
-        "q": "Quin és el nom del grup de jugadors prodigiosos del passat?",
-        "answer": "Generació dels Miracles",
-        "wrong": [
-          "Els Reis de la Pista",
-          "Els Cinc Imperials",
-          "Generació Daurada"
-        ]
-      },
-      {
-        "id": "kuroko-6",
-        "level": 1,
-        "q": "Quin és l'estil principal de Kuroko?",
-        "answer": "Passades i desviar l'atenció",
-        "wrong": [
-          "Tirs de tres molt llunyans",
-          "Bloquejos centrals",
-          "Esmaixades constants"
-        ]
-      },
-      {
-        "id": "kuroko-7",
-        "level": 2,
-        "q": "Qui és l'entrenadora de Seirin?",
-        "answer": "Riko Aida",
-        "wrong": [
-          "Satsuki Momoi",
-          "Alexandra Garcia",
-          "Miyaji"
-        ]
-      },
-      {
-        "id": "kuroko-8",
-        "level": 2,
-        "q": "Quin jugador és conegut pels tirs de tres de llarga distància?",
-        "answer": "Shintarō Midorima",
-        "wrong": [
-          "Daiki Aomine",
-          "Ryōta Kise",
-          "Seijūrō Akashi"
-        ]
-      },
-      {
-        "id": "kuroko-9",
-        "level": 2,
-        "q": "Qui pot copiar moviments dels altres jugadors?",
-        "answer": "Ryōta Kise",
-        "wrong": [
-          "Tetsuya Kuroko",
-          "Junpei Hyūga",
-          "Atsushi Murasakibara"
-        ]
-      },
-      {
-        "id": "kuroko-10",
-        "level": 2,
-        "q": "Quin jugador alt és especialment fort en defensa interior?",
-        "answer": "Atsushi Murasakibara",
-        "wrong": [
-          "Shintarō Midorima",
-          "Daiki Aomine",
-          "Seijūrō Akashi"
-        ]
-      },
-      {
-        "id": "kuroko-11",
-        "level": 2,
-        "q": "Quin és el nom del capità de Seirin?",
-        "answer": "Junpei Hyūga",
-        "wrong": [
-          "Shun Izuki",
-          "Shinji Koganei",
-          "Teppei Kiyoshi"
-        ]
-      },
-      {
-        "id": "kuroko-12",
-        "level": 2,
-        "q": "Quina escola representa Kise?",
-        "answer": "Kaijō",
-        "wrong": [
-          "Seirin",
-          "Tōō",
-          "Rakuzan"
-        ]
-      },
-      {
-        "id": "kuroko-13",
-        "level": 3,
-        "q": "Quin institut representa Akashi a l'etapa de batxillerat?",
-        "answer": "Rakuzan",
-        "wrong": [
-          "Yōsen",
-          "Shūtoku",
-          "Kaijō"
-        ]
-      },
-      {
-        "id": "kuroko-14",
-        "level": 3,
-        "q": "Qui és el company de Midorima conegut per l'ull del falcó?",
-        "answer": "Kazunari Takao",
-        "wrong": [
-          "Shun Izuki",
-          "Yukio Kasamatsu",
-          "Makoto Hanamiya"
-        ]
-      },
-      {
-        "id": "kuroko-15",
-        "level": 3,
-        "q": "Quin jugador de Seirin és conegut com a Iron Heart?",
-        "answer": "Teppei Kiyoshi",
-        "wrong": [
-          "Junpei Hyūga",
-          "Taiga Kagami",
-          "Shun Izuki"
-        ]
-      },
-      {
-        "id": "kuroko-16",
-        "level": 3,
-        "q": "Quin és el cognom de la mànager de Tōō Satsuki?",
-        "answer": "Momoi",
-        "wrong": [
-          "Aida",
-          "Garcia",
-          "Himuro"
-        ]
-      },
-      {
-        "id": "kuroko-17",
-        "level": 3,
-        "q": "Qui és el capità de Kaijō durant la sèrie?",
-        "answer": "Yukio Kasamatsu",
-        "wrong": [
-          "Shōichi Imayoshi",
-          "Kenichi Okamura",
-          "Eikichi Nebuya"
-        ]
-      },
-      {
-        "id": "kuroko-18",
-        "level": 3,
-        "q": "Qui va ser el capità de la Generació dels Miracles a Teikō?",
-        "answer": "Seijūrō Akashi",
-        "wrong": [
-          "Daiki Aomine",
-          "Ryōta Kise",
-          "Shintarō Midorima"
-        ]
-      }
-    ]
-  },
-  {
     "id": "mob",
     "title": "Mob Psycho 100",
     "year": 2016,
@@ -2717,424 +1881,6 @@ window.WHITE_ROOM_BANK = [
     ]
   },
   {
-    "id": "bocchi",
-    "title": "Bocchi the Rock!",
-    "year": 2022,
-    "genre": "Música",
-    "color": "#e1a2c0",
-    "mal": 47917,
-    "scope": "Sèrie de televisió",
-    "questions": [
-      {
-        "id": "bocchi-1",
-        "level": 1,
-        "q": "Quin instrument toca Hitori Gotō?",
-        "answer": "Guitarra",
-        "wrong": [
-          "Baix",
-          "Bateria",
-          "Piano"
-        ]
-      },
-      {
-        "id": "bocchi-2",
-        "level": 1,
-        "q": "Quin sobrenom té Hitori?",
-        "answer": "Bocchi",
-        "wrong": [
-          "Kita",
-          "Ryo",
-          "Nijika"
-        ]
-      },
-      {
-        "id": "bocchi-3",
-        "level": 1,
-        "q": "Com es diu el grup musical protagonista?",
-        "answer": "Kessoku Band",
-        "wrong": [
-          "After School Tea Time",
-          "Roselia",
-          "Girls Band Cry"
-        ]
-      },
-      {
-        "id": "bocchi-4",
-        "level": 1,
-        "q": "Qui toca la bateria?",
-        "answer": "Nijika Ijichi",
-        "wrong": [
-          "Ryō Yamada",
-          "Ikuyo Kita",
-          "Hitori Gotō"
-        ]
-      },
-      {
-        "id": "bocchi-5",
-        "level": 1,
-        "q": "Qui toca el baix?",
-        "answer": "Ryō Yamada",
-        "wrong": [
-          "Nijika Ijichi",
-          "Hitori Gotō",
-          "Ikuyo Kita"
-        ]
-      },
-      {
-        "id": "bocchi-6",
-        "level": 1,
-        "q": "Qui és la vocalista principal del grup?",
-        "answer": "Ikuyo Kita",
-        "wrong": [
-          "Hitori Gotō",
-          "Nijika Ijichi",
-          "Ryō Yamada"
-        ]
-      },
-      {
-        "id": "bocchi-7",
-        "level": 2,
-        "q": "Com es diu la sala de concerts on treballa el grup?",
-        "answer": "STARRY",
-        "wrong": [
-          "SHELTER",
-          "RING",
-          "CIRCLE"
-        ]
-      },
-      {
-        "id": "bocchi-8",
-        "level": 2,
-        "q": "Quin personatge és la germana gran de Nijika?",
-        "answer": "Seika Ijichi",
-        "wrong": [
-          "Kikuri Hiroi",
-          "Futari Gotō",
-          "Ryō Yamada"
-        ]
-      },
-      {
-        "id": "bocchi-9",
-        "level": 2,
-        "q": "Quin és el cognom de Bocchi?",
-        "answer": "Gotō",
-        "wrong": [
-          "Ijichi",
-          "Yamada",
-          "Kita"
-        ]
-      },
-      {
-        "id": "bocchi-10",
-        "level": 2,
-        "q": "Quin nom fa servir Hitori per publicar vídeos de guitarra?",
-        "answer": "guitarhero",
-        "wrong": [
-          "basshero",
-          "starrygirl",
-          "rockmaster"
-        ]
-      },
-      {
-        "id": "bocchi-11",
-        "level": 2,
-        "q": "Quina és la germana petita de Hitori?",
-        "answer": "Futari",
-        "wrong": [
-          "Nijika",
-          "Seika",
-          "Ikuyo"
-        ]
-      },
-      {
-        "id": "bocchi-12",
-        "level": 2,
-        "q": "Quin personatge toca el baix al grup SICK HACK?",
-        "answer": "Kikuri Hiroi",
-        "wrong": [
-          "Seika Ijichi",
-          "Nijika Ijichi",
-          "Ikuyo Kita"
-        ]
-      },
-      {
-        "id": "bocchi-13",
-        "level": 3,
-        "q": "Quin és el nom de pila de Kita?",
-        "answer": "Ikuyo",
-        "wrong": [
-          "Hitori",
-          "Nijika",
-          "Seika"
-        ]
-      },
-      {
-        "id": "bocchi-14",
-        "level": 3,
-        "q": "Quin és el nom del gos de la família Gotō?",
-        "answer": "Jimihen",
-        "wrong": [
-          "Pochi",
-          "Bond",
-          "Mugi"
-        ]
-      },
-      {
-        "id": "bocchi-15",
-        "level": 3,
-        "q": "Quin barri de Tòquio està associat a STARRY?",
-        "answer": "Shimokitazawa",
-        "wrong": [
-          "Akihabara",
-          "Shinjuku",
-          "Asakusa"
-        ]
-      },
-      {
-        "id": "bocchi-16",
-        "level": 3,
-        "q": "Quina és la primera persona de Kessoku Band que convida Bocchi a tocar amb elles?",
-        "answer": "Nijika",
-        "wrong": [
-          "Ryō",
-          "Kita",
-          "Seika"
-        ]
-      },
-      {
-        "id": "bocchi-17",
-        "level": 3,
-        "q": "Quin nom té la banda de Kikuri?",
-        "answer": "SICK HACK",
-        "wrong": [
-          "Kessoku Band",
-          "STARRY",
-          "Houkago Tea Time"
-        ]
-      },
-      {
-        "id": "bocchi-18",
-        "level": 3,
-        "q": "Quin és el cognom de Nijika?",
-        "answer": "Ijichi",
-        "wrong": [
-          "Yamada",
-          "Gotō",
-          "Hiroi"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "kon",
-    "title": "K-ON!",
-    "year": 2009,
-    "genre": "Música",
-    "color": "#d9b3a5",
-    "mal": 5680,
-    "scope": "Dues temporades de televisió",
-    "questions": [
-      {
-        "id": "kon-1",
-        "level": 1,
-        "q": "Quin és el nom de la guitarrista protagonista?",
-        "answer": "Yui Hirasawa",
-        "wrong": [
-          "Mio Akiyama",
-          "Ritsu Tainaka",
-          "Tsumugi Kotobuki"
-        ]
-      },
-      {
-        "id": "kon-2",
-        "level": 1,
-        "q": "Quin club uneix les protagonistes?",
-        "answer": "Club de música lleugera",
-        "wrong": [
-          "Club de teatre",
-          "Club de fotografia",
-          "Club de natació"
-        ]
-      },
-      {
-        "id": "kon-3",
-        "level": 1,
-        "q": "Qui toca la bateria?",
-        "answer": "Ritsu",
-        "wrong": [
-          "Mio",
-          "Yui",
-          "Tsumugi"
-        ]
-      },
-      {
-        "id": "kon-4",
-        "level": 1,
-        "q": "Qui toca el baix?",
-        "answer": "Mio",
-        "wrong": [
-          "Yui",
-          "Azusa",
-          "Ritsu"
-        ]
-      },
-      {
-        "id": "kon-5",
-        "level": 1,
-        "q": "Qui toca el teclat?",
-        "answer": "Tsumugi",
-        "wrong": [
-          "Mio",
-          "Ritsu",
-          "Yui"
-        ]
-      },
-      {
-        "id": "kon-6",
-        "level": 1,
-        "q": "Quina beguda comparteixen sovint a la sala del club?",
-        "answer": "Te",
-        "wrong": [
-          "Cafè",
-          "Llimonada",
-          "Suc de poma"
-        ]
-      },
-      {
-        "id": "kon-7",
-        "level": 2,
-        "q": "Qui s'uneix al grup com a guitarrista més jove?",
-        "answer": "Azusa Nakano",
-        "wrong": [
-          "Ui Hirasawa",
-          "Nodoka Manabe",
-          "Jun Suzuki"
-        ]
-      },
-      {
-        "id": "kon-8",
-        "level": 2,
-        "q": "Com es diu la germana petita de Yui?",
-        "answer": "Ui",
-        "wrong": [
-          "Azusa",
-          "Mio",
-          "Nodoka"
-        ]
-      },
-      {
-        "id": "kon-9",
-        "level": 2,
-        "q": "Com es diu la banda de les protagonistes?",
-        "answer": "Houkago Tea Time",
-        "wrong": [
-          "Kessoku Band",
-          "SICK HACK",
-          "Roselia"
-        ]
-      },
-      {
-        "id": "kon-10",
-        "level": 2,
-        "q": "Qui és la professora assessora del club?",
-        "answer": "Sawako Yamanaka",
-        "wrong": [
-          "Nodoka Manabe",
-          "Tsumugi Kotobuki",
-          "Ui Hirasawa"
-        ]
-      },
-      {
-        "id": "kon-11",
-        "level": 2,
-        "q": "Quin és el sobrenom habitual de Tsumugi?",
-        "answer": "Mugi",
-        "wrong": [
-          "Azu-nyan",
-          "Ricchan",
-          "Yui-chan"
-        ]
-      },
-      {
-        "id": "kon-12",
-        "level": 2,
-        "q": "Quin és el cognom de Mio?",
-        "answer": "Akiyama",
-        "wrong": [
-          "Hirasawa",
-          "Tainaka",
-          "Nakano"
-        ]
-      },
-      {
-        "id": "kon-13",
-        "level": 3,
-        "q": "Quin nom posa Yui a la seva guitarra?",
-        "answer": "Giita",
-        "wrong": [
-          "Muttan",
-          "Elizabass",
-          "Starry"
-        ]
-      },
-      {
-        "id": "kon-14",
-        "level": 3,
-        "q": "Quin nom posa Azusa a la seva guitarra?",
-        "answer": "Muttan",
-        "wrong": [
-          "Giita",
-          "Elizabass",
-          "Kessoku"
-        ]
-      },
-      {
-        "id": "kon-15",
-        "level": 3,
-        "q": "Quina amiga d'infància de Yui participa al consell d'estudiants?",
-        "answer": "Nodoka Manabe",
-        "wrong": [
-          "Jun Suzuki",
-          "Azusa Nakano",
-          "Mio Akiyama"
-        ]
-      },
-      {
-        "id": "kon-16",
-        "level": 3,
-        "q": "Quin és el nom de la banda de Sawako durant els seus anys escolars?",
-        "answer": "Death Devil",
-        "wrong": [
-          "Houkago Tea Time",
-          "SICK HACK",
-          "Kessoku Band"
-        ]
-      },
-      {
-        "id": "kon-17",
-        "level": 3,
-        "q": "Quin animal és Ton-chan?",
-        "answer": "Tortuga",
-        "wrong": [
-          "Conill",
-          "Gat",
-          "Hàmster"
-        ]
-      },
-      {
-        "id": "kon-18",
-        "level": 3,
-        "q": "Quin és el cognom de Ritsu?",
-        "answer": "Tainaka",
-        "wrong": [
-          "Kotobuki",
-          "Akiyama",
-          "Nakano"
-        ]
-      }
-    ]
-  },
-  {
     "id": "shippuden",
     "title": "Naruto Shippuden",
     "year": 2007,
@@ -3537,6 +2283,1656 @@ window.WHITE_ROOM_BANK = [
           "Gamabunta",
           "Gamaken",
           "Gamakichi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aot",
+    "title": "Attack on Titan",
+    "year": 2013,
+    "genre": "Fantasia i misteri",
+    "color": "#a39981",
+    "mal": 16498,
+    "scope": "Sèrie de televisió, totes les temporades",
+    "questions": [
+      {
+        "id": "aot-1",
+        "level": 1,
+        "q": "Com es diu el protagonista de la sèrie?",
+        "answer": "Eren Jaeger",
+        "wrong": [
+          "Armin Arlert",
+          "Jean Kirstein",
+          "Connie Springer"
+        ]
+      },
+      {
+        "id": "aot-2",
+        "level": 1,
+        "q": "Qui és l'amiga d'infància d'Eren que porta una bufanda?",
+        "answer": "Mikasa Ackermann",
+        "wrong": [
+          "Annie Leonhart",
+          "Sasha Blouse",
+          "Historia Reiss"
+        ]
+      },
+      {
+        "id": "aot-3",
+        "level": 1,
+        "q": "Quin és el nom del millor amic d'infància d'Eren?",
+        "answer": "Armin",
+        "wrong": [
+          "Jean",
+          "Marco",
+          "Connie"
+        ]
+      },
+      {
+        "id": "aot-4",
+        "level": 1,
+        "q": "Quin personatge és conegut com a capità Levi?",
+        "answer": "Levi Ackermann",
+        "wrong": [
+          "Erwin Smith",
+          "Keith Shadis",
+          "Hannes"
+        ]
+      },
+      {
+        "id": "aot-5",
+        "level": 1,
+        "q": "Quina és la passió d'Armin quan és petit?",
+        "answer": "Conèixer el món exterior",
+        "wrong": [
+          "Ser comerciant",
+          "Estudiar música",
+          "Construir castells"
+        ]
+      },
+      {
+        "id": "aot-6",
+        "level": 1,
+        "q": "Quin aliment s'associa sovint amb Sasha?",
+        "answer": "Patates",
+        "wrong": [
+          "Arròs",
+          "Pomes",
+          "Formatge"
+        ]
+      },
+      {
+        "id": "aot-7",
+        "level": 1,
+        "q": "Com es diu el pare d'Eren?",
+        "answer": "Grisha",
+        "wrong": [
+          "Erwin",
+          "Kenny",
+          "Marco"
+        ]
+      },
+      {
+        "id": "aot-8",
+        "level": 1,
+        "q": "Quin és el cognom de Mikasa?",
+        "answer": "Ackermann",
+        "wrong": [
+          "Reiss",
+          "Braun",
+          "Leonhart"
+        ]
+      },
+      {
+        "id": "aot-9",
+        "level": 2,
+        "q": "Quin és el districte natal d'Eren?",
+        "answer": "Shiganshina",
+        "wrong": [
+          "Trost",
+          "Stohess",
+          "Mitras"
+        ]
+      },
+      {
+        "id": "aot-10",
+        "level": 2,
+        "q": "Quin és el nom de la muralla més exterior al principi?",
+        "answer": "Maria",
+        "wrong": [
+          "Rose",
+          "Sina",
+          "Paradis"
+        ]
+      },
+      {
+        "id": "aot-11",
+        "level": 2,
+        "q": "Quin nom utilitza Historia abans de revelar la seva identitat?",
+        "answer": "Krista Lenz",
+        "wrong": [
+          "Ymir Fritz",
+          "Pieck Finger",
+          "Rico Brzenska"
+        ]
+      },
+      {
+        "id": "aot-12",
+        "level": 2,
+        "q": "Qui dirigeix el Cos d'Exploració durant les primeres temporades?",
+        "answer": "Erwin Smith",
+        "wrong": [
+          "Dot Pixis",
+          "Keith Shadis",
+          "Darius Zackly"
+        ]
+      },
+      {
+        "id": "aot-13",
+        "level": 2,
+        "q": "Quin personatge destaca pel seu interès científic pels titans?",
+        "answer": "Hange Zoë",
+        "wrong": [
+          "Jean Kirstein",
+          "Connie Springer",
+          "Hitch Dreyse"
+        ]
+      },
+      {
+        "id": "aot-14",
+        "level": 2,
+        "q": "Com es diu la mare d'Eren?",
+        "answer": "Carla",
+        "wrong": [
+          "Dina",
+          "Kuchel",
+          "Faye"
+        ]
+      },
+      {
+        "id": "aot-15",
+        "level": 2,
+        "q": "Quin districte és escenari dels esdeveniments de la primera temporada després de l'entrenament?",
+        "answer": "Trost",
+        "wrong": [
+          "Liberio",
+          "Stohess",
+          "Ragako"
+        ]
+      },
+      {
+        "id": "aot-16",
+        "level": 2,
+        "q": "Quin és el nom de la muralla més interior?",
+        "answer": "Sina",
+        "wrong": [
+          "Maria",
+          "Rose",
+          "Marley"
+        ]
+      },
+      {
+        "id": "aot-17",
+        "level": 3,
+        "q": "Quin és el nom de l'illa on es troben les tres muralles?",
+        "answer": "Paradis",
+        "wrong": [
+          "Hizuru",
+          "Marley",
+          "Liberio"
+        ]
+      },
+      {
+        "id": "aot-18",
+        "level": 3,
+        "q": "Quin poble és l'origen de Connie?",
+        "answer": "Ragako",
+        "wrong": [
+          "Shiganshina",
+          "Dauper",
+          "Stohess"
+        ]
+      },
+      {
+        "id": "aot-19",
+        "level": 3,
+        "q": "Quin és el cognom de Reiner?",
+        "answer": "Braun",
+        "wrong": [
+          "Hoover",
+          "Finger",
+          "Galliard"
+        ]
+      },
+      {
+        "id": "aot-20",
+        "level": 3,
+        "q": "Com es diu l'instructor del 104è cos de cadets?",
+        "answer": "Keith Shadis",
+        "wrong": [
+          "Erwin Smith",
+          "Hannes",
+          "Dot Pixis"
+        ]
+      },
+      {
+        "id": "aot-21",
+        "level": 3,
+        "q": "Quin és el nom de l'oncle de Levi?",
+        "answer": "Kenny",
+        "wrong": [
+          "Grisha",
+          "Rod",
+          "Uri"
+        ]
+      },
+      {
+        "id": "aot-22",
+        "level": 3,
+        "q": "Quin és el nom del país situat a l'altra banda del mar que pren protagonisme a la temporada final?",
+        "answer": "Marley",
+        "wrong": [
+          "Paradis",
+          "Trost",
+          "Shiganshina"
+        ]
+      },
+      {
+        "id": "aot-23",
+        "level": 3,
+        "q": "Quin és el nom de la família reial dins les muralles que es revela a la tercera temporada?",
+        "answer": "Reiss",
+        "wrong": [
+          "Braun",
+          "Ackermann",
+          "Arlert"
+        ]
+      },
+      {
+        "id": "aot-24",
+        "level": 3,
+        "q": "Com es diu l'ambaixadora de Hizuru que apareix a la temporada final?",
+        "answer": "Kiyomi Azumabito",
+        "wrong": [
+          "Pieck Finger",
+          "Yelena",
+          "Niccolo"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mushoku",
+    "title": "Mushoku Tensei",
+    "year": 2021,
+    "genre": "Fantasia",
+    "color": "#ba9b78",
+    "mal": 39535,
+    "scope": "Sèrie de televisió; banc inicial de les dues primeres temporades",
+    "questions": [
+      {
+        "id": "mushoku-1",
+        "level": 1,
+        "q": "Com es diu el protagonista?",
+        "answer": "Rudeus Greyrat",
+        "wrong": [
+          "Ruijerd Superdia",
+          "Paul Greyrat",
+          "Cliff Grimoire"
+        ]
+      },
+      {
+        "id": "mushoku-2",
+        "level": 1,
+        "q": "Qui ensenya màgia a Rudeus durant la seva infància?",
+        "answer": "Roxy Migurdia",
+        "wrong": [
+          "Sylphiette",
+          "Eris",
+          "Zenith"
+        ]
+      },
+      {
+        "id": "mushoku-3",
+        "level": 1,
+        "q": "Quin és el color natural del cabell de Roxy?",
+        "answer": "Blau",
+        "wrong": [
+          "Vermell",
+          "Verd",
+          "Ros"
+        ]
+      },
+      {
+        "id": "mushoku-4",
+        "level": 1,
+        "q": "Com es diu el pare de Rudeus?",
+        "answer": "Paul",
+        "wrong": [
+          "Philip",
+          "Sauros",
+          "Luke"
+        ]
+      },
+      {
+        "id": "mushoku-5",
+        "level": 1,
+        "q": "Com es diu la mare de Rudeus?",
+        "answer": "Zenith",
+        "wrong": [
+          "Lilia",
+          "Hilda",
+          "Elinalise"
+        ]
+      },
+      {
+        "id": "mushoku-6",
+        "level": 1,
+        "q": "Quin és el nom de la noia a qui Rudeus ensenya màgia durant la infància?",
+        "answer": "Sylphiette",
+        "wrong": [
+          "Eris",
+          "Ariel",
+          "Nanahoshi"
+        ]
+      },
+      {
+        "id": "mushoku-7",
+        "level": 1,
+        "q": "Quina família porta el cognom Greyrat?",
+        "answer": "La de Rudeus",
+        "wrong": [
+          "La de Roxy",
+          "La de Ruijerd",
+          "La de Cliff"
+        ]
+      },
+      {
+        "id": "mushoku-8",
+        "level": 1,
+        "q": "Quina disciplina aprèn Rudeus de Roxy?",
+        "answer": "Màgia",
+        "wrong": [
+          "Música",
+          "Agricultura",
+          "Arquitectura"
+        ]
+      },
+      {
+        "id": "mushoku-9",
+        "level": 2,
+        "q": "Quin és el nom del company de viatge de Rudeus i Eris?",
+        "answer": "Ruijerd Superdia",
+        "wrong": [
+          "Zanoba Shirone",
+          "Cliff Grimoire",
+          "Luke Notos Greyrat"
+        ]
+      },
+      {
+        "id": "mushoku-10",
+        "level": 2,
+        "q": "Com es diu el grup d'aventurers que formen Rudeus, Eris i Ruijerd?",
+        "answer": "Dead End",
+        "wrong": [
+          "Black Wolves",
+          "Counter Arrow",
+          "Fangs of the Black Wolf"
+        ]
+      },
+      {
+        "id": "mushoku-11",
+        "level": 2,
+        "q": "Quin és el nom de la universitat de màgia on estudia Rudeus?",
+        "answer": "Ranoa",
+        "wrong": [
+          "Asura",
+          "Shirone",
+          "Fittoa"
+        ]
+      },
+      {
+        "id": "mushoku-12",
+        "level": 2,
+        "q": "Quin nom utilitza Sylphiette quan acompanya Ariel a la universitat?",
+        "answer": "Fitz",
+        "wrong": [
+          "Roxy",
+          "Sara",
+          "Linia"
+        ]
+      },
+      {
+        "id": "mushoku-13",
+        "level": 2,
+        "q": "Quina és la princesa que estudia a Ranoa amb Fitz?",
+        "answer": "Ariel",
+        "wrong": [
+          "Hilda",
+          "Zenith",
+          "Norn"
+        ]
+      },
+      {
+        "id": "mushoku-14",
+        "level": 2,
+        "q": "Quin personatge és un príncep de Shirone i aficionat a les figuretes?",
+        "answer": "Zanoba",
+        "wrong": [
+          "Cliff",
+          "Luke",
+          "Rudeus"
+        ]
+      },
+      {
+        "id": "mushoku-15",
+        "level": 2,
+        "q": "Com es diu la noia que també prové del Japó?",
+        "answer": "Nanahoshi",
+        "wrong": [
+          "Eris",
+          "Sara",
+          "Pursena"
+        ]
+      },
+      {
+        "id": "mushoku-16",
+        "level": 2,
+        "q": "Quin és el nom del fenomen que dispersa habitants de Fittoa?",
+        "answer": "Incident de teletransportació",
+        "wrong": [
+          "Festival de Ranoa",
+          "Examen de mags",
+          "Torneig d'Asura"
+        ]
+      },
+      {
+        "id": "mushoku-17",
+        "level": 3,
+        "q": "Quin és el nom del poble on Rudeus passa la seva primera infància?",
+        "answer": "Buena",
+        "wrong": [
+          "Roa",
+          "Rikarisu",
+          "Sharia"
+        ]
+      },
+      {
+        "id": "mushoku-18",
+        "level": 3,
+        "q": "A quina raça pertany Roxy?",
+        "answer": "Migurd",
+        "wrong": [
+          "Superd",
+          "Elfa",
+          "Humana"
+        ]
+      },
+      {
+        "id": "mushoku-19",
+        "level": 3,
+        "q": "A quina raça pertany Ruijerd?",
+        "answer": "Superd",
+        "wrong": [
+          "Migurd",
+          "Nana",
+          "Humana"
+        ]
+      },
+      {
+        "id": "mushoku-20",
+        "level": 3,
+        "q": "Com es diu la ciutat de la Universitat de Màgia de Ranoa?",
+        "answer": "Sharia",
+        "wrong": [
+          "Rikarisu",
+          "Roa",
+          "Millishion"
+        ]
+      },
+      {
+        "id": "mushoku-21",
+        "level": 3,
+        "q": "Quin és el nom de la mare d'Eris?",
+        "answer": "Hilda",
+        "wrong": [
+          "Lilia",
+          "Zenith",
+          "Ariel"
+        ]
+      },
+      {
+        "id": "mushoku-22",
+        "level": 3,
+        "q": "Quin nom rep la figura coneguda com el Déu Drac?",
+        "answer": "Orsted",
+        "wrong": [
+          "Ruijerd",
+          "Paul",
+          "Zanoba"
+        ]
+      },
+      {
+        "id": "mushoku-23",
+        "level": 3,
+        "q": "Quin cognom té Cliff?",
+        "answer": "Grimoire",
+        "wrong": [
+          "Shirone",
+          "Migurdia",
+          "Superdia"
+        ]
+      },
+      {
+        "id": "mushoku-24",
+        "level": 3,
+        "q": "Quin nom utilitza Nanahoshi a la universitat?",
+        "answer": "Silent Sevenstar",
+        "wrong": [
+          "Fitz",
+          "Roxy",
+          "Ariel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hxh",
+    "title": "Hunter × Hunter",
+    "year": 2011,
+    "genre": "Aventura",
+    "color": "#8fb78d",
+    "mal": 11061,
+    "scope": "Adaptació de televisió de 2011; no pel·lícules",
+    "questions": [
+      {
+        "id": "hxh-1",
+        "level": 1,
+        "q": "Com es diu el protagonista?",
+        "answer": "Gon Freecss",
+        "wrong": [
+          "Killua Zoldyck",
+          "Leorio",
+          "Kurapika"
+        ]
+      },
+      {
+        "id": "hxh-2",
+        "level": 1,
+        "q": "Qui és el millor amic de Gon durant el viatge?",
+        "answer": "Killua",
+        "wrong": [
+          "Hisoka",
+          "Ging",
+          "Wing"
+        ]
+      },
+      {
+        "id": "hxh-3",
+        "level": 1,
+        "q": "Quin és el nom del pare de Gon?",
+        "answer": "Ging",
+        "wrong": [
+          "Silva",
+          "Zeno",
+          "Isaac"
+        ]
+      },
+      {
+        "id": "hxh-4",
+        "level": 1,
+        "q": "Quina professió vol tenir Leorio?",
+        "answer": "Metge",
+        "wrong": [
+          "Professor",
+          "Cuiner",
+          "Pilot"
+        ]
+      },
+      {
+        "id": "hxh-5",
+        "level": 1,
+        "q": "Com es diu el sistema d'energia de la sèrie?",
+        "answer": "Nen",
+        "wrong": [
+          "Chakra",
+          "Ki",
+          "Mana"
+        ]
+      },
+      {
+        "id": "hxh-6",
+        "level": 1,
+        "q": "Quin cognom té Killua?",
+        "answer": "Zoldyck",
+        "wrong": [
+          "Freecss",
+          "Kite",
+          "Morow"
+        ]
+      },
+      {
+        "id": "hxh-7",
+        "level": 1,
+        "q": "Qui és el membre del grup que busca informació sobre el clan Kurta?",
+        "answer": "Kurapika",
+        "wrong": [
+          "Gon",
+          "Killua",
+          "Leorio"
+        ]
+      },
+      {
+        "id": "hxh-8",
+        "level": 1,
+        "q": "De quina illa prové Gon?",
+        "answer": "Illa Balena",
+        "wrong": [
+          "Greed Island",
+          "Illa Celestial",
+          "Illa del Tresor"
+        ]
+      },
+      {
+        "id": "hxh-9",
+        "level": 2,
+        "q": "Quin personatge ensenya a Gon i Killua els fonaments del Nen a l'Arena Celestial?",
+        "answer": "Wing",
+        "wrong": [
+          "Biscuit",
+          "Kite",
+          "Ging"
+        ]
+      },
+      {
+        "id": "hxh-10",
+        "level": 2,
+        "q": "Quin és el nom del joc on entren Gon i Killua?",
+        "answer": "Greed Island",
+        "wrong": [
+          "Heaven's Arena",
+          "Yorknew",
+          "Election"
+        ]
+      },
+      {
+        "id": "hxh-11",
+        "level": 2,
+        "q": "Quin tipus de Nen té Gon principalment?",
+        "answer": "Reforç",
+        "wrong": [
+          "Transmutació",
+          "Manipulació",
+          "Emissió"
+        ]
+      },
+      {
+        "id": "hxh-12",
+        "level": 2,
+        "q": "Quin tipus de Nen té Killua principalment?",
+        "answer": "Transmutació",
+        "wrong": [
+          "Reforç",
+          "Conjuració",
+          "Manipulació"
+        ]
+      },
+      {
+        "id": "hxh-13",
+        "level": 2,
+        "q": "Quin és el sobrenom habitual de Biscuit Krueger?",
+        "answer": "Bisky",
+        "wrong": [
+          "Mito",
+          "Palm",
+          "Melody"
+        ]
+      },
+      {
+        "id": "hxh-14",
+        "level": 2,
+        "q": "Qui era el president de l'Associació de Hunters durant gran part de la sèrie?",
+        "answer": "Isaac Netero",
+        "wrong": [
+          "Ging Freecss",
+          "Pariston Hill",
+          "Morel"
+        ]
+      },
+      {
+        "id": "hxh-15",
+        "level": 2,
+        "q": "Quin és el nom del grup conegut amb el símbol de l'aranya?",
+        "answer": "Tropa Fantasma",
+        "wrong": [
+          "Zodíacs",
+          "Hunters de la Llicència",
+          "Grup de Wing"
+        ]
+      },
+      {
+        "id": "hxh-16",
+        "level": 2,
+        "q": "Quin instrument toca Melody?",
+        "answer": "Flauta",
+        "wrong": [
+          "Violí",
+          "Guitarra",
+          "Piano"
+        ]
+      },
+      {
+        "id": "hxh-17",
+        "level": 3,
+        "q": "Quin és el nom del germà petit de Killua amb qui marxa al final de la sèrie?",
+        "answer": "Alluka",
+        "wrong": [
+          "Illumi",
+          "Milluki",
+          "Kalluto"
+        ]
+      },
+      {
+        "id": "hxh-18",
+        "level": 3,
+        "q": "Quin és el nom de l'administrador de Greed Island que organitza un partit de pilota?",
+        "answer": "Razor",
+        "wrong": [
+          "Genthru",
+          "Wing",
+          "Knuckle"
+        ]
+      },
+      {
+        "id": "hxh-19",
+        "level": 3,
+        "q": "Quin és el nom del deixeble de Wing?",
+        "answer": "Zushi",
+        "wrong": [
+          "Gon",
+          "Pokkle",
+          "Kalluto"
+        ]
+      },
+      {
+        "id": "hxh-20",
+        "level": 3,
+        "q": "Quin personatge juga amb Meruem al Gungi?",
+        "answer": "Komugi",
+        "wrong": [
+          "Palm",
+          "Biscuit",
+          "Melody"
+        ]
+      },
+      {
+        "id": "hxh-21",
+        "level": 3,
+        "q": "Quin és el nom del company de viatge que ajuda Gon a conèixer el món dels Hunters quan era petit?",
+        "answer": "Kite",
+        "wrong": [
+          "Zushi",
+          "Knuckle",
+          "Shoot"
+        ]
+      },
+      {
+        "id": "hxh-22",
+        "level": 3,
+        "q": "Quin personatge és conegut pels seus poders relacionats amb el fum?",
+        "answer": "Morel",
+        "wrong": [
+          "Knuckle",
+          "Shoot",
+          "Kite"
+        ]
+      },
+      {
+        "id": "hxh-23",
+        "level": 3,
+        "q": "Quin és el nom de la ciutat on té lloc l'arc de la subhasta?",
+        "answer": "Yorknew",
+        "wrong": [
+          "Zaban",
+          "Dolle",
+          "Sharia"
+        ]
+      },
+      {
+        "id": "hxh-24",
+        "level": 3,
+        "q": "Quin personatge és un dels principals candidats a la presidència durant les eleccions dels Hunters?",
+        "answer": "Pariston Hill",
+        "wrong": [
+          "Hisoka Morow",
+          "Zushi",
+          "Razor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "black-clover",
+    "title": "Black Clover",
+    "year": 2017,
+    "genre": "Fantasia",
+    "color": "#b8a477",
+    "mal": 34572,
+    "scope": "Sèrie de televisió; sense pel·lícula",
+    "questions": [
+      {
+        "id": "black-clover-1",
+        "level": 1,
+        "q": "Com es diu el protagonista sense capacitat màgica?",
+        "answer": "Asta",
+        "wrong": [
+          "Yuno",
+          "Yami",
+          "Luck"
+        ]
+      },
+      {
+        "id": "black-clover-2",
+        "level": 1,
+        "q": "Qui creix al mateix poble que Asta?",
+        "answer": "Yuno",
+        "wrong": [
+          "Noelle",
+          "Magna",
+          "Finral"
+        ]
+      },
+      {
+        "id": "black-clover-3",
+        "level": 1,
+        "q": "Quin càrrec vol aconseguir Asta?",
+        "answer": "Rei Mag",
+        "wrong": [
+          "Alcalde",
+          "Professor",
+          "Comerciant"
+        ]
+      },
+      {
+        "id": "black-clover-4",
+        "level": 1,
+        "q": "A quin esquadró s'incorpora Asta?",
+        "answer": "Bous Negres",
+        "wrong": [
+          "Alba Daurada",
+          "Àguiles Platejades",
+          "Lleons Carmesins"
+        ]
+      },
+      {
+        "id": "black-clover-5",
+        "level": 1,
+        "q": "A quin esquadró s'incorpora Yuno?",
+        "answer": "Alba Daurada",
+        "wrong": [
+          "Bous Negres",
+          "Roses Blaves",
+          "Paons Corall"
+        ]
+      },
+      {
+        "id": "black-clover-6",
+        "level": 1,
+        "q": "Quina màgia caracteritza Noelle?",
+        "answer": "Aigua",
+        "wrong": [
+          "Foc",
+          "Vent",
+          "Terra"
+        ]
+      },
+      {
+        "id": "black-clover-7",
+        "level": 1,
+        "q": "Qui és el capità dels Bous Negres?",
+        "answer": "Yami Sukehiro",
+        "wrong": [
+          "William Vangeance",
+          "Fuegoleon Vermillion",
+          "Nozel Silva"
+        ]
+      },
+      {
+        "id": "black-clover-8",
+        "level": 1,
+        "q": "Quantes fulles té el trèvol del grimori d'Asta?",
+        "answer": "Cinc",
+        "wrong": [
+          "Tres",
+          "Quatre",
+          "Dues"
+        ]
+      },
+      {
+        "id": "black-clover-9",
+        "level": 2,
+        "q": "Quin és el poble on creixen Asta i Yuno?",
+        "answer": "Hage",
+        "wrong": [
+          "Nean",
+          "Saussy",
+          "Kikka"
+        ]
+      },
+      {
+        "id": "black-clover-10",
+        "level": 2,
+        "q": "Quina màgia utilitza Finral?",
+        "answer": "Espacial",
+        "wrong": [
+          "Aigua",
+          "Foc",
+          "Vent"
+        ]
+      },
+      {
+        "id": "black-clover-11",
+        "level": 2,
+        "q": "Quina màgia utilitza Luck habitualment?",
+        "answer": "Llamps",
+        "wrong": [
+          "Fils",
+          "Miralls",
+          "Gel"
+        ]
+      },
+      {
+        "id": "black-clover-12",
+        "level": 2,
+        "q": "Quin és el cognom de Noelle?",
+        "answer": "Silva",
+        "wrong": [
+          "Vermillion",
+          "Vangeance",
+          "Sukehiro"
+        ]
+      },
+      {
+        "id": "black-clover-13",
+        "level": 2,
+        "q": "Quin capità dirigeix l'Alba Daurada?",
+        "answer": "William Vangeance",
+        "wrong": [
+          "Yami Sukehiro",
+          "Jack",
+          "Rill"
+        ]
+      },
+      {
+        "id": "black-clover-14",
+        "level": 2,
+        "q": "Quin és el nom de la germana gran de Fuegoleon?",
+        "answer": "Mereoleona",
+        "wrong": [
+          "Noelle",
+          "Charlotte",
+          "Vanessa"
+        ]
+      },
+      {
+        "id": "black-clover-15",
+        "level": 2,
+        "q": "Quin esperit s'associa a la màgia del vent de Yuno?",
+        "answer": "Sylph",
+        "wrong": [
+          "Salamander",
+          "Undine",
+          "Dryad"
+        ]
+      },
+      {
+        "id": "black-clover-16",
+        "level": 2,
+        "q": "Quina és la màgia característica de Vanessa?",
+        "answer": "Fils",
+        "wrong": [
+          "Miralls",
+          "Llamps",
+          "Foc"
+        ]
+      },
+      {
+        "id": "black-clover-17",
+        "level": 3,
+        "q": "Quin nom té la gata vermella de la màgia de Vanessa?",
+        "answer": "Rouge",
+        "wrong": [
+          "Bell",
+          "Nero",
+          "Liebe"
+        ]
+      },
+      {
+        "id": "black-clover-18",
+        "level": 3,
+        "q": "Quin personatge és el capità de les Roses Blaves?",
+        "answer": "Charlotte Roselei",
+        "wrong": [
+          "Dorothy Unsworth",
+          "Mereoleona Vermillion",
+          "Vanessa Enoteca"
+        ]
+      },
+      {
+        "id": "black-clover-19",
+        "level": 3,
+        "q": "Quin és el nom del capità dels Paons Corall?",
+        "answer": "Dorothy Unsworth",
+        "wrong": [
+          "Rill Boismortier",
+          "Jack the Ripper",
+          "Kaiser Granvorka"
+        ]
+      },
+      {
+        "id": "black-clover-20",
+        "level": 3,
+        "q": "Quina màgia especialitza el capità Rill?",
+        "answer": "Pintura",
+        "wrong": [
+          "Cristall",
+          "Vent",
+          "Sorra"
+        ]
+      },
+      {
+        "id": "black-clover-21",
+        "level": 3,
+        "q": "Quin és el nom humà del personatge conegut com Nero?",
+        "answer": "Secre Swallowtail",
+        "wrong": [
+          "Sally",
+          "Charmy Pappitson",
+          "Grey"
+        ]
+      },
+      {
+        "id": "black-clover-22",
+        "level": 3,
+        "q": "Quin és el nom del germà gran de Finral?",
+        "answer": "Langris Vaude",
+        "wrong": [
+          "Nozel Silva",
+          "Leopold Vermillion",
+          "Magna Swing"
+        ]
+      },
+      {
+        "id": "black-clover-23",
+        "level": 3,
+        "q": "Quin és el nom del país del qual prové Yami?",
+        "answer": "Terra del Sol",
+        "wrong": [
+          "Regne del Diamant",
+          "Regne del Cor",
+          "Regne de la Pica"
+        ]
+      },
+      {
+        "id": "black-clover-24",
+        "level": 3,
+        "q": "Com es diu la reina del Regne del Cor que apareix a la sèrie?",
+        "answer": "Lolopechka",
+        "wrong": [
+          "Charlotte",
+          "Dorothy",
+          "Mereoleona"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "death-note",
+    "title": "Death Note",
+    "year": 2006,
+    "genre": "Misteri i deducció",
+    "color": "#a9a9bd",
+    "mal": 1535,
+    "scope": "Sèrie de televisió de 37 episodis; preguntes de personatges i trama no gràfica",
+    "questions": [
+      {
+        "id": "death-note-1",
+        "level": 1,
+        "q": "Com es diu el protagonista?",
+        "answer": "Light Yagami",
+        "wrong": [
+          "L Lawliet",
+          "Near",
+          "Mello"
+        ]
+      },
+      {
+        "id": "death-note-2",
+        "level": 1,
+        "q": "Quin és el sobrenom del detectiu principal?",
+        "answer": "L",
+        "wrong": [
+          "K",
+          "N",
+          "M"
+        ]
+      },
+      {
+        "id": "death-note-3",
+        "level": 1,
+        "q": "Com es diu el shinigami que acompanya Light?",
+        "answer": "Ryuk",
+        "wrong": [
+          "Rem",
+          "Sidoh",
+          "Gelus"
+        ]
+      },
+      {
+        "id": "death-note-4",
+        "level": 1,
+        "q": "Quina fruita li agrada especialment a Ryuk?",
+        "answer": "Pomes",
+        "wrong": [
+          "Peres",
+          "Taronges",
+          "Plàtans"
+        ]
+      },
+      {
+        "id": "death-note-5",
+        "level": 1,
+        "q": "Quin és el nom de la germana de Light?",
+        "answer": "Sayu",
+        "wrong": [
+          "Misa",
+          "Kiyomi",
+          "Naomi"
+        ]
+      },
+      {
+        "id": "death-note-6",
+        "level": 1,
+        "q": "Quin nom té el pare de Light?",
+        "answer": "Soichiro",
+        "wrong": [
+          "Touta",
+          "Shuichi",
+          "Hideki"
+        ]
+      },
+      {
+        "id": "death-note-7",
+        "level": 1,
+        "q": "Quin personatge té una carrera com a model i actriu?",
+        "answer": "Misa Amane",
+        "wrong": [
+          "Naomi Misora",
+          "Kiyomi Takada",
+          "Sachiko Yagami"
+        ]
+      },
+      {
+        "id": "death-note-8",
+        "level": 1,
+        "q": "Quin és el nom que el públic dona a la figura misteriosa del cas?",
+        "answer": "Kira",
+        "wrong": [
+          "Watari",
+          "Near",
+          "Aizawa"
+        ]
+      },
+      {
+        "id": "death-note-9",
+        "level": 2,
+        "q": "Com es diu l'assistent de confiança de L?",
+        "answer": "Watari",
+        "wrong": [
+          "Matsuda",
+          "Mello",
+          "Mogi"
+        ]
+      },
+      {
+        "id": "death-note-10",
+        "level": 2,
+        "q": "Quin detectiu japonès té el cognom Mogi?",
+        "answer": "Kanzo",
+        "wrong": [
+          "Touta",
+          "Shuichi",
+          "Soichiro"
+        ]
+      },
+      {
+        "id": "death-note-11",
+        "level": 2,
+        "q": "Quin és el nom del successor de L que prefereix joguines i puzles?",
+        "answer": "Near",
+        "wrong": [
+          "Mello",
+          "Matt",
+          "Ryuk"
+        ]
+      },
+      {
+        "id": "death-note-12",
+        "level": 2,
+        "q": "Quin altre successor de L és conegut per menjar xocolata?",
+        "answer": "Mello",
+        "wrong": [
+          "Near",
+          "Matsuda",
+          "Watari"
+        ]
+      },
+      {
+        "id": "death-note-13",
+        "level": 2,
+        "q": "Quin grup empresarial pren protagonisme a la meitat de la sèrie?",
+        "answer": "Yotsuba",
+        "wrong": [
+          "Mikage",
+          "KaibaCorp",
+          "Nerv"
+        ]
+      },
+      {
+        "id": "death-note-14",
+        "level": 2,
+        "q": "Quin és el nom de pila del detectiu Matsuda?",
+        "answer": "Touta",
+        "wrong": [
+          "Shuichi",
+          "Kanzo",
+          "Hideki"
+        ]
+      },
+      {
+        "id": "death-note-15",
+        "level": 2,
+        "q": "Quin és el nom de l'agent de l'FBI promès amb Naomi Misora?",
+        "answer": "Raye Penber",
+        "wrong": [
+          "Stephen Gevanni",
+          "Anthony Rester",
+          "Shuichi Aizawa"
+        ]
+      },
+      {
+        "id": "death-note-16",
+        "level": 2,
+        "q": "Quin és el nom de la universitat on coincideixen Light i L?",
+        "answer": "To-Oh",
+        "wrong": [
+          "Waseda",
+          "Seirin",
+          "Ranoa"
+        ]
+      },
+      {
+        "id": "death-note-17",
+        "level": 3,
+        "q": "Quin és el nom real de Near?",
+        "answer": "Nate River",
+        "wrong": [
+          "Mihael Keehl",
+          "Mail Jeevas",
+          "Quillsh Wammy"
+        ]
+      },
+      {
+        "id": "death-note-18",
+        "level": 3,
+        "q": "Quin és el nom real de Mello?",
+        "answer": "Mihael Keehl",
+        "wrong": [
+          "Nate River",
+          "Mail Jeevas",
+          "Teru Mikami"
+        ]
+      },
+      {
+        "id": "death-note-19",
+        "level": 3,
+        "q": "Quin és el nom real de Watari?",
+        "answer": "Quillsh Wammy",
+        "wrong": [
+          "L Lawliet",
+          "Kanzo Mogi",
+          "Shuichi Aizawa"
+        ]
+      },
+      {
+        "id": "death-note-20",
+        "level": 3,
+        "q": "Quin és el nom de la institució on es formen els successors de L?",
+        "answer": "Wammy's House",
+        "wrong": [
+          "To-Oh Academy",
+          "Yotsuba House",
+          "Eden Academy"
+        ]
+      },
+      {
+        "id": "death-note-21",
+        "level": 3,
+        "q": "Quin personatge és presentador de notícies i coneix Light de la universitat?",
+        "answer": "Kiyomi Takada",
+        "wrong": [
+          "Naomi Misora",
+          "Misa Amane",
+          "Sayu Yagami"
+        ]
+      },
+      {
+        "id": "death-note-22",
+        "level": 3,
+        "q": "Quin és el nom real de Matt?",
+        "answer": "Mail Jeevas",
+        "wrong": [
+          "Nate River",
+          "Mihael Keehl",
+          "Quillsh Wammy"
+        ]
+      },
+      {
+        "id": "death-note-23",
+        "level": 3,
+        "q": "Quin sobrenom utilitza l'organització d'investigació de Near?",
+        "answer": "SPK",
+        "wrong": [
+          "WISE",
+          "ANBU",
+          "U.A."
+        ]
+      },
+      {
+        "id": "death-note-24",
+        "level": 3,
+        "q": "Quin és el nom de pila d'Aizawa?",
+        "answer": "Shuichi",
+        "wrong": [
+          "Touta",
+          "Kanzo",
+          "Soichiro"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sao",
+    "title": "Sword Art Online",
+    "year": 2012,
+    "genre": "Fantasia virtual",
+    "color": "#8eacc8",
+    "mal": 11757,
+    "scope": "Temporades de televisió d'Aincrad, Fairy Dance, Phantom Bullet i Alicization",
+    "questions": [
+      {
+        "id": "sao-1",
+        "level": 1,
+        "q": "Quin és el nom d'usuari del protagonista?",
+        "answer": "Kirito",
+        "wrong": [
+          "Klein",
+          "Agil",
+          "Eugeo"
+        ]
+      },
+      {
+        "id": "sao-2",
+        "level": 1,
+        "q": "Com es diu la protagonista coneguda per la seva habilitat a Aincrad?",
+        "answer": "Asuna",
+        "wrong": [
+          "Leafa",
+          "Sinon",
+          "Alice"
+        ]
+      },
+      {
+        "id": "sao-3",
+        "level": 1,
+        "q": "Quin és el nom del castell flotant del primer arc?",
+        "answer": "Aincrad",
+        "wrong": [
+          "Underworld",
+          "Alfheim",
+          "Gungale"
+        ]
+      },
+      {
+        "id": "sao-4",
+        "level": 1,
+        "q": "Quin és el nom real de Kirito?",
+        "answer": "Kazuto Kirigaya",
+        "wrong": [
+          "Akihiko Kayaba",
+          "Ryōtarō Tsuboi",
+          "Andrew Gilbert Mills"
+        ]
+      },
+      {
+        "id": "sao-5",
+        "level": 1,
+        "q": "Quin dispositiu de realitat virtual apareix al principi?",
+        "answer": "NerveGear",
+        "wrong": [
+          "AmuSphere",
+          "Augma",
+          "Soul Translator"
+        ]
+      },
+      {
+        "id": "sao-6",
+        "level": 1,
+        "q": "Com es diu la nena virtual que acompanya Kirito i Asuna?",
+        "answer": "Yui",
+        "wrong": [
+          "Silica",
+          "Leafa",
+          "Lisbeth"
+        ]
+      },
+      {
+        "id": "sao-7",
+        "level": 1,
+        "q": "Quin és el sobrenom virtual de Suguha?",
+        "answer": "Leafa",
+        "wrong": [
+          "Sinon",
+          "Silica",
+          "Alice"
+        ]
+      },
+      {
+        "id": "sao-8",
+        "level": 1,
+        "q": "Quin nom rep el món virtual de l'arc Alicization?",
+        "answer": "Underworld",
+        "wrong": [
+          "Aincrad",
+          "Alfheim",
+          "GGO"
+        ]
+      },
+      {
+        "id": "sao-9",
+        "level": 2,
+        "q": "Quin és el nom complet d'Asuna?",
+        "answer": "Asuna Yuuki",
+        "wrong": [
+          "Asuna Kirigaya",
+          "Asuna Asada",
+          "Asuna Shino"
+        ]
+      },
+      {
+        "id": "sao-10",
+        "level": 2,
+        "q": "Quina professió té Lisbeth dins d'Aincrad?",
+        "answer": "Ferrer",
+        "wrong": [
+          "Cuinera",
+          "Metgessa",
+          "Navegant"
+        ]
+      },
+      {
+        "id": "sao-11",
+        "level": 2,
+        "q": "Quin és el nom d'usuari de Shino Asada?",
+        "answer": "Sinon",
+        "wrong": [
+          "Leafa",
+          "Silica",
+          "Lisbeth"
+        ]
+      },
+      {
+        "id": "sao-12",
+        "level": 2,
+        "q": "Com es diu la criatura que acompanya Silica?",
+        "answer": "Pina",
+        "wrong": [
+          "Yui",
+          "Kuro",
+          "Haku"
+        ]
+      },
+      {
+        "id": "sao-13",
+        "level": 2,
+        "q": "Quin nom té el món virtual de l'arc Fairy Dance?",
+        "answer": "ALfheim Online",
+        "wrong": [
+          "Sword Art Online",
+          "Gun Gale Online",
+          "Underworld"
+        ]
+      },
+      {
+        "id": "sao-14",
+        "level": 2,
+        "q": "Qui és el company principal de Kirito a l'inici d'Alicization?",
+        "answer": "Eugeo",
+        "wrong": [
+          "Klein",
+          "Agil",
+          "Heathcliff"
+        ]
+      },
+      {
+        "id": "sao-15",
+        "level": 2,
+        "q": "Quin és el nom del creador de Sword Art Online?",
+        "answer": "Akihiko Kayaba",
+        "wrong": [
+          "Kazuto Kirigaya",
+          "Nobuyuki Sugou",
+          "Shōichi Shinkawa"
+        ]
+      },
+      {
+        "id": "sao-16",
+        "level": 2,
+        "q": "Quin és el nom del grup d'Asuna a Aincrad?",
+        "answer": "Knights of the Blood",
+        "wrong": [
+          "Moonlit Black Cats",
+          "Fuurinkazan",
+          "Laughing Coffin"
+        ]
+      },
+      {
+        "id": "sao-17",
+        "level": 3,
+        "q": "Quin és el nom real de Klein?",
+        "answer": "Ryōtarō Tsuboi",
+        "wrong": [
+          "Andrew Gilbert Mills",
+          "Kazuto Kirigaya",
+          "Akihiko Kayaba"
+        ]
+      },
+      {
+        "id": "sao-18",
+        "level": 3,
+        "q": "Quin és el nom real de Lisbeth?",
+        "answer": "Rika Shinozaki",
+        "wrong": [
+          "Keiko Ayano",
+          "Shino Asada",
+          "Suguha Kirigaya"
+        ]
+      },
+      {
+        "id": "sao-19",
+        "level": 3,
+        "q": "Quin és el nom real de Silica?",
+        "answer": "Keiko Ayano",
+        "wrong": [
+          "Rika Shinozaki",
+          "Asuna Yuuki",
+          "Shino Asada"
+        ]
+      },
+      {
+        "id": "sao-20",
+        "level": 3,
+        "q": "Com es diu el poble d'origen d'Eugeo i Alice?",
+        "answer": "Rulid",
+        "wrong": [
+          "Centoria",
+          "Selmburg",
+          "Tolbana"
+        ]
+      },
+      {
+        "id": "sao-21",
+        "level": 3,
+        "q": "Quin és el cognom d'Alice a la seva identitat inicial?",
+        "answer": "Zuberg",
+        "wrong": [
+          "Synthesis",
+          "Kirigaya",
+          "Yuuki"
+        ]
+      },
+      {
+        "id": "sao-22",
+        "level": 3,
+        "q": "Quin projecte de Rath crea l'Underworld?",
+        "answer": "Alicization",
+        "wrong": [
+          "Seed",
+          "Aincrad",
+          "Ordinal Scale"
+        ]
+      },
+      {
+        "id": "sao-23",
+        "level": 3,
+        "q": "Quin és el nom de la germana de Yuuki Konno?",
+        "answer": "Aiko",
+        "wrong": [
+          "Asuna",
+          "Rika",
+          "Keiko"
+        ]
+      },
+      {
+        "id": "sao-24",
+        "level": 3,
+        "q": "Com es diu el grup de Yuuki Konno a Mother's Rosario?",
+        "answer": "Sleeping Knights",
+        "wrong": [
+          "Knights of the Blood",
+          "Fuurinkazan",
+          "Moonlit Black Cats"
         ]
       }
     ]
