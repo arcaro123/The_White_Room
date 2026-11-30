@@ -13,7 +13,7 @@ const clues={
 "mha":["La majoria de la població té un do especial.","Una escola prepara futurs herois.","El protagonista admira All Might."],
 "classroom":["Els estudiants viuen en un campus amb un sistema de punts.","Les classes competeixen per ascendir.","Un alumne discret amaga les seves capacitats."],
 "pokemon":["Els entrenadors viatgen entre ciutats i gimnasos.","Les criatures poden evolucionar.","Un jove de Poble Paleta comença amb Pikachu."],
-"dbsuper":["Existeixen diversos universos.","Els déus de la destrucció tenen acompanyants angelicals.","Goku coneix rivals d'altres universos."],
+"dbsuper":["Un jove coneix una inventora que busca objectes màgics.","La història recorre diversos planetes i universos.","Goku i els seus amics són els protagonistes."],
 "drstone":["Un fenomen transforma la humanitat en pedra.","La tecnologia s'ha de reconstruir des de zero.","Un jove científic funda el Regne de la Ciència."],
 "mob":["Un estudiant té poders psíquics extraordinaris.","Treballa amb un consultor de fenòmens paranormals.","El seu sobrenom és Mob."],
 "frieren":["El viatge comença després d'una gran aventura anterior.","Una maga elfa viu molt més que els humans.","La jove Fern l'acompanya."],
@@ -73,7 +73,7 @@ function finish(){
  $("arcadeResultTitle").textContent=score>=m.target?"Repte superat":"Partida completada";$("arcadeResultText").textContent=m.name+" · "+(r.questions.length-score)+" errors · "+(score>old.best?"Nou rècord personal!":"Mode lliure, sense canvis de punts.");
  $("arcadeScore").textContent=score+"/"+r.questions.length;$("arcadeBest").textContent=recordLabel(r.id);
  const review=$("arcadeReview");review.replaceChildren(element("h2","","Revisió de respostes"));
- r.questions.forEach((q,i)=>{const a=BANK.find(x=>x.id===q.animeId),row=element("article","review-item");row.append(element("strong",r.answers[i]===q.answer?"correct-text":"wrong-text",(r.answers[i]===q.answer?"✓ ":"× ")+(i+1)+". "+q.q),element("p","","Anime: "+a.title));if(q.clues)row.append(element("p","",q.clues.join(" · ")));if(q.soundDescription)row.append(element("p","","So: "+q.soundDescription));row.append(element("p","","La teva resposta: "+r.answers[i]),element("p","","Resposta correcta: "+q.answer),element("p","explanation",q.explanation));review.append(row)});
+ r.questions.forEach((q,i)=>{const a=BANK.find(x=>x.id===q.animeId),row=element("article","review-item");row.append(element("strong",r.answers[i]===q.answer?"correct-text":"wrong-text",(r.answers[i]===q.answer?"✓ ":"× ")+(i+1)+". "+q.q),element("p","","Anime: "+a.title));if(q.clues)row.append(element("p","",q.clues.join(" · ")));if(q.arc)row.append(element("p","","Saga / arc: "+q.arc));if(q.soundDescription)row.append(element("p","","So: "+q.soundDescription));row.append(element("p","","La teva resposta: "+r.answers[i]),element("p","","Resposta correcta: "+q.answer),element("p","explanation",q.explanation));review.append(row)});
  stopArcade();refresh();nav("arcadeResult");
 }
 function startMemory(){

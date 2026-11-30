@@ -6,7 +6,7 @@ window.WHITE_ROOM_BANK = [
     "genre": "Aventura",
     "color": "#d69a58",
     "mal": 21,
-    "scope": "Sèrie de televisió",
+    "scope": "Sèrie de televisió · tots els arcs, sense manga ni pel·lícules",
     "questions": [
       {
         "id": "one-piece-1",
@@ -237,6 +237,604 @@ window.WHITE_ROOM_BANK = [
         "explanation": "Brook és el músic de la tripulació i toca el violí.",
         "sound": "violin",
         "soundDescription": "Un instrument de corda fregada interpreta una melodia breu original."
+      },
+      {
+        "id": "one-piece-exp-20",
+        "level": 1,
+        "arc": "East Blue",
+        "q": "Quin pirata inspira Luffy quan és petit?",
+        "answer": "Shanks",
+        "wrong": [
+          "Buggy",
+          "Mihawk",
+          "Smoker"
+        ],
+        "explanation": "Shanks és una figura de referència durant la infància de Luffy."
+      },
+      {
+        "id": "one-piece-exp-21",
+        "level": 1,
+        "arc": "East Blue",
+        "q": "Com es diu la noia que somia convertir-se en una gran espadatxina i és amiga de Zoro?",
+        "answer": "Kuina",
+        "wrong": [
+          "Kaya",
+          "Nojiko",
+          "Tashigi"
+        ],
+        "explanation": "Kuina comparteix amb Zoro el somni de destacar amb l'espasa."
+      },
+      {
+        "id": "one-piece-exp-22",
+        "level": 1,
+        "arc": "East Blue",
+        "q": "Qui és el propietari i cap de cuina del Baratie?",
+        "answer": "Zeff",
+        "wrong": [
+          "Patty",
+          "Gin",
+          "Johnny"
+        ],
+        "explanation": "Zeff és el mentor de Sanji i dirigeix el restaurant flotant."
+      },
+      {
+        "id": "one-piece-exp-23",
+        "level": 1,
+        "arc": "East Blue",
+        "q": "Com es diu el poble on creix Nami?",
+        "answer": "Cocoyasi",
+        "wrong": [
+          "Foosha",
+          "Syrup",
+          "Loguetown"
+        ],
+        "explanation": "Nami creix a Cocoyasi amb Nojiko i Bellemere."
+      },
+      {
+        "id": "one-piece-exp-24",
+        "level": 1,
+        "arc": "Alabasta",
+        "q": "Qui és la princesa que viatja amb els Barret de Palla?",
+        "answer": "Vivi",
+        "wrong": [
+          "Rebecca",
+          "Shirahoshi",
+          "Hiyori"
+        ],
+        "explanation": "Vivi intenta ajudar el seu regne d'Alabasta."
+      },
+      {
+        "id": "one-piece-exp-25",
+        "level": 1,
+        "arc": "Water 7 / Enies Lobby",
+        "q": "Qui és l'arqueòloga dels Barret de Palla?",
+        "answer": "Nico Robin",
+        "wrong": [
+          "Nami",
+          "Vivi",
+          "Perona"
+        ],
+        "explanation": "Robin estudia la història i les inscripcions antigues."
+      },
+      {
+        "id": "one-piece-exp-26",
+        "level": 1,
+        "arc": "Thriller Bark",
+        "q": "Quin membre es presenta com un esquelet músic?",
+        "answer": "Brook",
+        "wrong": [
+          "Franky",
+          "Chopper",
+          "Jinbe"
+        ],
+        "explanation": "Brook coneix la tripulació durant l'arc de Thriller Bark."
+      },
+      {
+        "id": "one-piece-exp-27",
+        "level": 1,
+        "arc": "Sabaody",
+        "q": "Quin pirata és conegut pel sobrenom de Rei Fosc?",
+        "answer": "Silvers Rayleigh",
+        "wrong": [
+          "Shanks",
+          "Whitebeard",
+          "Crocodile"
+        ],
+        "explanation": "Rayleigh havia estat la mà dreta de Roger."
+      },
+      {
+        "id": "one-piece-exp-28",
+        "level": 1,
+        "arc": "Illa dels Homes Peix",
+        "q": "Com es diu la princesa sirena?",
+        "answer": "Shirahoshi",
+        "wrong": [
+          "Vivi",
+          "Rebecca",
+          "Otohime"
+        ],
+        "explanation": "Shirahoshi és la filla del rei Neptune."
+      },
+      {
+        "id": "one-piece-exp-29",
+        "level": 1,
+        "arc": "Dressrosa",
+        "q": "Quin és el nom de la noia que coneix Luffy al coliseu?",
+        "answer": "Rebecca",
+        "wrong": [
+          "Viola",
+          "Carrot",
+          "Pudding"
+        ],
+        "explanation": "Rebecca participa en el torneig de Dressrosa."
+      },
+      {
+        "id": "one-piece-exp-30",
+        "level": 1,
+        "arc": "Whole Cake Island",
+        "q": "Quin és el cognom de la família de Sanji?",
+        "answer": "Vinsmoke",
+        "wrong": [
+          "Donquixote",
+          "Charlotte",
+          "Kozuki"
+        ],
+        "explanation": "La família Vinsmoke té un paper central en aquest arc."
+      },
+      {
+        "id": "one-piece-exp-31",
+        "level": 1,
+        "arc": "Wano",
+        "q": "Quin és el nom del fill de Kozuki Oden?",
+        "answer": "Momonosuke",
+        "wrong": [
+          "Kin'emon",
+          "Kanjuro",
+          "Denjiro"
+        ],
+        "explanation": "Momonosuke és membre de la família Kozuki."
+      },
+      {
+        "id": "one-piece-exp-32",
+        "level": 2,
+        "arc": "East Blue",
+        "q": "Quin és el nom del poble on Luffy comença el seu viatge?",
+        "answer": "Foosha",
+        "wrong": [
+          "Cocoyasi",
+          "Syrup",
+          "Orange Town"
+        ],
+        "explanation": "Foosha és la localitat on Luffy passa la seva infància."
+      },
+      {
+        "id": "one-piece-exp-33",
+        "level": 2,
+        "arc": "East Blue",
+        "q": "Quin és el nom de la germana adoptiva de Nami?",
+        "answer": "Nojiko",
+        "wrong": [
+          "Kaya",
+          "Bellemere",
+          "Makino"
+        ],
+        "explanation": "Nojiko creix al costat de Nami a Cocoyasi."
+      },
+      {
+        "id": "one-piece-exp-34",
+        "level": 2,
+        "arc": "Alabasta",
+        "q": "Quin nom en clau fa servir Crocodile a Baroque Works?",
+        "answer": "Mr. 0",
+        "wrong": [
+          "Mr. 1",
+          "Mr. 2",
+          "Mr. 3"
+        ],
+        "explanation": "Crocodile dirigeix l'organització sota aquesta identitat."
+      },
+      {
+        "id": "one-piece-exp-35",
+        "level": 2,
+        "arc": "Alabasta",
+        "q": "Quin és el nom del company animal de Vivi?",
+        "answer": "Karoo",
+        "wrong": [
+          "Chouchou",
+          "Laboon",
+          "Hattori"
+        ],
+        "explanation": "Karoo és l'ànec que acompanya Vivi."
+      },
+      {
+        "id": "one-piece-exp-36",
+        "level": 2,
+        "arc": "Jaya / Skypiea",
+        "q": "Quin és el nom del personatge associat a la llegenda de la ciutat d'or?",
+        "answer": "Mont Blanc Noland",
+        "wrong": [
+          "Calgara",
+          "Enel",
+          "Gan Fall"
+        ],
+        "explanation": "Noland és l'explorador de la història del passat de Jaya."
+      },
+      {
+        "id": "one-piece-exp-37",
+        "level": 2,
+        "arc": "Jaya / Skypiea",
+        "q": "Quin poble protegeix la seva terra ancestral a Skypiea?",
+        "answer": "Shandians",
+        "wrong": [
+          "Minks",
+          "Lunarians",
+          "Gigants d'Elbaf"
+        ],
+        "explanation": "Els Shandians mantenen un vincle amb la terra que va pujar al cel."
+      },
+      {
+        "id": "one-piece-exp-38",
+        "level": 2,
+        "arc": "Water 7",
+        "q": "Com es diu l'alcalde de Water 7?",
+        "answer": "Iceburg",
+        "wrong": [
+          "Tom",
+          "Paulie",
+          "Franky"
+        ],
+        "explanation": "Iceburg és alcalde i president de Galley-La."
+      },
+      {
+        "id": "one-piece-exp-39",
+        "level": 2,
+        "arc": "Water 7",
+        "q": "Quin nom rep el tren que circula sobre el mar?",
+        "answer": "Puffing Tom",
+        "wrong": [
+          "Rocketman",
+          "Sea King",
+          "Going Merry"
+        ],
+        "explanation": "Puffing Tom és el tren marítim de passatgers."
+      },
+      {
+        "id": "one-piece-exp-40",
+        "level": 2,
+        "arc": "Thriller Bark",
+        "q": "Qui és el capità de Thriller Bark?",
+        "answer": "Gecko Moria",
+        "wrong": [
+          "Crocodile",
+          "Buggy",
+          "Doflamingo"
+        ],
+        "explanation": "Moria dirigeix el gran vaixell amb aspecte d'illa."
+      },
+      {
+        "id": "one-piece-exp-41",
+        "level": 2,
+        "arc": "Sabaody",
+        "q": "Com es diu el submarí de la tripulació de Trafalgar Law?",
+        "answer": "Polar Tang",
+        "wrong": [
+          "Going Merry",
+          "Red Force",
+          "Moby Dick"
+        ],
+        "explanation": "El Polar Tang és el vaixell submarí dels Pirates del Cor."
+      },
+      {
+        "id": "one-piece-exp-42",
+        "level": 2,
+        "arc": "Impel Down",
+        "q": "Quin és el nom del personatge associat al poder de les hormones?",
+        "answer": "Emporio Ivankov",
+        "wrong": [
+          "Bentham",
+          "Inazuma",
+          "Buggy"
+        ],
+        "explanation": "Ivankov és una figura de l'Exèrcit Revolucionari."
+      },
+      {
+        "id": "one-piece-exp-43",
+        "level": 2,
+        "arc": "Punk Hazard",
+        "q": "Quin científic dirigeix el laboratori de Punk Hazard durant l'arc?",
+        "answer": "Caesar Clown",
+        "wrong": [
+          "Vegapunk",
+          "Judge",
+          "Queen"
+        ],
+        "explanation": "Caesar Clown controla les instal·lacions durant la visita de Luffy."
+      },
+      {
+        "id": "one-piece-exp-44",
+        "level": 2,
+        "arc": "Dressrosa",
+        "q": "Quin és el nom del rei anterior a Doflamingo?",
+        "answer": "Riku Doldo III",
+        "wrong": [
+          "Neptune",
+          "Cobra",
+          "Wapol"
+        ],
+        "explanation": "Riku era el rei de Dressrosa abans del govern de Doflamingo."
+      },
+      {
+        "id": "one-piece-exp-45",
+        "level": 2,
+        "arc": "Zou",
+        "q": "Sobre quin animal gegant es troba Zou?",
+        "answer": "Elefant",
+        "wrong": [
+          "Tortuga",
+          "Balena",
+          "Drac"
+        ],
+        "explanation": "Zou està situat a l'esquena de Zunesha."
+      },
+      {
+        "id": "one-piece-exp-46",
+        "level": 2,
+        "arc": "Whole Cake Island",
+        "q": "Quin és el nom de l'arxipèlag governat per Big Mom?",
+        "answer": "Totto Land",
+        "wrong": [
+          "Wano",
+          "Alabasta",
+          "Dressrosa"
+        ],
+        "explanation": "Totto Land està format per illes amb temàtiques gastronòmiques."
+      },
+      {
+        "id": "one-piece-exp-47",
+        "level": 2,
+        "arc": "Wano",
+        "q": "Quin és el nom de la capital de Wano?",
+        "answer": "Capital de les Flors",
+        "wrong": [
+          "Onigashima",
+          "Udon",
+          "Ringo"
+        ],
+        "explanation": "La Capital de les Flors és un dels principals escenaris polítics de Wano."
+      },
+      {
+        "id": "one-piece-exp-48",
+        "level": 3,
+        "arc": "East Blue",
+        "q": "Com es diu el gos que protegeix la botiga del seu amo a Orange Town?",
+        "answer": "Chouchou",
+        "wrong": [
+          "Richie",
+          "Karoo",
+          "Su"
+        ],
+        "explanation": "Chouchou és el gos que Luffy coneix al poble de Buggy."
+      },
+      {
+        "id": "one-piece-exp-49",
+        "level": 3,
+        "arc": "Alabasta",
+        "q": "Quin nom en clau utilitza Nico Robin a Baroque Works?",
+        "answer": "Miss All Sunday",
+        "wrong": [
+          "Miss Doublefinger",
+          "Miss Goldenweek",
+          "Miss Valentine"
+        ],
+        "explanation": "Robin actua com a col·laboradora de Mr. 0 abans d'unir-se a Luffy."
+      },
+      {
+        "id": "one-piece-exp-50",
+        "level": 3,
+        "arc": "Skypiea",
+        "q": "Quin és el nom del company guerrer de Noland?",
+        "answer": "Calgara",
+        "wrong": [
+          "Wyper",
+          "Gan Fall",
+          "Ohm"
+        ],
+        "explanation": "La seva amistat forma part dels records de l'illa de Jaya."
+      },
+      {
+        "id": "one-piece-exp-51",
+        "level": 3,
+        "arc": "Water 7",
+        "q": "Quin era el nom original de Franky?",
+        "answer": "Cutty Flam",
+        "wrong": [
+          "Iceburg",
+          "Paulie",
+          "Tom"
+        ],
+        "explanation": "Franky és el sobrenom que adopta Cutty Flam."
+      },
+      {
+        "id": "one-piece-exp-52",
+        "level": 3,
+        "arc": "Enies Lobby",
+        "q": "Quin és el nom del colom que acompanya Rob Lucci?",
+        "answer": "Hattori",
+        "wrong": [
+          "Pell",
+          "Chaka",
+          "Karoo"
+        ],
+        "explanation": "Hattori és el colom que acostuma a portar Lucci."
+      },
+      {
+        "id": "one-piece-exp-53",
+        "level": 3,
+        "arc": "Thriller Bark",
+        "q": "Quin és el nom de la princesa fantasma que coneix Zoro?",
+        "answer": "Perona",
+        "wrong": [
+          "Hogback",
+          "Cindry",
+          "Lola"
+        ],
+        "explanation": "Perona viu a Thriller Bark i està associada als fantasmes."
+      },
+      {
+        "id": "one-piece-exp-54",
+        "level": 3,
+        "arc": "Sabaody",
+        "q": "Quina és la supernova coneguda com a Jewelry?",
+        "answer": "Bonney",
+        "wrong": [
+          "Hawkins",
+          "Kid",
+          "Apoo"
+        ],
+        "explanation": "Jewelry Bonney és una de les figures de la Pitjor Generació."
+      },
+      {
+        "id": "one-piece-exp-55",
+        "level": 3,
+        "arc": "Illa dels Homes Peix",
+        "q": "Quin és el nom de la mare de Shirahoshi?",
+        "answer": "Otohime",
+        "wrong": [
+          "Madame Shyarly",
+          "Camie",
+          "Kokoro"
+        ],
+        "explanation": "Otohime era la reina del regne submarí."
+      },
+      {
+        "id": "one-piece-exp-56",
+        "level": 3,
+        "arc": "Punk Hazard",
+        "q": "Quin és el nom del grup de recerca que va reunir Judge, Caesar i altres científics?",
+        "answer": "MADS",
+        "wrong": [
+          "SWORD",
+          "CP9",
+          "Baroque Works"
+        ],
+        "explanation": "MADS era un grup científic del passat de diversos personatges."
+      },
+      {
+        "id": "one-piece-exp-57",
+        "level": 3,
+        "arc": "Dressrosa",
+        "q": "Com es diu la tribu de persones molt petites que viu a Green Bit?",
+        "answer": "Tontatta",
+        "wrong": [
+          "Mink",
+          "Shandian",
+          "Lunarian"
+        ],
+        "explanation": "Els Tontatta són els habitants de la localitat subterrània de Green Bit."
+      },
+      {
+        "id": "one-piece-exp-58",
+        "level": 3,
+        "arc": "Zou",
+        "q": "Quin és el nom de l'elefant que transporta Zou?",
+        "answer": "Zunesha",
+        "wrong": [
+          "Surume",
+          "Laboon",
+          "Megalo"
+        ],
+        "explanation": "Zunesha és l'animal gegant que recorre el mar."
+      },
+      {
+        "id": "one-piece-exp-59",
+        "level": 3,
+        "arc": "Whole Cake Island",
+        "q": "Quin és el nom de la filla de Big Mom vinculada a Sanji?",
+        "answer": "Charlotte Pudding",
+        "wrong": [
+          "Charlotte Brûlée",
+          "Charlotte Smoothie",
+          "Charlotte Chiffon"
+        ],
+        "explanation": "Pudding té un paper destacat en el casament organitzat a Whole Cake Island."
+      },
+      {
+        "id": "one-piece-exp-60",
+        "level": 3,
+        "arc": "Wano",
+        "q": "Quin és el nom de la filla de Kozuki Oden?",
+        "answer": "Hiyori",
+        "wrong": [
+          "Toki",
+          "Tama",
+          "Kiku"
+        ],
+        "explanation": "Hiyori és la germana de Momonosuke."
+      },
+      {
+        "id": "one-piece-exp-61",
+        "level": 3,
+        "arc": "Wano",
+        "q": "Quin és el nom de la mare de Momonosuke?",
+        "answer": "Kozuki Toki",
+        "wrong": [
+          "Kozuki Hiyori",
+          "Shinobu",
+          "Kurozumi Tama"
+        ],
+        "explanation": "Toki és l'esposa d'Oden i mare de Momonosuke i Hiyori."
+      },
+      {
+        "id": "one-piece-exp-62",
+        "level": 3,
+        "arc": "Egghead",
+        "q": "Quin és el nom de la científica satèl·lit de Vegapunk associada al número 02?",
+        "answer": "Lilith",
+        "wrong": [
+          "Shaka",
+          "Atlas",
+          "York"
+        ],
+        "explanation": "Lilith és el satèl·lit identificat com a Punk-02."
+      },
+      {
+        "id": "one-piece-exp-63",
+        "level": 3,
+        "arc": "Egghead",
+        "q": "Quin nom té el satèl·lit de Vegapunk associat al número 01?",
+        "answer": "Shaka",
+        "wrong": [
+          "Lilith",
+          "Pythagoras",
+          "Edison"
+        ],
+        "explanation": "Shaka és el satèl·lit identificat com a Punk-01."
+      },
+      {
+        "id": "one-piece-exp-64",
+        "level": 2,
+        "arc": "Egghead",
+        "q": "Quin és el científic que dona nom als satèl·lits d'Egghead?",
+        "answer": "Vegapunk",
+        "wrong": [
+          "Caesar Clown",
+          "Judge",
+          "Hogback"
+        ],
+        "explanation": "Els satèl·lits són entitats vinculades a Vegapunk."
+      },
+      {
+        "id": "one-piece-exp-65",
+        "level": 1,
+        "arc": "Egghead",
+        "q": "Com es diu l'illa futurista visitada després de Wano?",
+        "answer": "Egghead",
+        "wrong": [
+          "Zou",
+          "Jaya",
+          "Little Garden"
+        ],
+        "explanation": "Egghead és l'illa on es troba el laboratori de Vegapunk."
       }
     ]
   },
@@ -970,7 +1568,7 @@ window.WHITE_ROOM_BANK = [
     "genre": "Aventura",
     "color": "#efc75c",
     "mal": 527,
-    "scope": "Sèrie original de televisió: Kanto i Johto",
+    "scope": "Sèries principals de televisió, de Kanto a Pokémon Horizons",
     "questions": [
       {
         "id": "pokemon-1",
@@ -1201,17 +1799,199 @@ window.WHITE_ROOM_BANK = [
         "explanation": "Misty està especialitzada en Pokémon de tipus aigua.",
         "sound": "bubbles",
         "soundDescription": "Bombolles i petits moviments d'aigua."
+      },
+      {
+        "id": "pokemon-exp-20",
+        "level": 1,
+        "arc": "Hoenn",
+        "q": "Quina entrenadora acompanya Ash durant el viatge per Hoenn?",
+        "answer": "May",
+        "wrong": [
+          "Dawn",
+          "Iris",
+          "Serena"
+        ],
+        "explanation": "May és una de les noves companyes d'Ash a Hoenn."
+      },
+      {
+        "id": "pokemon-exp-21",
+        "level": 1,
+        "arc": "Sinnoh",
+        "q": "Qui és la coordinadora que acompanya Ash durant l'etapa de Sinnoh?",
+        "answer": "Dawn",
+        "wrong": [
+          "May",
+          "Misty",
+          "Lana"
+        ],
+        "explanation": "Dawn aspira a destacar als concursos Pokémon."
+      },
+      {
+        "id": "pokemon-exp-22",
+        "level": 1,
+        "arc": "Unova",
+        "q": "Quin personatge que aspira a ser mestra dels dracs acompanya Ash?",
+        "answer": "Iris",
+        "wrong": [
+          "Serena",
+          "Dawn",
+          "May"
+        ],
+        "explanation": "Iris viatja amb Ash durant l'etapa d'Unova."
+      },
+      {
+        "id": "pokemon-exp-23",
+        "level": 1,
+        "arc": "Kalos",
+        "q": "Quina companya d'Ash participa en exhibicions Pokémon a Kalos?",
+        "answer": "Serena",
+        "wrong": [
+          "May",
+          "Iris",
+          "Misty"
+        ],
+        "explanation": "Serena desenvolupa la seva vocació en aquesta regió."
+      },
+      {
+        "id": "pokemon-exp-24",
+        "level": 2,
+        "arc": "Hoenn",
+        "q": "Com es diu el germà petit de May?",
+        "answer": "Max",
+        "wrong": [
+          "Clemont",
+          "Bonnie",
+          "Tracey"
+        ],
+        "explanation": "Max acompanya Ash i May durant el viatge."
+      },
+      {
+        "id": "pokemon-exp-25",
+        "level": 2,
+        "arc": "Sinnoh",
+        "q": "Quin rival d'Ash està associat amb un Chimchar al principi?",
+        "answer": "Paul",
+        "wrong": [
+          "Gary",
+          "Trip",
+          "Gladion"
+        ],
+        "explanation": "Paul és un dels rivals principals de Sinnoh."
+      },
+      {
+        "id": "pokemon-exp-26",
+        "level": 2,
+        "arc": "Kalos",
+        "q": "Com es diu l'inventor que viatja amb Ash i Serena?",
+        "answer": "Clemont",
+        "wrong": [
+          "Cilan",
+          "Brock",
+          "Tracey"
+        ],
+        "explanation": "Clemont és un inventor i líder de gimnàs."
+      },
+      {
+        "id": "pokemon-exp-27",
+        "level": 2,
+        "arc": "Alola",
+        "q": "Quin professor dirigeix part de l'educació d'Ash a Alola?",
+        "answer": "Kukui",
+        "wrong": [
+          "Oak",
+          "Rowan",
+          "Birch"
+        ],
+        "explanation": "El professor Kukui és una figura central de l'etapa d'Alola."
+      },
+      {
+        "id": "pokemon-exp-28",
+        "level": 3,
+        "arc": "Alola",
+        "q": "Quin és el nom del germà gran de Lillie?",
+        "answer": "Gladion",
+        "wrong": [
+          "Hau",
+          "Kiawe",
+          "Sophocles"
+        ],
+        "explanation": "Gladion té una relació familiar amb Lillie."
+      },
+      {
+        "id": "pokemon-exp-29",
+        "level": 3,
+        "arc": "Viatges Pokémon",
+        "q": "Qui és el company d'Ash que aspira a capturar Mew?",
+        "answer": "Goh",
+        "wrong": [
+          "Gary",
+          "Cilan",
+          "Paul"
+        ],
+        "explanation": "Goh comparteix amb Ash les missions de recerca."
+      },
+      {
+        "id": "pokemon-exp-30",
+        "level": 3,
+        "arc": "Horizons",
+        "q": "Quin Pokémon acompanya Liko al començament del seu viatge?",
+        "answer": "Sprigatito",
+        "wrong": [
+          "Fuecoco",
+          "Quaxly",
+          "Pikachu"
+        ],
+        "explanation": "Sprigatito és el primer company Pokémon de Liko."
+      },
+      {
+        "id": "pokemon-exp-31",
+        "level": 1,
+        "arc": "Horizons",
+        "q": "Com es diu el noi protagonista que acompanya Liko?",
+        "answer": "Roy",
+        "wrong": [
+          "Ash",
+          "Goh",
+          "Max"
+        ],
+        "explanation": "Roy és un dels protagonistes de Pokémon Horizons."
+      },
+      {
+        "id": "pokemon-exp-32",
+        "level": 2,
+        "arc": "Horizons",
+        "q": "Com es diu el professor que lidera els Rising Volt Tacklers?",
+        "answer": "Friede",
+        "wrong": [
+          "Kukui",
+          "Oak",
+          "Elm"
+        ],
+        "explanation": "Friede és un líder del grup que viatja amb Liko."
+      },
+      {
+        "id": "pokemon-exp-33",
+        "level": 3,
+        "arc": "Horizons",
+        "q": "Quin Pokémon de Roy és el seu primer company?",
+        "answer": "Fuecoco",
+        "wrong": [
+          "Sprigatito",
+          "Quaxly",
+          "Piplup"
+        ],
+        "explanation": "Fuecoco s'uneix a Roy a l'inici de les seves aventures."
       }
     ]
   },
   {
     "id": "dbsuper",
-    "title": "Dragon Ball Super",
-    "year": 2015,
+    "title": "Dragon Ball",
+    "year": 1986,
     "genre": "Aventura",
     "color": "#e8ae60",
     "mal": 30694,
-    "scope": "Sèrie de televisió (no pel·lícules)",
+    "scope": "Dragon Ball, Z, Z Kai, GT, Super i Daima · sèries de televisió, sense pel·lícules ni anime promocional",
     "questions": [
       {
         "id": "dbsuper-1",
@@ -1223,7 +2003,8 @@ window.WHITE_ROOM_BANK = [
           "Piccolo",
           "Krilin"
         ],
-        "explanation": "És un saiyà criat a la Terra."
+        "explanation": "És un saiyà criat a la Terra.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-2",
@@ -1235,7 +2016,8 @@ window.WHITE_ROOM_BANK = [
           "Tien",
           "Trunks"
         ],
-        "explanation": "Comparteixen un llarg recorregut com a rivals i aliats."
+        "explanation": "Comparteixen un llarg recorregut com a rivals i aliats.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-3",
@@ -1247,7 +2029,8 @@ window.WHITE_ROOM_BANK = [
           "Whis",
           "Shin"
         ],
-        "explanation": "És el déu assignat a l'univers dels protagonistes."
+        "explanation": "És el déu assignat a l'univers dels protagonistes.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-4",
@@ -1259,7 +2042,8 @@ window.WHITE_ROOM_BANK = [
           "Marcarita",
           "Korn"
         ],
-        "explanation": "És també el seu mentor."
+        "explanation": "És també el seu mentor.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-5",
@@ -1271,7 +2055,8 @@ window.WHITE_ROOM_BANK = [
           "Videl",
           "18"
         ],
-        "explanation": "És una inventora de la família Brief."
+        "explanation": "És una inventora de la família Brief.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-6",
@@ -1283,7 +2068,8 @@ window.WHITE_ROOM_BANK = [
           "Trunks",
           "Pan"
         ],
-        "explanation": "És el germà gran de Goten."
+        "explanation": "És el germà gran de Goten.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-7",
@@ -1295,7 +2081,8 @@ window.WHITE_ROOM_BANK = [
           "11",
           "2"
         ],
-        "explanation": "La Terra de Goku forma part d'aquest univers."
+        "explanation": "La Terra de Goku forma part d'aquest univers.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-8",
@@ -1307,7 +2094,8 @@ window.WHITE_ROOM_BANK = [
           "Belmod",
           "Sidra"
         ],
-        "explanation": "És el déu de la destrucció de l'univers 6."
+        "explanation": "És el déu de la destrucció de l'univers 6.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-9",
@@ -1319,7 +2107,8 @@ window.WHITE_ROOM_BANK = [
           "Korn",
           "Cus"
         ],
-        "explanation": "És la germana de Whis."
+        "explanation": "És la germana de Whis.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-10",
@@ -1331,7 +2120,8 @@ window.WHITE_ROOM_BANK = [
           "Frost",
           "Botamo"
         ],
-        "explanation": "És un jove saiyà que representa l'univers 6."
+        "explanation": "És un jove saiyà que representa l'univers 6.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-11",
@@ -1343,7 +2133,8 @@ window.WHITE_ROOM_BANK = [
           "Marron",
           "Caulifla"
         ],
-        "explanation": "És néta de Goku."
+        "explanation": "És néta de Goku.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-12",
@@ -1355,7 +2146,8 @@ window.WHITE_ROOM_BANK = [
           "Teletransportació",
           "Dansa de fusió"
         ],
-        "explanation": "Es manifesta durant la competició dels universos."
+        "explanation": "Es manifesta durant la competició dels universos.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-13",
@@ -1367,7 +2159,8 @@ window.WHITE_ROOM_BANK = [
           "Shin",
           "Kibito"
         ],
-        "explanation": "És un aprenent del Kaiōshin."
+        "explanation": "És un aprenent del Kaiōshin.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-14",
@@ -1379,7 +2172,8 @@ window.WHITE_ROOM_BANK = [
           "Whis",
           "Champa"
         ],
-        "explanation": "És el Kaiōshin que supervisa Zamasu."
+        "explanation": "És el Kaiōshin que supervisa Zamasu.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-15",
@@ -1391,7 +2185,8 @@ window.WHITE_ROOM_BANK = [
           "Vegito",
           "Gotenks"
         ],
-        "explanation": "La fusió es produeix durant el Torneig del Poder."
+        "explanation": "La fusió es produeix durant el Torneig del Poder.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-16",
@@ -1403,7 +2198,8 @@ window.WHITE_ROOM_BANK = [
           "Cabba",
           "Frost"
         ],
-        "explanation": "Pertany a les Pride Troopers."
+        "explanation": "Pertany a les Pride Troopers.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-17",
@@ -1415,7 +2211,8 @@ window.WHITE_ROOM_BANK = [
           "11",
           "9"
         ],
-        "explanation": "Forma part de l'equip de Champa."
+        "explanation": "Forma part de l'equip de Champa.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-18",
@@ -1427,7 +2224,8 @@ window.WHITE_ROOM_BANK = [
           "Shin",
           "Gowasu"
         ],
-        "explanation": "Proposa la competició entre els dos universos."
+        "explanation": "Proposa la competició entre els dos universos.",
+        "arc": "Dragon Ball Super"
       },
       {
         "id": "dbsuper-audio-1",
@@ -1441,7 +2239,489 @@ window.WHITE_ROOM_BANK = [
         ],
         "explanation": "Hit utilitza una tècnica fictícia de salt temporal; el tic-tac és una pista temàtica, no un efecte de la sèrie.",
         "sound": "clock",
-        "soundDescription": "El tic-tac d'un rellotge."
+        "soundDescription": "El tic-tac d'un rellotge.",
+        "arc": "Dragon Ball Super"
+      },
+      {
+        "id": "dbsuper-exp-20",
+        "level": 1,
+        "arc": "Dragon Ball",
+        "q": "Qui és la primera companya de viatge de Goku?",
+        "answer": "Bulma",
+        "wrong": [
+          "Launch",
+          "Chi-Chi",
+          "Videl"
+        ],
+        "explanation": "Bulma coneix Goku mentre busca les boles de drac."
+      },
+      {
+        "id": "dbsuper-exp-21",
+        "level": 1,
+        "arc": "Dragon Ball",
+        "q": "Quantes boles de drac terrestres formen una col·lecció completa?",
+        "answer": "7",
+        "wrong": [
+          "5",
+          "6",
+          "8"
+        ],
+        "explanation": "Quan es reuneixen les set boles terrestres es pot invocar Shenron."
+      },
+      {
+        "id": "dbsuper-exp-22",
+        "level": 1,
+        "arc": "Dragon Ball",
+        "q": "Quin és el nom del drac de les boles terrestres?",
+        "answer": "Shenron",
+        "wrong": [
+          "Porunga",
+          "Dende",
+          "Korin"
+        ],
+        "explanation": "Shenron és el drac vinculat a les boles terrestres."
+      },
+      {
+        "id": "dbsuper-exp-23",
+        "level": 1,
+        "arc": "Dragon Ball",
+        "q": "Qui és el millor amic de Goku durant l'entrenament amb el Follet Tortuga?",
+        "answer": "Krilin",
+        "wrong": [
+          "Yamcha",
+          "Tien",
+          "Chaoz"
+        ],
+        "explanation": "Els dos joves es formen junts amb el mateix mestre."
+      },
+      {
+        "id": "dbsuper-exp-24",
+        "level": 1,
+        "arc": "Dragon Ball",
+        "q": "Quin animal parla i acompanya Yamcha?",
+        "answer": "Puar",
+        "wrong": [
+          "Oolong",
+          "Tama",
+          "Korin"
+        ],
+        "explanation": "Puar és el company habitual de Yamcha al principi de la sèrie."
+      },
+      {
+        "id": "dbsuper-exp-25",
+        "level": 1,
+        "arc": "Dragon Ball",
+        "q": "Quin és el nom de l'avi adoptiu de Goku?",
+        "answer": "Son Gohan",
+        "wrong": [
+          "Ox-King",
+          "Roshi",
+          "Bardock"
+        ],
+        "explanation": "L'avi Gohan cria el protagonista quan és petit."
+      },
+      {
+        "id": "dbsuper-exp-26",
+        "level": 2,
+        "arc": "Dragon Ball",
+        "q": "Quin objecte ajuda Bulma a localitzar les boles de drac?",
+        "answer": "Radar del drac",
+        "wrong": [
+          "Rellotge de càpsula",
+          "Brúixola del cel",
+          "Mapa de Korin"
+        ],
+        "explanation": "Bulma desenvolupa un aparell que detecta les boles."
+      },
+      {
+        "id": "dbsuper-exp-27",
+        "level": 2,
+        "arc": "Dragon Ball",
+        "q": "Quin personatge canvia de personalitat quan esternuda?",
+        "answer": "Launch",
+        "wrong": [
+          "Bulma",
+          "Mai",
+          "Chi-Chi"
+        ],
+        "explanation": "Els esternuts provoquen una transformació característica de Launch."
+      },
+      {
+        "id": "dbsuper-exp-28",
+        "level": 2,
+        "arc": "Dragon Ball",
+        "q": "Quin nom utilitza Roshi en participar al torneig d'arts marcials?",
+        "answer": "Jackie Chun",
+        "wrong": [
+          "Nam",
+          "Giran",
+          "Mr. Satan"
+        ],
+        "explanation": "Roshi adopta una identitat diferent per competir amb els seus deixebles."
+      },
+      {
+        "id": "dbsuper-exp-29",
+        "level": 2,
+        "arc": "Dragon Ball",
+        "q": "Com es diu el gat que viu a la torre que visita Goku?",
+        "answer": "Korin",
+        "wrong": [
+          "Puar",
+          "Oolong",
+          "Bubbles"
+        ],
+        "explanation": "Korin viu a la part superior d'una torre molt alta."
+      },
+      {
+        "id": "dbsuper-exp-30",
+        "level": 3,
+        "arc": "Dragon Ball",
+        "q": "Qui era el mestre de Roshi i del mestre Grua?",
+        "answer": "Mutaito",
+        "wrong": [
+          "Kami",
+          "Korin",
+          "Popo"
+        ],
+        "explanation": "Mutaito va formar els dos mestres d'arts marcials."
+      },
+      {
+        "id": "dbsuper-exp-31",
+        "level": 3,
+        "arc": "Dragon Ball",
+        "q": "Com es diu el robot amic de Goku a la Torre Múscul?",
+        "answer": "Androide 8",
+        "wrong": [
+          "Androide 16",
+          "Androide 19",
+          "Androide 20"
+        ],
+        "explanation": "El personatge també és conegut com a Hatchan."
+      },
+      {
+        "id": "dbsuper-exp-32",
+        "level": 3,
+        "arc": "Dragon Ball",
+        "q": "Quin personatge encapçala el grup que busca les boles al començament de la sèrie?",
+        "answer": "Pilaf",
+        "wrong": [
+          "Tao Pai Pai",
+          "Red",
+          "General Blue"
+        ],
+        "explanation": "Pilaf actua amb els seus companys Shu i Mai."
+      },
+      {
+        "id": "dbsuper-exp-33",
+        "level": 1,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Quin és el nom del germà de Goku que arriba a la Terra?",
+        "answer": "Raditz",
+        "wrong": [
+          "Nappa",
+          "Turles",
+          "Vegeta"
+        ],
+        "explanation": "Raditz revela a Goku part del seu origen saiyà."
+      },
+      {
+        "id": "dbsuper-exp-34",
+        "level": 1,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "De quin planeta prové Piccolo?",
+        "answer": "Namek",
+        "wrong": [
+          "Vegeta",
+          "Yardrat",
+          "Sadala"
+        ],
+        "explanation": "Piccolo pertany al poble namekià."
+      },
+      {
+        "id": "dbsuper-exp-35",
+        "level": 1,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Qui és la mare de Gohan i Goten?",
+        "answer": "Chi-Chi",
+        "wrong": [
+          "Bulma",
+          "Videl",
+          "Launch"
+        ],
+        "explanation": "Chi-Chi forma la família de Goku."
+      },
+      {
+        "id": "dbsuper-exp-36",
+        "level": 1,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Quin personatge arriba del futur i és fill de Vegeta?",
+        "answer": "Trunks",
+        "wrong": [
+          "Goten",
+          "Gohan",
+          "Uub"
+        ],
+        "explanation": "Trunks del futur visita el passat per avisar els protagonistes."
+      },
+      {
+        "id": "dbsuper-exp-37",
+        "level": 2,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Qui és el pare de Bulma?",
+        "answer": "Doctor Brief",
+        "wrong": [
+          "Doctor Gero",
+          "Doctor Myuu",
+          "Doctor Hedo"
+        ],
+        "explanation": "El doctor Brief funda Capsule Corporation."
+      },
+      {
+        "id": "dbsuper-exp-38",
+        "level": 2,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Quin és el drac del planeta Namek?",
+        "answer": "Porunga",
+        "wrong": [
+          "Shenron",
+          "Omega Shenron",
+          "Tamagami"
+        ],
+        "explanation": "Les boles namekianes invoquen Porunga."
+      },
+      {
+        "id": "dbsuper-exp-39",
+        "level": 2,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Qui és la filla de Mr. Satan?",
+        "answer": "Videl",
+        "wrong": [
+          "Pan",
+          "Bra",
+          "Marron"
+        ],
+        "explanation": "Videl estudia amb Gohan i és filla del campió."
+      },
+      {
+        "id": "dbsuper-exp-40",
+        "level": 2,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Quina escola freqüenta Gohan quan és adolescent?",
+        "answer": "Orange Star High School",
+        "wrong": [
+          "U.A.",
+          "Ranoa",
+          "Eden"
+        ],
+        "explanation": "Allà coneix Videl i altres companys."
+      },
+      {
+        "id": "dbsuper-exp-41",
+        "level": 3,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Quin personatge és l'assistent de Kaiōshin de l'Est?",
+        "answer": "Kibito",
+        "wrong": [
+          "Bubbles",
+          "Popo",
+          "Korin"
+        ],
+        "explanation": "Kibito acompanya Shin durant l'arc de Majin Buu."
+      },
+      {
+        "id": "dbsuper-exp-42",
+        "level": 3,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Quin planeta visita Goku abans de tornar a la Terra després de Namek?",
+        "answer": "Yardrat",
+        "wrong": [
+          "Namek",
+          "Vampa",
+          "Sadala"
+        ],
+        "explanation": "Goku passa un temps a Yardrat abans de tornar."
+      },
+      {
+        "id": "dbsuper-exp-43",
+        "level": 3,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Com es diu la filla de Krilin i Androide 18?",
+        "answer": "Marron",
+        "wrong": [
+          "Pan",
+          "Bra",
+          "Videl"
+        ],
+        "explanation": "Marron és la filla de la parella."
+      },
+      {
+        "id": "dbsuper-exp-44",
+        "level": 3,
+        "arc": "Dragon Ball Z / Kai",
+        "q": "Quin nom rep el company mico del Kaio del Nord?",
+        "answer": "Bubbles",
+        "wrong": [
+          "Puar",
+          "Oolong",
+          "Shu"
+        ],
+        "explanation": "Bubbles viu al petit planeta del Kaio."
+      },
+      {
+        "id": "dbsuper-exp-45",
+        "level": 1,
+        "arc": "Dragon Ball GT",
+        "q": "Quina néta de Goku participa en el viatge espacial?",
+        "answer": "Pan",
+        "wrong": [
+          "Bra",
+          "Marron",
+          "Videl"
+        ],
+        "explanation": "Pan acompanya Goku i Trunks en l'aventura de GT."
+      },
+      {
+        "id": "dbsuper-exp-46",
+        "level": 1,
+        "arc": "Dragon Ball GT",
+        "q": "Quin personatge torna a tenir aspecte infantil al començament de GT?",
+        "answer": "Goku",
+        "wrong": [
+          "Vegeta",
+          "Piccolo",
+          "Krilin"
+        ],
+        "explanation": "La transformació de Goku és el punt de partida de la sèrie."
+      },
+      {
+        "id": "dbsuper-exp-47",
+        "level": 2,
+        "arc": "Dragon Ball GT",
+        "q": "Com es diu el petit robot que acompanya els protagonistes?",
+        "answer": "Giru",
+        "wrong": [
+          "Hatchan",
+          "Kibito",
+          "Bubbles"
+        ],
+        "explanation": "Giru es converteix en company del grup durant el viatge."
+      },
+      {
+        "id": "dbsuper-exp-48",
+        "level": 2,
+        "arc": "Dragon Ball GT",
+        "q": "Qui és el tercer membre del grup que viatja amb Goku i Pan?",
+        "answer": "Trunks",
+        "wrong": [
+          "Gohan",
+          "Goten",
+          "Uub"
+        ],
+        "explanation": "Trunks acompanya Goku i Pan en la primera gran expedició."
+      },
+      {
+        "id": "dbsuper-exp-49",
+        "level": 3,
+        "arc": "Dragon Ball GT",
+        "q": "Quina figura científica està associada al personatge Baby?",
+        "answer": "Doctor Myuu",
+        "wrong": [
+          "Doctor Brief",
+          "Doctor Hedo",
+          "Doctor Gero"
+        ],
+        "explanation": "Myuu és una figura important en l'arc de Baby."
+      },
+      {
+        "id": "dbsuper-exp-50",
+        "level": 3,
+        "arc": "Dragon Ball GT",
+        "q": "Quin nom rep l'arc relacionat amb les boles de drac corrompudes?",
+        "answer": "Dracs obscurs",
+        "wrong": [
+          "Torneig del Poder",
+          "Exèrcit de la Cinta Vermella",
+          "Saga de Namek"
+        ],
+        "explanation": "Aquest arc final de GT presenta dracs vinculats a les boles."
+      },
+      {
+        "id": "dbsuper-exp-51",
+        "level": 1,
+        "arc": "Dragon Ball Daima",
+        "q": "A quin món viatgen Goku i els seus companys?",
+        "answer": "Regne dels Dimonis",
+        "wrong": [
+          "Planeta Namek",
+          "Univers 6",
+          "Planeta Yardrat"
+        ],
+        "explanation": "El Regne dels Dimonis és l'escenari central de Daima."
+      },
+      {
+        "id": "dbsuper-exp-52",
+        "level": 1,
+        "arc": "Dragon Ball Daima",
+        "q": "Quin personatge acompanya Goku i Kaiōshin cap al nou món?",
+        "answer": "Glorio",
+        "wrong": [
+          "Whis",
+          "Beerus",
+          "Korin"
+        ],
+        "explanation": "Glorio es presenta davant dels protagonistes i els acompanya en el viatge."
+      },
+      {
+        "id": "dbsuper-exp-53",
+        "level": 2,
+        "arc": "Dragon Ball Daima",
+        "q": "Quin nom té la jove que acompanya el grup al Regne dels Dimonis?",
+        "answer": "Panzy",
+        "wrong": [
+          "Videl",
+          "Mai",
+          "Launch"
+        ],
+        "explanation": "Panzy és un dels personatges nous de Daima."
+      },
+      {
+        "id": "dbsuper-exp-54",
+        "level": 2,
+        "arc": "Dragon Ball Daima",
+        "q": "Qui és el nou governant del Regne dels Dimonis al començament de la història?",
+        "answer": "Gomah",
+        "wrong": [
+          "Dabura",
+          "Beerus",
+          "Zamasu"
+        ],
+        "explanation": "Gomah té un paper central en la conspiració que inicia la sèrie."
+      },
+      {
+        "id": "dbsuper-exp-55",
+        "level": 3,
+        "arc": "Dragon Ball Daima",
+        "q": "Com es diu el rei del Tercer Món Demoníac?",
+        "answer": "Kadan",
+        "wrong": [
+          "Gomah",
+          "Dabura",
+          "Shin"
+        ],
+        "explanation": "Glorio guia el grup cap a la residència del rei Kadan."
+      },
+      {
+        "id": "dbsuper-exp-56",
+        "level": 3,
+        "arc": "Dragon Ball Daima",
+        "q": "A quin dels mons demoníacs resideix Glorio segons la seva presentació oficial?",
+        "answer": "Primer",
+        "wrong": [
+          "Segon",
+          "Tercer",
+          "Quart"
+        ],
+        "explanation": "La fitxa oficial descriu Glorio com un resident del Primer Món Demoníac."
       }
     ]
   },
@@ -2945,7 +4225,7 @@ window.WHITE_ROOM_BANK = [
     "genre": "Fantasia",
     "color": "#ba9b78",
     "mal": 39535,
-    "scope": "Sèrie de televisió; banc inicial de les dues primeres temporades",
+    "scope": "Sèrie de televisió · totes les temporades publicades; cobertura editorial parcial",
     "questions": [
       {
         "id": "mushoku-1",
@@ -3258,7 +4538,7 @@ window.WHITE_ROOM_BANK = [
     "genre": "Aventura",
     "color": "#8fb78d",
     "mal": 11061,
-    "scope": "Adaptació de televisió de 2011; no pel·lícules",
+    "scope": "Adaptacions televisives de 1999 i 2011; sense pel·lícules ni OVA",
     "questions": [
       {
         "id": "hxh-1",
@@ -3561,6 +4841,71 @@ window.WHITE_ROOM_BANK = [
         "explanation": "Razor és l'administrador de Greed Island vinculat a la prova de pilota. El so és una recreació.",
         "sound": "basketball",
         "soundDescription": "Una pilota rebota diverses vegades."
+      },
+      {
+        "id": "hxh-exp-26",
+        "level": 1,
+        "arc": "Examen Hunter (1999 i 2011)",
+        "q": "Qui és la dona que cria Gon a l'Illa Balena?",
+        "answer": "Mito",
+        "wrong": [
+          "Melody",
+          "Biscuit",
+          "Palm"
+        ],
+        "explanation": "Mito s'encarrega de Gon durant la seva infància."
+      },
+      {
+        "id": "hxh-exp-27",
+        "level": 2,
+        "arc": "Examen Hunter (1999 i 2011)",
+        "q": "Com es diu el participant que ofereix begudes als novells de l'examen?",
+        "answer": "Tonpa",
+        "wrong": [
+          "Hanzo",
+          "Pokkle",
+          "Bodoro"
+        ],
+        "explanation": "Tonpa és un veterà de l'examen conegut pel seu tracte amb els novells."
+      },
+      {
+        "id": "hxh-exp-29",
+        "level": 3,
+        "arc": "Yorknew (1999 i 2011)",
+        "q": "Com es diu la jove de la família Nostrade que fa prediccions?",
+        "answer": "Neon",
+        "wrong": [
+          "Melody",
+          "Mito",
+          "Palm"
+        ],
+        "explanation": "Neon Nostrade és coneguda per la seva habilitat de predicció fictícia."
+      },
+      {
+        "id": "hxh-exp-30",
+        "level": 3,
+        "arc": "Yorknew (1999 i 2011)",
+        "q": "Quin membre de la Tropa Fantasma utilitza una aspiradora anomenada Blinky?",
+        "answer": "Shizuku",
+        "wrong": [
+          "Machi",
+          "Pakunoda",
+          "Nobunaga"
+        ],
+        "explanation": "Blinky és l'objecte característic de Shizuku."
+      },
+      {
+        "id": "hxh-exp-31",
+        "level": 1,
+        "arc": "Examen Hunter (1999 i 2011)",
+        "q": "Quin dels participants de l'examen és un ninja?",
+        "answer": "Hanzo",
+        "wrong": [
+          "Tonpa",
+          "Leorio",
+          "Gon"
+        ],
+        "explanation": "Hanzo es presenta com a ninja durant l'examen Hunter."
       }
     ]
   },
