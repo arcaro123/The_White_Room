@@ -187,7 +187,19 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(255,255,255,.0
   .watch-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important;animation:none !important}}
-.empty{grid-column:1/-1}.poster .fallback{background:radial-gradient(ellipse at 70% 20%,#44303a,transparent 58%),linear-gradient(140deg,#29262d,#131318);opacity:1;color:#d9cbc3}.status-bar{flex-wrap:wrap}.provider-play{padding:15px 16px;border-color:#80515a;background:linear-gradient(130deg,#372028,#20191f)}.provider-play:hover{background:#462833}.provider-copy{display:grid;gap:4px}.provider-copy small{color:var(--muted);font-size:12px;font-weight:400}</style>
+.empty{grid-column:1/-1}.poster .fallback{background:radial-gradient(ellipse at 70% 20%,#44303a,transparent 58%),linear-gradient(140deg,#29262d,#131318);opacity:1;color:#d9cbc3}.status-bar{flex-wrap:wrap}.provider-play{padding:15px 16px;border-color:#80515a;background:linear-gradient(130deg,#372028,#20191f)}.provider-play:hover{background:#462833}.provider-copy{display:grid;gap:4px}.provider-copy small{color:var(--muted);font-size:12px;font-weight:400}
+/* White Room: architectural, editorial atmosphere */
+body{background:radial-gradient(ellipse at 82% 4%,#452d3670,transparent 37%),radial-gradient(ellipse at 8% 30%,#22263360,transparent 50%),#0c0d10;background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:repeating-linear-gradient(120deg,transparent 0 159px,#d2b6b005 160px 161px),linear-gradient(180deg,transparent,#0b0c0e)}
+header{background:#101116ef;border-bottom-color:#ffffff12}.wrap{max-width:1600px}.hero{min-height:320px;border-radius:20px;box-shadow:0 24px 70px #0005}
+.hero:after{background:linear-gradient(90deg,#101116 1%,#101116ee 30%,#10111680 55%,#10111618 90%),linear-gradient(0deg,#101116a0,transparent 60%)}
+.section-head{padding-bottom:16px;border-bottom:1px solid #ffffff0d}.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:22px 18px}
+.card{transition:transform .18s ease}.card:hover{transform:translateY(-3px)}.poster{border-radius:11px}.card h3{min-height:2.6em}.detail{background:linear-gradient(145deg,#22222a,#15161a 55%,#101116);border-radius:20px}
+.detail-grid{grid-template-columns:150px 1fr auto}.detail .poster{width:150px;border-radius:10px}.controls select{min-width:0}.watch-grid .box{background:#121318}
+.episode-navigation{position:sticky;top:0;background:#15161a;display:flex;align-items:center;justify-content:space-between;padding:6px;gap:8px;z-index:2;border-radius:10px}.episode-navigation button{padding:7px 14px}.episode-navigation button:disabled{opacity:.35;cursor:default}
+.empty{grid-column:1/-1;min-height:110px;display:grid;place-items:center}
+@media(max-width:760px){.hero{min-height:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.detail .poster{width:105px}.detail-grid{display:block}.detail-grid .close-btn{margin-top:12px}.section-head h2{font-size:23px}.status-bar{font-size:12px}}
+</style>
 </head>
 <body>
 <header>
@@ -305,7 +317,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(255,255,255,.0
   </section>
 
   <footer>
-    THE WHITE ROOM · Metadades de Jikan / MyAnimeList i Kitsu. Catàleg local de reserva. Aquesta web no allotja capítols. La disponibilitat del doblatge, la temporada concreta i els anuncis depenen de cada plataforma externa.
+    THE WHITE ROOM · Metadades de Jikan / MyAnimeList i Kitsu. Catàleg local de reserva. Classificacions G, PG i PG-13. Aquesta web no allotja capítols. La disponibilitat del doblatge, la temporada concreta i els anuncis depenen de cada plataforma externa.
   </footer>
 </main>
 
@@ -326,6 +338,9 @@ function meta(a){ return [a?.type, a?.year || a?.aired?.prop?.from?.year, a?.epi
 function officialProvider(item){ try{ const u = new URL(item.url); return u.protocol === 'https:' && allowedDomains.some(d => u.hostname === d || u.hostname.endsWith('.'+d)); }catch{ return false; } }
 
 const offlineTitles=[
+[263,"Hajime no Ippo",2000,75,[30,8],"Primera temporada · sèrie de boxa."],
+[5258,"Hajime no Ippo: New Challenger",2009,26,[30,8],"Segona temporada."],
+[19647,"Hajime no Ippo: Rising",2013,25,[30,8],"Tercera temporada."],
 [21,"One Piece",1999,1000,[2,4,10],"Sèrie en emissió amb més de 1.000 capítols. La llista local mostra els primers 1.000; consulta els més recents a les plataformes oficials."],
 [35507,"Classroom of the Elite",2017,12,[8],"Primera temporada."],
 [51096,"Classroom of the Elite II",2022,13,[8],"Segona temporada."],
@@ -339,10 +354,40 @@ const offlineTitles=[
 [28851,"A Silent Voice",2016,1,[8],"Pel·lícula."],
 [32281,"Your Name",2016,1,[8,22,10],"Pel·lícula."]
 ].map(([mal_id,title,year,episodes,gs,synopsis])=>({mal_id,title,title_english:title,year,episodes,genres:gs.map(mal_id=>({mal_id,name:({2:'Aventura',4:'Comèdia',10:'Fantasia',30:'Esports',8:'Drama',22:'Romanç'})[mal_id]})),rating:'PG-13 - Teens 13 or older',type:episodes===1?'Movie':'TV',synopsis,offline:true}));
+const familyGroups=[[263,5258,19647],[35507,51096,51179],[20,1735]];
+const normTitle=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const aliases={'shingueki':'shingeki no kyojin','shingeki':'shingeki no kyojin','ippo':'hajime no ippo','espiritu de lucha':'hajime no ippo','youkoso jitsuryoku':'classroom of the elite'};
+function canonicalQuery(x){const n=normTitle(x);return aliases[n]||n}
+function titlesOf(a){return [a.title,a.title_english,a.title_japanese,...(a.aliases||[]),...(a.titles||[]).map(t=>t.title)].filter(Boolean).map(normTitle)}
+function relevance(a,term){
+  const q=canonicalQuery(term);if(!q)return 1;
+  let rank=0;
+  for(const t of titlesOf(a)){
+    if(t===q)rank=Math.max(rank,100);
+    else if(t.startsWith(q+' '))rank=Math.max(rank,85);
+    else if(t.includes(q))rank=Math.max(rank,70);
+    else if(q.split(' ').every(w=>t.split(' ').some(v=>v.startsWith(w))))rank=Math.max(rank,45);
+  }
+  if(rank&&/special|ova|recap|summary|omake|picture drama|chibi/i.test(animeName(a)))rank-=25;
+  return rank;
+}
+function mergeResults(arr,term){
+  const map=new Map();
+  for(const a of arr.filter(safeAnime)){
+    if(term&&relevance(a,term)<=0)continue;
+    const k=normTitle(animeName(a))+'|'+(a.year||'');
+    const old=map.get(k);
+    if(!old||old.offline&&!a.offline||old.kitsu_id&&!a.kitsu_id)map.set(k,a);
+  }
+  return [...map.values()].sort((a,b)=>term?relevance(b,term)-relevance(a,term)||(a.year||9999)-(b.year||9999):0);
+}
+function localFamily(a){
+  const id=Number(a.mal_id),matched=offlineTitles.find(x=>titlesOf(a).some(t=>titlesOf(x).includes(t)));
+  const g=familyGroups.find(x=>x.includes(id)||matched&&x.includes(matched.mal_id));
+  return g?offlineTitles.filter(x=>g.includes(x.mal_id)):[];
+}
 function offlineSearch(){
-  const norm=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-  const q=norm(state.term);
-  return offlineTitles.filter(a=>(!q||q.split(' ').every(w=>norm(animeName(a)).includes(w)))&&(!state.genre||a.genres.some(g=>String(g.mal_id)===state.genre)));
+  return offlineTitles.filter(a=>(!state.term||relevance(a,state.term)>0)&&(!state.genre||a.genres.some(g=>String(g.mal_id)===state.genre)));
 }
 async function requestJSON(url,timeout=6500){
   const ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),timeout);
@@ -352,12 +397,12 @@ const genreSlug={2:'adventure',4:'comedy',10:'fantasy',30:'sports',36:'slice-of-
 function normalizeKitsu(row){
   const a=row.attributes||{};
   if(a.nsfw!==false||!['G','PG'].includes(a.ageRating))return null;
-  return {mal_id:'kitsu-'+row.id,kitsu_id:row.id,title:a.canonicalTitle||a.titles?.en_jp,title_english:a.titles?.en,title_japanese:a.titles?.ja_jp,year:Number(String(a.startDate||'').slice(0,4))||null,episodes:a.episodeCount||null,score:Number(a.averageRating)/10||null,rating:a.ageRating==='G'?'G - All Ages':'PG-13 - Teens 13 or older',type:a.subtype==='movie'?'Movie':'TV',genres:[],synopsis:'',images:{jpg:{large_image_url:a.posterImage?.large||a.posterImage?.original||a.posterImage?.medium}},source:'Kitsu'};
+  return {mal_id:'kitsu-'+row.id,kitsu_id:row.id,title:a.canonicalTitle||a.titles?.en_jp,title_english:a.titles?.en,title_japanese:a.titles?.ja_jp,year:Number(String(a.startDate||'').slice(0,4))||null,episodes:a.episodeCount||null,score:Number(a.averageRating)/10||null,rating:a.ageRating==='G'?'G - All Ages':'PG-13 - Teens 13 or older',type:({movie:'Movie',special:'Special',OVA:'OVA',ONA:'ONA',ova:'OVA',ona:'ONA'})[a.subtype]||'TV',aliases:[...(a.abbreviatedTitles||[]),...Object.values(a.titles||{})].filter(Boolean),genres:[],synopsis:'',images:{jpg:{large_image_url:a.posterImage?.large||a.posterImage?.original||a.posterImage?.medium}},source:'Kitsu'};
 }
-async function kitsuCatalog(page){
+async function kitsuCatalog(page,term=state.term,genre=state.genre){
   const p=new URLSearchParams({'page[limit]':'20','page[offset]':String((page-1)*20),'filter[ageRating]':'G,PG'});
-  if(state.term)p.set('filter[text]',state.term);else p.set('sort','-userCount');
-  if(state.genre&&genreSlug[state.genre])p.set('filter[categories]',genreSlug[state.genre]);
+  if(term)p.set('filter[text]',canonicalQuery(term));else p.set('sort','-userCount');
+  if(genre&&genreSlug[genre])p.set('filter[categories]',genreSlug[genre]);
   const res=await requestJSON('https://kitsu.io/api/edge/anime?'+p);
   return {data:(res.data||[]).map(normalizeKitsu).filter(Boolean),pagination:{has_next_page:!!res.links?.next}};
 }
@@ -438,34 +483,29 @@ function renderCards(){
 }
 async function loadCatalog(reset=true){
   const token=++state.searchToken;
-  if(reset){state.page=1;state.items=offlineSearch();if(state.items.length)renderCards();else renderSkeleton();}
+  if(reset){state.page=1;state.items=mergeResults(offlineSearch(),state.term);if(state.items.length)renderCards();else renderSkeleton();}
   $('more').classList.add('hidden');
   setStatus('Actualitzant el catàleg…');
   const page=state.page,term=state.term,genre=state.genre;
   const params=new URLSearchParams({sfw:'true',limit:'24',page:String(page)});
-  if(term){params.set('q',term);params.set('order_by','popularity');params.set('sort','asc');}
+  if(term){params.set('q',canonicalQuery(term));params.set('order_by','popularity');params.set('sort','asc');}
   else {params.set('order_by','members');params.set('sort','desc');}
   if(genre)params.set('genres',genre);
-  let result,source;
-  try {
-    result=await requestJSON(API+'/anime?'+params);source='Jikan';
-    if(!(result.data||[]).some(safeAnime))throw Error('Sense resultats aptes');
-  }catch{
-    if(token!==state.searchToken)return;
-    try{result=await kitsuCatalog(page);source='Kitsu';}catch{}
-  }
+  const local=offlineSearch();
+  const results=await Promise.allSettled([requestJSON(API+'/anime?'+params),kitsuCatalog(page,term,genre)]);
   if(token!==state.searchToken)return;
-  if(result && (result.data||[]).some(safeAnime)){
-    const next=result.data.filter(safeAnime);
-    const previous=reset?[]:state.items;
-    state.items=[...new Map([...previous,...next].map(a=>[a.mal_id,a])).values()];
-    renderCards();
-    setStatus('Catàleg: '+source);
-    $('more').classList.toggle('hidden',!result.pagination?.has_next_page);
+  const valid=results.filter(x=>x.status==='fulfilled').map(x=>x.value);
+  const next=valid.flatMap(x=>x.data||[]);
+  state.items=mergeResults([...(reset?local:state.items),...next],term);
+  renderCards();
+  const hasMore=valid.some(x=>x.pagination?.has_next_page);
+  $('more').classList.toggle('hidden',!hasMore);
+  if(!state.items.length){
+    const restricted=/^(vinland saga|attack on titan|shingeki no kyojin)( |$)/.test(canonicalQuery(term));
+    setStatus(restricted?'La sèrie principal té una classificació superior a la del catàleg. No es mostren coincidències irrellevants.':valid.length?'No hi ha coincidències aptes amb aquest títol.':'Les fonts en línia no estan disponibles. Prova més tard.',!valid.length);
   }else{
-    if(reset)state.items=offlineSearch();
-    renderCards();
-    setStatus(state.items.length?'Mostrant el catàleg de reserva. Les dades en línia no estan disponibles.':'No hi ha coincidències al catàleg local. Prova més tard per consultar el catàleg complet.',true);
+    const names=results.map((x,i)=>x.status==='fulfilled'?['Jikan','Kitsu'][i]:null).filter(Boolean);
+    setStatus(names.length?'Fonts: '+names.join(' + ')+(local.length?' · reserva local':''):'Catàleg de reserva · connexió no disponible',!names.length);
   }
 }
 function setMode(mode){
@@ -509,7 +549,7 @@ function showPart(anime){
   $('detailMeta').textContent = [meta(anime), anime.rating, (anime.genres||[]).map(g=>g.name).join(' / ')].filter(Boolean).join(' · ');
   $('detailSynopsis').textContent = anime.synopsis || 'No hi ha sinopsi disponible.';
   setOptions($('season'), state.parts.map(p=>[p.mal_id,animeName(p)])); $('season').value=String(anime.mal_id);
-  state.providers=seriesSources(anime);state.episodes=[];
+  state.providers=seriesSources(anime);state.episodes=[];state.episodePage=0;
   setOptions($('episode'), []);
   $('episodeList').replaceChildren(create('p','note','Carregant capítols...'));
   $('providers').replaceChildren();
@@ -519,49 +559,59 @@ function showPart(anime){
   markWatchedLabel();
   renderProviders();
 }
-async function openAnime(anime){
-  if(!safeAnime(anime)) return;
-  const token = ++state.detailToken;
-  state.parts = [anime]; state.providers = []; state.episodes = [];
-  $('detail').classList.add('open');
-  $('detail').scrollIntoView({behavior:'smooth', block:'start'});
-  showPart(anime);
-  if(anime.kitsu_id){
-    state.providers=[]; await loadPartData(anime,token); return;
+function syncSeasonList(anime){
+  const byKey=new Map();
+  for(const p of state.parts.filter(safeAnime)){
+    const k=normTitle(animeName(p))+'|'+(p.year||'');
+    if(!byKey.has(k)||p.mal_id===anime.mal_id||byKey.get(k).offline&&!p.offline)byKey.set(k,p);
   }
-  if(anime.offline){
-    state.parts=offlineTitles.filter(x=>x.mal_id===anime.mal_id||([35507,51096,51179].includes(x.mal_id)&&[35507,51096,51179].includes(anime.mal_id))||([20,1735].includes(x.mal_id)&&[20,1735].includes(anime.mal_id)));
-    setOptions($('season'),state.parts.map(p=>[p.mal_id,animeName(p)]));$('season').value=String(anime.mal_id);
-    await loadPartData(anime,token);return;
-  }
-  try{
-    const full = (await api('/anime/' + anime.mal_id + '/full')).data;
-    if(token !== state.detailToken) return;
-    if(full && safeAnime(full)) anime = full;
-    state.current = anime;
-    showPart(anime);
-    const related = (anime.relations || [])
-      .filter(x => ['Prequel','Sequel'].includes(x.relation))
-      .flatMap(x => x.entry || [])
-      .filter(x => x.type === 'anime')
-      .slice(0,8);
-    for(const ref of related){
-      try{
-        const extra = (await api('/anime/' + ref.mal_id)).data;
-        if(token !== state.detailToken) return;
-        if(extra && safeAnime(extra) && !state.parts.some(p => p.mal_id === extra.mal_id)) state.parts.push(extra);
-      }catch{}
+  state.parts=[...byKey.values()].sort((a,b)=>(a.year||9999)-(b.year||9999)||animeName(a).localeCompare(animeName(b)));
+  if(!state.parts.some(p=>String(p.mal_id)===String(anime.mal_id)))state.parts.unshift(anime);
+  setOptions($('season'),state.parts.map(p=>[p.mal_id,animeName(p)+(p.year?' · '+p.year:'')+(p.episodes?' · '+p.episodes+' cap.':'')]));
+  $('season').value=String(anime.mal_id);
+}
+async function discoverParts(anime,token){
+  const seen=new Set(),pending=[anime];
+  while(pending.length&&seen.size<18&&token===state.detailToken){
+    const part=pending.shift(),key=String(part.mal_id);
+    if(seen.has(key))continue;seen.add(key);
+    let next=[];
+    try{
+      if(part.kitsu_id){
+        const rr=await requestJSON('https://kitsu.io/api/edge/anime/'+encodeURIComponent(part.kitsu_id)+'/media-relationships?include=destination&page%5Blimit%5D=20');
+        const wanted=new Set((rr.data||[]).filter(x=>['prequel','sequel'].includes(String(x.attributes?.role||'').toLowerCase())).map(x=>String(x.relationships?.destination?.data?.id)));
+        next=(rr.included||[]).filter(x=>x.type==='anime'&&wanted.has(String(x.id))).map(normalizeKitsu).filter(Boolean);
+      }else{
+        const data=(await api('/anime/'+part.mal_id+'/full')).data;
+        if(!safeAnime(data))continue;
+        if(String(part.mal_id)===String(anime.mal_id)&&token===state.detailToken){
+          state.current={...part,...data};
+        }
+        const refs=(data.relations||[]).filter(x=>['Prequel','Sequel'].includes(x.relation)).flatMap(x=>x.entry||[]).filter(x=>x.type==='anime');
+        for(const ref of refs){
+          if(token!==state.detailToken||seen.has(String(ref.mal_id)))continue;
+          try{const item=(await api('/anime/'+ref.mal_id)).data;if(safeAnime(item))next.push(item)}catch{}
+        }
+      }
+    }catch{}
+    if(token!==state.detailToken)return;
+    for(const n of next.filter(safeAnime)){
+      if(!state.parts.some(p=>String(p.mal_id)===String(n.mal_id)))state.parts.push(n);
+      if(!seen.has(String(n.mal_id)))pending.push(n);
     }
-    state.parts.sort((a,b)=>(a.aired?.from || '9999').localeCompare(b.aired?.from || '9999'));
-    setOptions($('season'), state.parts.map(p => [p.mal_id, animeName(p) + (p.year ? ' ('+p.year+')' : '')]));
-    $('season').value = String(anime.mal_id);
-    await loadPartData(anime, token);
-  }catch{
-    if(token !== state.detailToken) return;
-    await loadPartData(anime, token);
+    syncSeasonList(state.current||anime);
   }
 }
-
+async function openAnime(anime){
+  if(!safeAnime(anime))return;
+  const token=++state.detailToken;
+  state.parts=[anime,...localFamily(anime).filter(x=>String(x.mal_id)!==String(anime.mal_id))];
+  state.providers=[];state.episodes=[];state.episodePage=0;
+  $('detail').classList.add('open');
+  $('detail').scrollIntoView({behavior:'smooth',block:'start'});
+  showPart(anime);syncSeasonList(anime);
+  await Promise.allSettled([loadPartData(anime,token),discoverParts(anime,token)]);
+}
 const officialSeries={
 21:[{name:'3Cat',url:'https://www.3cat.cat/3cat/one-piece/capitols/',language:'ca',note:'Capítols disponibles en català · disponibilitat variable'},{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRMG8ZQZR/one-piece',note:'Àudio i subtítols segons el capítol i la regió'}],
 35507:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRVN8MNQY/classroom-of-the-elite'}],
@@ -601,7 +651,7 @@ async function loadPartData(anime, token){
     const firstPage=await api('/anime/'+anime.mal_id+'/episodes?page=1');eps=firstPage.data||[];
   }catch{}
   if(token !== state.detailToken) return;
-  const total = Math.min(anime.episodes || eps.length || 0, 3000);
+  const total = Math.min(Math.max(anime.episodes||0,...eps.map(e=>Number(e.mal_id)||0),0),3000);
   state.episodes = Array.from({length: total}, (_,i)=>({id:i+1,title:''}));
   for(const e of eps){
     if(e.mal_id >= 1 && e.mal_id <= total) state.episodes[e.mal_id - 1].title = e.title || '';
@@ -611,9 +661,30 @@ async function loadPartData(anime, token){
     const next = Math.min(Number(state.history[anime.mal_id] || 0) + 1, state.episodes.length);
     $('episode').value = String(next || 1);
   }
+  state.episodePage=Math.floor(Math.max(0,Number($('episode').value)-1)/50);
   renderProviders();
   renderEpisodes();
   markWatchedLabel();
+}
+async function loadEpisodeNames(page){
+  const a=state.current,token=state.detailToken;
+  if(!a||a.offline)return;
+  const start=page*50,rows=[];
+  try{
+    if(a.kitsu_id){
+      for(let offset=start;offset<Math.min(start+50,state.episodes.length);offset+=20){
+        if(token!==state.detailToken)return;
+        const rr=await requestJSON('https://kitsu.io/api/edge/anime/'+encodeURIComponent(a.kitsu_id)+'/episodes?page%5Blimit%5D=20&page%5Boffset%5D='+offset);
+        rows.push(...(rr.data||[]).map(x=>({mal_id:x.attributes?.number,title:x.attributes?.canonicalTitle})));
+      }
+    }else{
+      const rr=await api('/anime/'+a.mal_id+'/episodes?page='+Math.floor(start/100+1));
+      rows.push(...(rr.data||[]));
+    }
+  }catch{}
+  if(token!==state.detailToken)return;
+  for(const x of rows){const ep=state.episodes[Number(x.mal_id)-1];if(ep&&x.title)ep.title=x.title}
+  if(state.episodePage===page)renderEpisodes();
 }
 function renderProviders(){
   const lang = $('language').selectedOptions[0]?.textContent || 'Japonès';
@@ -637,21 +708,28 @@ function renderProviders(){
   }
 }
 function renderEpisodes(){
-  const root = $('episodeList');
-  root.innerHTML = '';
-  if(!state.episodes.length){ root.append(create('p','note','No hi ha capítols registrats per a aquesta sèrie.')); return; }
-  const selected = Number($('episode').value || 1);
-  const watched = Number(state.history[state.current?.mal_id] || 0);
-  for(const ep of state.episodes){
-    const btn = create('button','ep' + (selected === ep.id ? ' active' : ''));
-    btn.type = 'button';
-    btn.append(create('span','', String(ep.id).padStart(2,'0') + ' · ' + (ep.title || 'Capítol ' + ep.id)), create('span','', ep.id <= watched ? '✓' : '›'));
-    btn.onclick = ()=>{ $('episode').value = String(ep.id); renderProviders(); renderEpisodes(); markWatchedLabel(); };
+  const root=$('episodeList');root.replaceChildren();
+  if(!state.episodes.length){root.append(create('p','note','No hi ha capítols confirmats al catàleg.'));return;}
+  const selected=Number($('episode').value||1),watched=Number(state.history[state.current?.mal_id]||0);
+  const maxPage=Math.ceil(state.episodes.length/50)-1;
+  const page=Math.min(maxPage,Math.max(0,state.episodePage||0));
+  const controls=create('div','episode-navigation');
+  const prev=create('button','ghost-btn','‹'),next=create('button','ghost-btn','›');
+  prev.type=next.type='button';prev.disabled=page===0;next.disabled=page===maxPage;
+  const move=p=>{state.episodePage=p;renderEpisodes();loadEpisodeNames(p)};
+  prev.onclick=()=>move(page-1);next.onclick=()=>move(page+1);
+  controls.append(prev,create('span','note',(page*50+1)+'–'+Math.min((page+1)*50,state.episodes.length)+' / '+state.episodes.length),next);
+  root.append(controls);
+  for(const ep of state.episodes.slice(page*50,(page+1)*50)){
+    const btn=create('button','ep'+(selected===ep.id?' active':''));btn.type='button';
+    btn.append(create('span','',String(ep.id).padStart(2,'0')+' · '+(ep.title||'Capítol '+ep.id)),create('span','',ep.id<=watched?'✓':'›'));
+    btn.onclick=()=>{$('episode').value=String(ep.id);renderProviders();renderEpisodes();markWatchedLabel()};
     root.append(btn);
   }
 }
+
 $('retryBtn').onclick = ()=> loadCatalog(true);
-$('searchForm').onsubmit = (e)=>{ e.preventDefault(); state.term = $('query').value.trim(); setMode('discover'); $('catalog').scrollIntoView({behavior:'smooth'}); };
+$('searchForm').onsubmit = (e)=>{ e.preventDefault(); state.term = $('query').value.trim();state.genre='';[...$('filters').children].forEach(ch=>ch.classList.toggle('active',ch.dataset.genre===''));++state.detailToken;$('detail').classList.remove('open');$('player').pause();setMode('discover'); $('catalog').scrollIntoView({behavior:'smooth'}); };
 $('discover').onclick = ()=>{ state.term = ''; $('query').value = ''; setMode('discover'); };
 $('saved').onclick = ()=> setMode('saved');
 $('home').onclick = (e)=>{ e.preventDefault(); $('discover').click(); window.scrollTo({top:0,behavior:'smooth'}); };
@@ -682,10 +760,10 @@ $('season').onchange = async()=>{
   const part = state.parts.find(p => String(p.mal_id) === $('season').value);
   if(!part) return;
   const token = ++state.detailToken;
-  showPart(part);
-  await loadPartData(part, token);
+  showPart(part);syncSeasonList(part);
+  await Promise.allSettled([loadPartData(part, token),discoverParts(part,token)]);
 };
-$('episode').onchange = ()=>{ renderProviders(); renderEpisodes(); markWatchedLabel(); };
+$('episode').onchange = ()=>{state.episodePage=Math.floor(Math.max(0,Number($('episode').value)-1)/50);renderProviders();renderEpisodes();markWatchedLabel();loadEpisodeNames(state.episodePage);};
 $('language').onchange = ()=>{ state.language = $('language').value; save('language', state.language); renderProviders(); };
 $('watched').onclick = ()=>{
   const current = state.current, ep = Number($('episode').value || 0);
