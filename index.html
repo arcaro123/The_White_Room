@@ -199,7 +199,7 @@ header{background:#101116ef;border-bottom-color:#ffffff12}.wrap{max-width:1600px
 .episode-navigation{position:sticky;top:0;background:#15161a;display:flex;align-items:center;justify-content:space-between;padding:6px;gap:8px;z-index:2;border-radius:10px}.episode-navigation button{padding:7px 14px}.episode-navigation button:disabled{opacity:.35;cursor:default}
 .empty{grid-column:1/-1;min-height:110px;display:grid;place-items:center}
 @media(max-width:760px){.hero{min-height:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.detail .poster{width:105px}.detail-grid{display:block}.detail-grid .close-btn{margin-top:12px}.section-head h2{font-size:23px}.status-bar{font-size:12px}}
-</style>
+.source-heading{font-size:11px;letter-spacing:1.6px;font-weight:800;color:var(--muted);margin:18px 0 7px}.provider-guide{background:#202127}.copy-title{margin-top:8px;font-size:12px}.episode-source-marker{flex-shrink:0}.provider-copy{min-width:0}.provider-copy small{line-height:1.5}</style>
 </head>
 <body>
 <header>
@@ -566,7 +566,7 @@ function showPart(anime){
   $('detailMeta').textContent = [meta(anime), anime.rating, (anime.genres||[]).map(g=>g.name).join(' / ')].filter(Boolean).join(' · ');
   $('detailSynopsis').textContent = anime.synopsis || 'No hi ha sinopsi disponible.';
   setOptions($('season'), state.parts.map(p=>[p.mal_id,animeName(p)])); $('season').value=String(anime.mal_id);
-  state.providers=seriesSources(anime);state.episodes=[];state.episodePage=0;
+  state.providers=seriesSources(anime);state.episodeSources={};state.providersLoading=true;state.episodes=[];state.episodePage=0;
   setOptions($('episode'), []);
   $('episodeList').replaceChildren(create('p','note','Carregant capítols...'));
   $('providers').replaceChildren();
@@ -630,6 +630,8 @@ async function openAnime(anime){
   await Promise.allSettled([loadPartData(anime,token),discoverParts(anime,token)]);
 }
 const officialSeries={
+11061:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es-es/series/GY3VKX1MR/hunter-x-hunter',note:'Pàgina de la sèrie de 2011 · comprova la disponibilitat a Espanya'}],
+11757:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/series/GR49G9VP6/sword-art-online',note:'Pàgina de la sèrie · disponibilitat segons el país'}],
 21:[{name:'3Cat',url:'https://www.3cat.cat/3cat/one-piece/capitols/',language:'ca',note:'Capítols disponibles en català · disponibilitat variable'},{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRMG8ZQZR/one-piece',note:'Àudio i subtítols segons el capítol i la regió'}],
 35507:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRVN8MNQY/classroom-of-the-elite'}],
 51096:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRVN8MNQY/classroom-of-the-elite'}],
@@ -640,28 +642,84 @@ const officialSeries={
 31964:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es-es/series/G6NQ5DWZ6/my-hero-academia'}],
 23273:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es-es/series/G63V7KN9Y/your-lie-in-april'}]
 };
+
+const providerLookup=new Map();
+function familyProviderKey(a){
+  const n=normTitle(animeName(a));
+  if(/^(hunter x hunter|hunter hunter)( 2011)?$/.test(n)&&Number(a.year)===2011)return 11061;
+  if(/^my hero academia( season [0-9]+| final season| [0-9]+(nd|rd|th) season)?$/.test(n)||/^boku no hero academia( [0-9]+(nd|rd|th) season)?$/.test(n))return 31964;
+  if(/^sword art online( ii| alicization( war of underworld( [0-9]+(nd|rd|th) season)?)?)?$/.test(n))return 11757;
+  return null;
+}
+function mergeSources(rows){return [...new Map(rows.filter(officialProvider).map(x=>[x.url,x])).values()]}
+function numericMal(a){const n=Number(a?.mal_id);return Number.isSafeInteger(n)&&n>0?n:null}
+async function kitsuMal(a){
+  if(!a.kitsu_id)return numericMal(a);
+  try{
+    const r=await requestJSON('https://kitsu.io/api/edge/anime/'+encodeURIComponent(a.kitsu_id)+'/mappings?page%5Blimit%5D=20',5000);
+    const m=(r.data||[]).find(x=>x.attributes?.externalSite==='myanimelist/anime');
+    const id=Number(m?.attributes?.externalId);
+    return Number.isSafeInteger(id)&&id>0?id:null;
+  }catch{return null}
+}
+async function anilistSources(a,id){
+  const fields='idMal isAdult genres seasonYear title { romaji english native } externalLinks { url site type } streamingEpisodes { title url site }';
+  const byId=!!id;
+  const query=byId?'query($id:Int){Media(idMal:$id,type:ANIME){'+fields+'}}':'query($search:String){Page(page:1,perPage:8){media(search:$search,type:ANIME,isAdult:false){'+fields+'}}}';
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),7000);
+  try{
+    const r=await fetch('https://graphql.anilist.co',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({query,variables:byId?{id}:{search:animeName(a)}}),signal:ctrl.signal,credentials:'omit'});
+    if(!r.ok)return {series:[],episodes:{}};
+    const j=await r.json();
+    const media=byId?j.data?.Media:(j.data?.Page?.media||[]).find(x=>Number(x.seasonYear)===Number(a.year)&&Object.values(x.title||{}).filter(Boolean).some(t=>titlesOf(a).includes(normTitle(t))));
+    if(!media||media.isAdult!==false||(media.genres||[]).some(g=>['Hentai','Ecchi'].includes(g)))return {series:[],episodes:{}};
+    const series=(media.externalLinks||[]).filter(x=>x.type==='STREAMING').map(x=>({name:x.site,url:x.url,note:'Enllaç de la sèrie via AniList · regió i idioma no confirmats'}));
+    const episodes={};
+    for(const e of media.streamingEpisodes||[]){
+      const m=String(e.title||'').match(/^Episode\s+(\d+)(?:\s*[-:–—.]|\s*$)/i);
+      if(!m||!officialProvider(e))continue;
+      const n=Number(m[1]);if(n<1||n>3000)continue;
+      (episodes[n]??=[]).push({name:e.site,url:e.url,note:'Enllaç del capítol via AniList · idioma i regió no confirmats'});
+    }
+    return {series:mergeSources(series),episodes};
+  }catch{return {series:[],episodes:{}}}finally{clearTimeout(timer)}
+}
+function lookupProviders(a){
+  const key=String(a.mal_id);
+  if(providerLookup.has(key))return providerLookup.get(key);
+  const task=(async()=>{
+    const id=await kitsuMal(a);
+    const jobs=[anilistSources(a,id)];
+    if(id)jobs.push(requestJSON(API+'/anime/'+id+'/streaming',6500));
+    const rr=await Promise.allSettled(jobs);
+    const ani=rr[0].status==='fulfilled'?rr[0].value:{series:[],episodes:{}};
+    const jk=rr[1]?.status==='fulfilled'?(rr[1].value.data||[]).map(x=>({name:x.name,url:x.url,note:'Enllaç de la sèrie via Jikan · disponibilitat no confirmada'})):[];
+    return {series:mergeSources([...seriesSources(a),...ani.series,...jk,...(a.streaming||[])]),episodes:ani.episodes};
+  })();
+  providerLookup.set(key,task);
+  task.then(x=>{if(!x.series.length&&!Object.keys(x.episodes).length)providerLookup.delete(key)},()=>providerLookup.delete(key));
+  return task;
+}
+
 function seriesSources(a){
   if(!a)return [];
   const key=String(a.mal_id);
   if(officialSeries[key])return officialSeries[key];
+  const family=familyProviderKey(a);if(family&&officialSeries[family])return officialSeries[family];
   const norm=t=>String(t||'').toLowerCase().replace(/[^a-z0-9]/g,'');
   const match=offlineTitles.find(x=>[a.title,a.title_english].some(t=>t&&norm(t)===norm(x.title)));
   return match?officialSeries[match.mal_id]||[]:[];
 }
 
 async function loadPartData(anime, token){
-  let streaming = seriesSources(anime);
-  let eps = [];
-  if(!anime.kitsu_id&&!anime.offline)try{
-    streaming = [...streaming,...(anime.streaming || []).filter(officialProvider)];
-    if(!streaming.length){
-      const s = await api('/anime/' + anime.mal_id + '/streaming');
-      streaming = (s.data || []).filter(officialProvider);
-    }
-  }catch{}
-  if(token !== state.detailToken) return;
-  state.providers = [...new Map(streaming.filter(officialProvider).map(x=>[x.url,x])).values()];
+  let eps=[];
+  state.providers=seriesSources(anime);state.episodeSources={};state.providersLoading=true;
   renderProviders();
+  lookupProviders(anime).then(found=>{
+    if(token!==state.detailToken)return;
+    state.providers=found.series;state.episodeSources=found.episodes;state.providersLoading=false;
+    renderProviders();renderEpisodes();
+  }).catch(()=>{if(token===state.detailToken){state.providersLoading=false;renderProviders()}});
   if(anime.kitsu_id){
     try{const rr=await requestJSON('https://kitsu.io/api/edge/anime/'+encodeURIComponent(anime.kitsu_id)+'/episodes?page%5Blimit%5D=20');eps=(rr.data||[]).map(x=>({mal_id:x.attributes?.number,title:x.attributes?.canonicalTitle||''}));}catch{}
   }else if(!anime.offline)try{
@@ -704,24 +762,32 @@ async function loadEpisodeNames(page){
   if(state.episodePage===page)renderEpisodes();
 }
 function renderProviders(){
-  const lang = $('language').selectedOptions[0]?.textContent || 'Japonès';
-  const langCode=$('language').value;
-  const ep=$('episode').value;
+  const lang=$('language').selectedOptions[0]?.textContent||'Japonès',langCode=$('language').value,ep=$('episode').value;
   $('watchTitle').textContent=ep?'Capítol '+ep+' · '+lang:'On veure’l';
-  $('watchNote').textContent='Selecciona una plataforma per veure els capítols. La reproducció es fa al servei oficial; el doblatge, els subtítols, la temporada i el preu depenen del servei.';
+  $('watchNote').textContent='Els enllaços obren serveis de reproducció autoritzats. L’idioma és una preferència: verifica l’àudio, els subtítols, el preu i la disponibilitat a la plataforma.';
   const root=$('providers');root.replaceChildren();
-  const sources=[...new Map([...seriesSources(state.current),...state.providers].filter(officialProvider).map(x=>[x.url,x])).values()];
+  const episodeLinks=mergeSources(state.episodeSources?.[Number(ep)]||[]);
+  const sources=mergeSources([...seriesSources(state.current),...state.providers]);
   sources.sort((a,b)=>Number(b.language===langCode)-Number(a.language===langCode));
-  if(!sources.length){
-    root.append(create('p','note','No hi ha una font de reproducció confirmada per a aquesta sèrie.'));
+  function link(item,label,style){
+    const a=create('a','provider '+style);a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';
+    const copy=create('span','provider-copy');copy.append(create('strong','',label),create('small','',item.note||'Disponibilitat segons la plataforma'));a.append(copy,create('span','','↗'));root.append(a);
   }
-  if(state.current&&Number(state.current.mal_id)===35507&&Number(ep)===1&&langCode!=='ca'){
-    const a=create('a','provider provider-play');a.href='https://www.crunchyroll.com/es-es/watch/G64P10P8R/what-is-evil-whatever-springs-from-weakness';a.target='_blank';a.rel='noopener noreferrer';
-    a.append(create('span','','▶ Obre el capítol 1 a Crunchyroll'),create('span','','↗'));root.append(a);
+  if(episodeLinks.length){
+    root.append(create('div','source-heading','ENLLAÇOS DEL CAPÍTOL'));
+    for(const item of episodeLinks)link(item,'▶ Capítol '+ep+' · '+(item.name||'Servei oficial'),'provider-play');
   }
-  for(const item of sources){
-    const a=create('a','provider provider-play');a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';
-    const copy=create('span','provider-copy');copy.append(create('strong','','▶ Veure a '+(item.name||'Plataforma oficial')),create('small','',item.note||'Obre la sèrie i selecciona el capítol'));a.append(copy,create('span','','↗'));root.append(a);
+  if(sources.length){
+    root.append(create('div','source-heading','PLATAFORMES DE LA SÈRIE'));
+    for(const item of sources)link(item,'▶ Veure a '+(item.name||'Plataforma oficial'),'provider-play');
+  }
+  if(state.providersLoading)root.append(create('p','note','Consultant altres fonts de reproducció autoritzades…'));
+  else if(!sources.length&&!episodeLinks.length)root.append(create('p','note','No hem trobat cap enllaç de vídeo confirmat. Això no vol dir que la sèrie no estigui disponible.'));
+  if(state.current&&safeAnime(state.current)){
+    root.append(create('div','source-heading','COMPROVAR DISPONIBILITAT'));
+    const guide=create('a','provider provider-guide');guide.href='https://www.justwatch.com/es';guide.target='_blank';guide.rel='noopener noreferrer';
+    const copy=create('span','provider-copy');copy.append(create('strong','','Cerca a JustWatch Espanya'),create('small','','Guia de plataformes legals. Cerca «'+animeName(state.current)+'»; no és un enllaç de vídeo confirmat.'));guide.append(copy,create('span','','↗'));root.append(guide);
+    const copyBtn=create('button','ghost-btn copy-title','Copia el títol');copyBtn.type='button';copyBtn.onclick=async()=>{try{await navigator.clipboard.writeText(animeName(state.current));copyBtn.textContent='Títol copiat'}catch{copyBtn.textContent='Copia el títol manualment'}};root.append(copyBtn);
   }
 }
 function renderEpisodes(){
@@ -739,7 +805,7 @@ function renderEpisodes(){
   root.append(controls);
   for(const ep of state.episodes.slice(page*50,(page+1)*50)){
     const btn=create('button','ep'+(selected===ep.id?' active':''));btn.type='button';
-    btn.append(create('span','',String(ep.id).padStart(2,'0')+' · '+(ep.title||'Capítol '+ep.id)),create('span','',ep.id<=watched?'✓':'›'));
+    btn.append(create('span','',String(ep.id).padStart(2,'0')+' · '+(ep.title||'Capítol '+ep.id)),create('span','episode-source-marker',ep.id<=watched?'✓':state.episodeSources?.[ep.id]?.length?'▶':'›'));
     btn.onclick=()=>{$('episode').value=String(ep.id);renderProviders();renderEpisodes();markWatchedLabel()};
     root.append(btn);
   }
