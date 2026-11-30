@@ -187,7 +187,7 @@ footer{margin-top:44px;padding-top:18px;border-top:1px solid rgba(255,255,255,.0
   .watch-grid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important;animation:none !important}}
-.empty{grid-column:1/-1}.poster .fallback{background:radial-gradient(ellipse at 70% 20%,#44303a,transparent 58%),linear-gradient(140deg,#29262d,#131318);opacity:1;color:#d9cbc3}.status-bar{flex-wrap:wrap}</style>
+.empty{grid-column:1/-1}.poster .fallback{background:radial-gradient(ellipse at 70% 20%,#44303a,transparent 58%),linear-gradient(140deg,#29262d,#131318);opacity:1;color:#d9cbc3}.status-bar{flex-wrap:wrap}.provider-play{padding:15px 16px;border-color:#80515a;background:linear-gradient(130deg,#372028,#20191f)}.provider-play:hover{background:#462833}.provider-copy{display:grid;gap:4px}.provider-copy small{color:var(--muted);font-size:12px;font-weight:400}</style>
 </head>
 <body>
 <header>
@@ -326,7 +326,7 @@ function meta(a){ return [a?.type, a?.year || a?.aired?.prop?.from?.year, a?.epi
 function officialProvider(item){ try{ const u = new URL(item.url); return u.protocol === 'https:' && allowedDomains.some(d => u.hostname === d || u.hostname.endsWith('.'+d)); }catch{ return false; } }
 
 const offlineTitles=[
-[21,"One Piece",1999,null,[2,4,10],"Sèrie en emissió. El nombre actual de capítols es consulta al catàleg en línia."],
+[21,"One Piece",1999,1000,[2,4,10],"Sèrie en emissió amb més de 1.000 capítols. La llista local mostra els primers 1.000; consulta els més recents a les plataformes oficials."],
 [35507,"Classroom of the Elite",2017,12,[8],"Primera temporada."],
 [51096,"Classroom of the Elite II",2022,13,[8],"Segona temporada."],
 [51179,"Classroom of the Elite III",2024,13,[8],"Tercera temporada."],
@@ -509,6 +509,7 @@ function showPart(anime){
   $('detailMeta').textContent = [meta(anime), anime.rating, (anime.genres||[]).map(g=>g.name).join(' / ')].filter(Boolean).join(' · ');
   $('detailSynopsis').textContent = anime.synopsis || 'No hi ha sinopsi disponible.';
   setOptions($('season'), state.parts.map(p=>[p.mal_id,animeName(p)])); $('season').value=String(anime.mal_id);
+  state.providers=seriesSources(anime);state.episodes=[];
   setOptions($('episode'), []);
   $('episodeList').replaceChildren(create('p','note','Carregant capítols...'));
   $('providers').replaceChildren();
@@ -516,6 +517,7 @@ function showPart(anime){
   $('watchNote').textContent = 'Buscant plataformes oficials i informació dels capítols...';
   updateFavoriteButton();
   markWatchedLabel();
+  renderProviders();
 }
 async function openAnime(anime){
   if(!safeAnime(anime)) return;
@@ -559,18 +561,40 @@ async function openAnime(anime){
     await loadPartData(anime, token);
   }
 }
+
+const officialSeries={
+21:[{name:'3Cat',url:'https://www.3cat.cat/3cat/one-piece/capitols/',language:'ca',note:'Capítols disponibles en català · disponibilitat variable'},{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRMG8ZQZR/one-piece',note:'Àudio i subtítols segons el capítol i la regió'}],
+35507:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRVN8MNQY/classroom-of-the-elite'}],
+51096:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRVN8MNQY/classroom-of-the-elite'}],
+51179:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es/series/GRVN8MNQY/classroom-of-the-elite'}],
+20583:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/series/GY8VM8MWY/haikyu?xs=1'}],
+50265:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/series/G4PH0WXVJ/'}],
+1735:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es-es/series/GYQ4MW246/naruto-shippuden'}],
+31964:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es-es/series/G6NQ5DWZ6/my-hero-academia'}],
+23273:[{name:'Crunchyroll',url:'https://www.crunchyroll.com/es-es/series/G63V7KN9Y/your-lie-in-april'}]
+};
+function seriesSources(a){
+  if(!a)return [];
+  const key=String(a.mal_id);
+  if(officialSeries[key])return officialSeries[key];
+  const norm=t=>String(t||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+  const match=offlineTitles.find(x=>[a.title,a.title_english].some(t=>t&&norm(t)===norm(x.title)));
+  return match?officialSeries[match.mal_id]||[]:[];
+}
+
 async function loadPartData(anime, token){
-  let streaming = [];
+  let streaming = seriesSources(anime);
   let eps = [];
   if(!anime.kitsu_id&&!anime.offline)try{
-    streaming = (anime.streaming || []).filter(officialProvider);
+    streaming = [...streaming,...(anime.streaming || []).filter(officialProvider)];
     if(!streaming.length){
       const s = await api('/anime/' + anime.mal_id + '/streaming');
       streaming = (s.data || []).filter(officialProvider);
     }
   }catch{}
   if(token !== state.detailToken) return;
-  state.providers = streaming;
+  state.providers = [...new Map(streaming.filter(officialProvider).map(x=>[x.url,x])).values()];
+  renderProviders();
   if(anime.kitsu_id){
     try{const rr=await requestJSON('https://kitsu.io/api/edge/anime/'+encodeURIComponent(anime.kitsu_id)+'/episodes?page%5Blimit%5D=20');eps=(rr.data||[]).map(x=>({mal_id:x.attributes?.number,title:x.attributes?.canonicalTitle||''}));}catch{}
   }else if(!anime.offline)try{
@@ -593,20 +617,23 @@ async function loadPartData(anime, token){
 }
 function renderProviders(){
   const lang = $('language').selectedOptions[0]?.textContent || 'Japonès';
-  const ep = $('episode').value;
-  $('watchTitle').textContent = ep ? 'Capítol ' + ep + ' · ' + lang : 'On veure’l';
-  $('watchNote').textContent = 'Idioma preferit: ' + lang + '. Les plataformes següents són enllaços oficials de la sèrie; comprova-hi l’idioma, la temporada exacta i la disponibilitat.';
-  const root = $('providers');
-  root.innerHTML = '';
-  if(!state.providers.length){
-    root.append(create('p','note','No hi ha fonts oficials verificades disponibles a les dades públiques d’aquesta sèrie.'));
-    return;
+  const langCode=$('language').value;
+  const ep=$('episode').value;
+  $('watchTitle').textContent=ep?'Capítol '+ep+' · '+lang:'On veure’l';
+  $('watchNote').textContent='Selecciona una plataforma per veure els capítols. La reproducció es fa al servei oficial; el doblatge, els subtítols, la temporada i el preu depenen del servei.';
+  const root=$('providers');root.replaceChildren();
+  const sources=[...new Map([...seriesSources(state.current),...state.providers].filter(officialProvider).map(x=>[x.url,x])).values()];
+  sources.sort((a,b)=>Number(b.language===langCode)-Number(a.language===langCode));
+  if(!sources.length){
+    root.append(create('p','note','No hi ha una font de reproducció confirmada per a aquesta sèrie.'));
   }
-  for(const item of state.providers){
-    const a = create('a','provider');
-    a.href = item.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-    a.append(create('span','', item.name || 'Plataforma oficial'), create('span','', 'Obre ↗'));
-    root.append(a);
+  if(state.current&&Number(state.current.mal_id)===35507&&Number(ep)===1&&langCode!=='ca'){
+    const a=create('a','provider provider-play');a.href='https://www.crunchyroll.com/es-es/watch/G64P10P8R/what-is-evil-whatever-springs-from-weakness';a.target='_blank';a.rel='noopener noreferrer';
+    a.append(create('span','','▶ Obre el capítol 1 a Crunchyroll'),create('span','','↗'));root.append(a);
+  }
+  for(const item of sources){
+    const a=create('a','provider provider-play');a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';
+    const copy=create('span','provider-copy');copy.append(create('strong','','▶ Veure a '+(item.name||'Plataforma oficial')),create('small','',item.note||'Obre la sèrie i selecciona el capítol'));a.append(copy,create('span','','↗'));root.append(a);
   }
 }
 function renderEpisodes(){
