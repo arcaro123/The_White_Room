@@ -3133,5 +3133,412 @@ window.WHITE_ROOM_BANK = [
         ]
       }
     ]
+  },
+  {
+    "id": "shippuden",
+    "title": "Naruto Shippuden",
+    "year": 2007,
+    "genre": "Aventura",
+    "color": "#cda065",
+    "mal": 1735,
+    "scope": "Sèrie de televisió Naruto Shippuden (2007–2017); sense pel·lícules ni Boruto",
+    "questions": [
+      {
+        "id": "shippuden-1",
+        "level": 1,
+        "q": "Qui acompanya Naruto durant el període d'entrenament abans del seu retorn a Konoha?",
+        "answer": "Jiraiya",
+        "wrong": [
+          "Iruka",
+          "Guy",
+          "Asuma"
+        ]
+      },
+      {
+        "id": "shippuden-2",
+        "level": 1,
+        "q": "Quina organització porta mantells foscos amb núvols vermells?",
+        "answer": "Akatsuki",
+        "wrong": [
+          "ANBU",
+          "Equip 7",
+          "Consell dels Kage"
+        ]
+      },
+      {
+        "id": "shippuden-3",
+        "level": 1,
+        "q": "Quin càrrec té Gaara quan comença Shippuden?",
+        "answer": "Kazekage",
+        "wrong": [
+          "Hokage",
+          "Raikage",
+          "Mizukage"
+        ]
+      },
+      {
+        "id": "shippuden-4",
+        "level": 1,
+        "q": "Amb qui s'ha format Sakura com a ninja mèdica?",
+        "answer": "Tsunade",
+        "wrong": [
+          "Kurenai",
+          "Temari",
+          "Anko"
+        ]
+      },
+      {
+        "id": "shippuden-5",
+        "level": 1,
+        "q": "Qui és la mare de Naruto?",
+        "answer": "Kushina Uzumaki",
+        "wrong": [
+          "Mikoto Uchiha",
+          "Mito Uzumaki",
+          "Yoshino Nara"
+        ]
+      },
+      {
+        "id": "shippuden-6",
+        "level": 1,
+        "q": "Com es diu el pare de Naruto?",
+        "answer": "Minato Namikaze",
+        "wrong": [
+          "Hiruzen Sarutobi",
+          "Jiraiya",
+          "Kakashi Hatake"
+        ]
+      },
+      {
+        "id": "shippuden-7",
+        "level": 1,
+        "q": "Quin és el nom de la bèstia de nou cues?",
+        "answer": "Kurama",
+        "wrong": [
+          "Shukaku",
+          "Gyūki",
+          "Matatabi"
+        ]
+      },
+      {
+        "id": "shippuden-8",
+        "level": 1,
+        "q": "Quin animal acompanya Kiba?",
+        "answer": "Akamaru",
+        "wrong": [
+          "Pakkun",
+          "Tonton",
+          "Enma"
+        ]
+      },
+      {
+        "id": "shippuden-9",
+        "level": 1,
+        "q": "Amb qui es casa Naruto al final de la sèrie?",
+        "answer": "Hinata",
+        "wrong": [
+          "Sakura",
+          "Ino",
+          "Temari"
+        ]
+      },
+      {
+        "id": "shippuden-10",
+        "level": 1,
+        "q": "Quin personatge s'incorpora a l'equip de Naruto al principi de Shippuden?",
+        "answer": "Sai",
+        "wrong": [
+          "Neji",
+          "Rock Lee",
+          "Shino"
+        ]
+      },
+      {
+        "id": "shippuden-11",
+        "level": 1,
+        "q": "Quin personatge és el germà de Temari i Kankurō?",
+        "answer": "Gaara",
+        "wrong": [
+          "Sai",
+          "Yamato",
+          "Shino"
+        ]
+      },
+      {
+        "id": "shippuden-12",
+        "level": 1,
+        "q": "Quin és el color principal del cabell de Sakura?",
+        "answer": "Rosa",
+        "wrong": [
+          "Negre",
+          "Blau",
+          "Ros"
+        ]
+      },
+      {
+        "id": "shippuden-13",
+        "level": 2,
+        "q": "Quina bèstia de cues està vinculada a Killer Bee?",
+        "answer": "Gyūki",
+        "wrong": [
+          "Kurama",
+          "Shukaku",
+          "Saiken"
+        ]
+      },
+      {
+        "id": "shippuden-14",
+        "level": 2,
+        "q": "De quin poble prové Killer Bee?",
+        "answer": "Kumogakure",
+        "wrong": [
+          "Konohagakure",
+          "Sunagakure",
+          "Iwagakure"
+        ]
+      },
+      {
+        "id": "shippuden-15",
+        "level": 2,
+        "q": "Com es diu el germà gran de Sasuke?",
+        "answer": "Itachi",
+        "wrong": [
+          "Obito",
+          "Shisui",
+          "Madara"
+        ]
+      },
+      {
+        "id": "shippuden-16",
+        "level": 2,
+        "q": "Quina habilitat artística caracteritza Sai?",
+        "answer": "Dibuixar criatures amb tinta",
+        "wrong": [
+          "Esculpir pedra",
+          "Tocar la flauta",
+          "Fer ceràmica"
+        ]
+      },
+      {
+        "id": "shippuden-17",
+        "level": 2,
+        "q": "Quin és el nom de la germana de Gaara?",
+        "answer": "Temari",
+        "wrong": [
+          "Tenten",
+          "Ino",
+          "Karin"
+        ]
+      },
+      {
+        "id": "shippuden-18",
+        "level": 2,
+        "q": "Quin personatge fa de capità temporal de l'equip de Naruto en lloc de Kakashi?",
+        "answer": "Yamato",
+        "wrong": [
+          "Iruka",
+          "Guy",
+          "Shikamaru"
+        ]
+      },
+      {
+        "id": "shippuden-19",
+        "level": 2,
+        "q": "Quin poble està associat a Nagato i Konan?",
+        "answer": "Amegakure",
+        "wrong": [
+          "Iwagakure",
+          "Kirigakure",
+          "Sunagakure"
+        ]
+      },
+      {
+        "id": "shippuden-20",
+        "level": 2,
+        "q": "Quin nom rep el grup que reuneix els cinc líders de les grans viles?",
+        "answer": "Els cinc Kage",
+        "wrong": [
+          "Els tres Sannin",
+          "Els set espadatxins",
+          "Els dotze guardians"
+        ]
+      },
+      {
+        "id": "shippuden-21",
+        "level": 2,
+        "q": "Quin personatge és conegut pel seu ús de figures de paper?",
+        "answer": "Konan",
+        "wrong": [
+          "Karin",
+          "Chiyo",
+          "Ino"
+        ]
+      },
+      {
+        "id": "shippuden-22",
+        "level": 2,
+        "q": "Quin animal invoca Naruto durant el seu entrenament amb Jiraiya?",
+        "answer": "Gripaus",
+        "wrong": [
+          "Serps",
+          "Cargols",
+          "Gossos"
+        ]
+      },
+      {
+        "id": "shippuden-23",
+        "level": 2,
+        "q": "Quin és el títol que rep Mei Terumī?",
+        "answer": "Mizukage",
+        "wrong": [
+          "Kazekage",
+          "Hokage",
+          "Tsuchikage"
+        ]
+      },
+      {
+        "id": "shippuden-24",
+        "level": 2,
+        "q": "Qui és el company de Naruto que destaca per les seves estratègies i l'ús d'ombres?",
+        "answer": "Shikamaru",
+        "wrong": [
+          "Kiba",
+          "Rock Lee",
+          "Chōji"
+        ]
+      },
+      {
+        "id": "shippuden-25",
+        "level": 3,
+        "q": "Quin és el nom de la bèstia d'una cua?",
+        "answer": "Shukaku",
+        "wrong": [
+          "Matatabi",
+          "Isobu",
+          "Son Gokū"
+        ]
+      },
+      {
+        "id": "shippuden-26",
+        "level": 3,
+        "q": "Quin és el nom de la bèstia de quatre cues?",
+        "answer": "Son Gokū",
+        "wrong": [
+          "Gyūki",
+          "Kokuō",
+          "Saiken"
+        ]
+      },
+      {
+        "id": "shippuden-27",
+        "level": 3,
+        "q": "Quin nom rep la bèstia de sis cues?",
+        "answer": "Saiken",
+        "wrong": [
+          "Chōmei",
+          "Isobu",
+          "Matatabi"
+        ]
+      },
+      {
+        "id": "shippuden-28",
+        "level": 3,
+        "q": "Quin és el nom de pila del pare de Shikamaru?",
+        "answer": "Shikaku",
+        "wrong": [
+          "Shibi",
+          "Chōza",
+          "Inoichi"
+        ]
+      },
+      {
+        "id": "shippuden-29",
+        "level": 3,
+        "q": "Com es diu la germana petita de Hinata?",
+        "answer": "Hanabi",
+        "wrong": [
+          "Himawari",
+          "Karin",
+          "Mirai"
+        ]
+      },
+      {
+        "id": "shippuden-30",
+        "level": 3,
+        "q": "Quin és el nom del Tercer Tsuchikage?",
+        "answer": "Ōnoki",
+        "wrong": [
+          "Mū",
+          "A",
+          "Rasa"
+        ]
+      },
+      {
+        "id": "shippuden-31",
+        "level": 3,
+        "q": "Com es diu el Quart Kazekage, pare de Gaara?",
+        "answer": "Rasa",
+        "wrong": [
+          "Yagura",
+          "Gengetsu",
+          "Hiruzen"
+        ]
+      },
+      {
+        "id": "shippuden-32",
+        "level": 3,
+        "q": "Quin és el nom del jinchūriki de la bèstia de set cues?",
+        "answer": "Fū",
+        "wrong": [
+          "Yugito",
+          "Utakata",
+          "Rōshi"
+        ]
+      },
+      {
+        "id": "shippuden-33",
+        "level": 3,
+        "q": "Quin és el nom de la jinchūriki de la bèstia de dues cues?",
+        "answer": "Yugito Nii",
+        "wrong": [
+          "Fū",
+          "Kushina Uzumaki",
+          "Mito Uzumaki"
+        ]
+      },
+      {
+        "id": "shippuden-34",
+        "level": 3,
+        "q": "Quin és el nom del germà de Sai, segons els seus records?",
+        "answer": "Shin",
+        "wrong": [
+          "Shinra",
+          "Shibi",
+          "Shisui"
+        ]
+      },
+      {
+        "id": "shippuden-35",
+        "level": 3,
+        "q": "Quin nom utilitza Obito quan apareix com a membre emmascarat d'Akatsuki?",
+        "answer": "Tobi",
+        "wrong": [
+          "Zetsu",
+          "Pain",
+          "Sasori"
+        ]
+      },
+      {
+        "id": "shippuden-36",
+        "level": 3,
+        "q": "Quin és el nom del gripau savi que ajuda Naruto al mont Myōboku?",
+        "answer": "Fukasaku",
+        "wrong": [
+          "Gamabunta",
+          "Gamaken",
+          "Gamakichi"
+        ]
+      }
+    ]
   }
 ];
