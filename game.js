@@ -2,7 +2,7 @@
 "use strict";
 const BANK=window.WHITE_ROOM_BANK;
 const $=id=>document.getElementById(id);
-const LEVELS={easy:{name:"Fàcil",count:6,min:4,gain:60,loss:20,mix:[4,2,0]},normal:{name:"Normal",count:8,min:6,gain:120,loss:40,mix:[3,3,2]},expert:{name:"Difícil",count:10,min:8,gain:200,loss:70,mix:[2,3,5]}};
+const LEVELS={easy:{name:"Fàcil",count:6,min:4,gain:60,loss:20,mix:[5,1,0]},normal:{name:"Normal",count:8,min:6,gain:120,loss:40,mix:[1,5,2]},expert:{name:"Difícil",count:10,min:8,gain:200,loss:70,mix:[0,5,5]}};
 const LEVEL_NAMES={1:"Fàcil",2:"Normal",3:"Difícil"};
 const KEY="white-room-quiz-v1";
 function load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch{return {}}}
@@ -111,7 +111,7 @@ function renderStats(){const metrics=$("profileMetrics");metrics.replaceChildren
 function showRules(){const r=$("rulesTable");r.replaceChildren();for(const l of Object.values(LEVELS)){const row=element("div");row.append(element("strong","",l.name),element("span","",l.min+"/"+l.count+" · +"+l.gain+" / −"+l.loss));r.append(row)}$("rulesDialog").showModal()}
 
 $("previousQuestion").onclick=()=>{const p=currentPart();if(!p)return;if(p.index>0)p.index--;else if(run.partIndex>0){run.partIndex--;const prev=currentPart();prev.index=prev.questions.length-1}else return;profile.active=run;persist();renderQuestion()};
-$("nextQuestion").onclick=()=>{const p=currentPart();if(!p||!p.answers[p.index])return;if(p.index<p.questions.length-1){p.index++;profile.active=run;persist();renderQuestion()}else if(run.partIndex===0){run.partIndex=1;currentPart().index=0;profile.active=run;persist();renderQuestion()}else if(run.parts.every(x=>x.questions.every((_,i)=>x.answers[i]))&&confirm("Entregar els dos qüestionaris? Després no podràs modificar les respostes."))finishRun()};
+$("nextQuestion").onclick=()=>{const p=currentPart();if(!p||!p.answers[p.index])return;if(p.index<p.questions.length-1){p.index++;profile.active=run;persist();renderQuestion()}else if(run.partIndex===0){run.partIndex=1;currentPart().index=0;profile.active=run;persist();renderQuestion()}else if(run.parts.every(x=>x.questions.every((_,i)=>x.answers[i])) )askSubmit("Entregar els dos qüestionaris?",()=>{if(run&&run.parts.every(x=>x.questions.every((_,i)=>x.answers[i])))finishRun()})};
 $("playAudio").onclick=async()=>{
   const p=currentPart(),q=p?.questions[p.index];
   if(!q||!(q.audioFile))return;
@@ -124,3 +124,5 @@ $("playAudio").onclick=async()=>{
 $("showTranscript").onclick=()=>{$("audioTranscript").classList.toggle("hidden");$("showTranscript").textContent=$("audioTranscript").classList.contains("hidden")?"Pista alternativa":"Amaga la pista"};
 $("playDaily").onclick=openSetup;$("startDaily").onclick=startDaily;$("cancelSetup").onclick=goHome;$("leaveQuiz").onclick=goHome;$("navHome").onclick=goHome;$("brand").onclick=e=>{e.preventDefault();goHome()};$("navStats").onclick=()=>{if(run){profile.active=run;persist();run=null}stopAudio();renderStats()};$("statsHome").onclick=goHome;$("resultHome").onclick=goHome;$("rulesBtn").onclick=showRules;$("footerRules").onclick=showRules;
 renderHome();setInterval(()=>{if(dateKey()!==currentDay){renderHome();if(!$("setup").classList.contains("hidden")){selection=[];renderSetup()}}},30000);
+
+function askSubmit(title,action){const dialog=$("submitDialog");$("submitTitle").textContent=title;$("submitAccept").onclick=()=>{dialog.close();action()};$("submitCancel").onclick=()=>dialog.close();dialog.showModal()}

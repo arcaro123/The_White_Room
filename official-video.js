@@ -1,4 +1,4 @@
-/* Official publisher videos only. Embed via YouTube; no audio extraction. */
+/* Official embeds, editorial difficulty tiers; exact opening frames not verified. */
 window.WHITE_ROOM_OFFICIAL_VIDEO={
   "themes": [
     [
@@ -6,84 +6,112 @@ window.WHITE_ROOM_OFFICIAL_VIDEO={
       "C0BG3B7aksU",
       "Frieren",
       "lulu.",
-      "TOHO animation"
+      "TOHO animation",
+      2
     ],
     [
       "opening",
       "YEKboKtPx-w",
       "My Hero Academia",
       "Tagatame",
-      "TOHO animation"
+      "TOHO animation",
+      2
     ],
     [
       "opening",
       "Bw-5Lka7gPE",
       "Mob Psycho 100",
       "99",
-      "Crunchyroll"
+      "Crunchyroll",
+      1
     ],
     [
       "opening",
       "sC0fttPh-As",
       "Pokémon",
       "Pokémon Theme (multilingüe)",
-      "The Official Pokémon YouTube channel"
+      "The Official Pokémon YouTube channel",
+      1
     ],
     [
       "opening",
       "umqzznKblJ0",
       "Mob Psycho 100",
       "1",
-      "Crunchyroll"
+      "Crunchyroll",
+      3
     ],
     [
       "opening",
       "5ALFVv_tdYw",
       "My Hero Academia",
       "THE REVO",
-      "TOHO animation"
+      "TOHO animation",
+      3
     ],
     [
       "ending",
       "FY4Bx2qtkRM",
       "Frieren",
       "The Story of Us",
-      "TOHO animation"
+      "TOHO animation",
+      3
     ],
     [
       "ending",
       "K0v0lTbZnvM",
       "My Hero Academia",
       "I",
-      "TOHO animation"
+      "TOHO animation",
+      2
     ],
     [
       "ending",
       "HSUljcXSdvI",
       "Mob Psycho 100",
       "Refrain Boy",
-      "Crunchyroll"
+      "Crunchyroll",
+      2
     ],
     [
       "ending",
       "7pmd0kt3FOs",
       "Frieren",
       "Anytime Anywhere",
-      "TOHO animation"
+      "TOHO animation",
+      1
     ],
     [
       "ending",
       "4p_OmTMlZXw",
       "Mob Psycho 100",
       "Memosepia",
-      "Crunchyroll"
+      "Crunchyroll",
+      3
     ],
     [
       "ending",
       "1yRn2N9BwRY",
       "One Piece",
       "Dear Sunrise",
-      "ONE PIECE Official YouTube Channel"
+      "ONE PIECE Official YouTube Channel",
+      1
+    ],
+    [
+      "opening",
+      "iqsnJJK8GA4",
+      "Frieren",
+      "Haru",
+      "TOHO animation",
+      3
+    ],
+    [
+      "opening",
+      "4evV8Fr5A8U",
+      "Black Clover",
+      "Opening 10",
+      "Crunchyroll FR",
+      2
     ]
   ],
   "sound": [
