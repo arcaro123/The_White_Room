@@ -98,3 +98,5 @@ html{scroll-behavior:smooth;scroll-padding-top:100px}
 .hero{min-height:280px}.hero-actions{flex-wrap:wrap}
 @media(max-width:850px){.general-grid,.pirate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:550px){.home-category{padding:12px;margin:18px 0}.category-header{gap:9px;flex-wrap:wrap}.category-symbol{width:38px;height:38px;font-size:20px}.category-meta{max-width:none;text-align:left;margin-left:47px}.general-grid,.pirate-grid{grid-template-columns:1fr 1fr;gap:8px}.home-category .mode-art{height:95px}.home-category .mode-copy{padding:10px}.home-category .mode-copy h3{font-size:16px;overflow-wrap:anywhere}.home-category .mode-copy p{font-size:11px;min-height:0}.mode-foot{gap:5px}.category-header p{font-size:12px}}
+
+.local-theme-clip{display:block;width:100%;max-width:640px;max-height:300px;aspect-ratio:16/9;object-fit:contain;background:#090e18;margin:0 auto;border-radius:10px;pointer-events:none}.local-theme-clip[hidden]{display:none!important}.arcade-visual:has(.local-theme-clip){display:block!important}
