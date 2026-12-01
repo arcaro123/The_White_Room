@@ -160,9 +160,9 @@ function finish(){if(!round||round.answers.length!==round.questions.length)retur
 function startMemory(){const pairs=L[level].pairs;const a=shuffle(BANK).slice(0,pairs);mem={pairs,count:0,moves:0,first:null,locked:false,cards:shuffle(a.flatMap(x=>[{id:x.id,open:false,matched:false},{id:x.id,open:false,matched:false}]))};$("memoryStatus").textContent="Selecciona dues cartes.";nav("memory");renderMemory()}
 function renderMemory(){if(!mem)return;$("memoryCounter").textContent=mem.count+"/"+mem.pairs+" parelles · "+L[level].name;$("memoryMoves").textContent=mem.moves+" intents";const root=$("memoryGrid");root.replaceChildren();mem.cards.forEach((c,i)=>{const b=element("button","memory-card "+(c.matched?"matched":c.open?"flipped":"closed"));b.type="button";b.disabled=c.matched||c.open||mem.locked;if(c.open||c.matched){const a=BANK.find(x=>x.id===c.id);b.append(artwork(a,"memory-art"),element("strong","",a.title));if(c.matched)b.append(element("span","memory-check","✓"))}else b.append(element("span","memory-symbol","✦"),element("small","","WHITE ROOM"));b.setAttribute("aria-label",c.open||c.matched?BANK.find(x=>x.id===c.id).title:"Carta "+(i+1));b.onclick=()=>flip(i);root.append(b)})}
 function flip(i){if(!mem||mem.locked||mem.cards[i].open||mem.cards[i].matched)return;const c=mem.cards[i];c.open=true;if(mem.first===null){mem.first=i;renderMemory();return}const first=mem.cards[mem.first];mem.moves++;if(first.id===c.id){first.matched=c.matched=true;mem.count++;mem.first=null;$("memoryStatus").textContent="Parella trobada!";renderMemory();if(mem.count===mem.pairs){const key=recordKey("memory",level),moves=mem.moves;db.records[key]=Math.min(db.records[key]??Infinity,moves);save();$("arcadeReview").replaceChildren();result("Totes les parelles trobades!","Memory Match · "+L[level].name,moves+" intents",best("memory",level),false)}return}mem.locked=true;renderMemory();const token=epoch;setTimeout(()=>{if(token!==epoch||!mem)return;first.open=c.open=false;mem.first=null;mem.locked=false;renderMemory()},1050)}
-let officialPlayer=null,officialTimer=null,officialEpoch=0,ytPromise=null;
+let officialPlayer=null,officialTimer=null,officialEpoch=0,ytPromise=null,officialConfirm=false;
 function stopOfficialPlayer(){
- officialEpoch++;if(officialTimer!==null){clearInterval(officialTimer);officialTimer=null}
+ officialEpoch++;officialConfirm=false;$("arcadeHeard").hidden=true;if(officialTimer!==null){clearInterval(officialTimer);officialTimer=null}
  if(officialPlayer){try{officialPlayer.destroy()}catch{}officialPlayer=null}
 }
 function loadYT(){
@@ -179,6 +179,17 @@ function markHeard(r,i){
  if(round!==r||r.index!==i)return;
  r.heard=r.heard||{};r.heard[i]=true;saveRound();render();$("arcadeAudioStatus").textContent="Fragment reproduït. Ja pots respondre.";
 }
+function officialFailure(r,i,token){
+ if(token!==officialEpoch||round!==r||r.index!==i)return;
+ stopOfficialPlayer();const root=$("arcadeVisual");root.replaceChildren();root.hidden=false;
+ $("arcadeAudioStatus").textContent="El vídeo no s’ha pogut reproduir. Pots reintentar-lo o cancel·lar aquesta pràctica sense puntuar.";
+ const panel=element("div","pirate-clue"),retry=element("button","button primary","Torna a provar"),cancel=element("button","button secondary","Cancel·la la pràctica sense gastar l’intent");
+ retry.type=cancel.type="button";retry.onclick=()=>{if(round===r&&r.index===i)showOfficialVideo(r.questions[i],r.id)};
+ cancel.onclick=()=>{if(round!==r||r.index!==i)return;
+ if(M[r.id].daily){const k=dailyKey(r.id,r.day);if(db.days[k]?.run===r&&!db.days[k]?.done){delete db.days[k];save()}}
+ open(!!M[r.id].daily)};
+ panel.append(element("p","muted","La disponibilitat del vídeo depèn de YouTube. Cancel·lar descarta les respostes d’aquesta pràctica."),retry,cancel);root.append(panel);
+}
 async function showOfficialVideo(q,id){
  if(!/^[A-Za-z0-9_-]{11}$/.test(q.videoId))return;
  stopOfficialPlayer();const token=officialEpoch,r=round,i=r.index,root=$("arcadeVisual"),isTheme=id==="opening";
@@ -190,16 +201,16 @@ async function showOfficialVideo(q,id){
  let started=false,completed=false;
  function finishClip(){if(completed||token!==officialEpoch)return;completed=true;stopOfficialPlayer();markHeard(r,i)}
  officialPlayer=new YT.Player(host,{videoId:q.videoId,playerVars:{playsinline:1,controls:isTheme?0:1,disablekb:isTheme?1:0,fs:isTheme?0:1,rel:0,origin:window.location.origin,...(isTheme?{start:0,end:5}:{})},events:{
- onReady:e=>{if(token!==officialEpoch)return;e.target.setVolume(65);$("arcadeAudioStatus").textContent="Prem reproduir al vídeo.";if(!isTheme)$("arcadeHeard").hidden=false;},
+ onReady:e=>{if(token!==officialEpoch)return;e.target.setVolume(65);$("arcadeAudioStatus").textContent="Prem reproduir al vídeo.";},
  onStateChange:e=>{if(token!==officialEpoch||completed)return;
- if(e.data===YT.PlayerState.PLAYING){started=true;if(isTheme&&officialTimer===null)officialTimer=setInterval(()=>{if(token!==officialEpoch)return;try{const t=e.target.getCurrentTime();if(t>=4.95){e.target.pauseVideo();finishClip()}}catch{}},75)}
+ if(e.data===YT.PlayerState.PLAYING){started=true;if(!isTheme){officialConfirm=true;$("arcadeHeard").hidden=false}if(isTheme&&officialTimer===null)officialTimer=setInterval(()=>{if(token!==officialEpoch)return;try{const t=e.target.getCurrentTime();if(t>=4.95){e.target.pauseVideo();finishClip()}}catch{}},75)}
  if(e.data===YT.PlayerState.ENDED&&started){if(isTheme){finishClip()}else markHeard(r,i)}
  },
- onError:()=>{if(token!==officialEpoch)return;stopOfficialPlayer();root.replaceChildren();$("arcadeAudioStatus").textContent="El vídeo no està disponible. Torna a provar o surt del repte; no es puntuarà sense reproducció."}
+ onError:()=>officialFailure(r,i,token)
  }});
- }catch{if(token===officialEpoch)$("arcadeAudioStatus").textContent="No s’ha pogut carregar el reproductor. Torna a provar."}
+ }catch{officialFailure(r,i,token)}
 }
-$("arcadeHeard").onclick=()=>{if(!round||round.id==="opening"||!round.questions[round.index]?.videoId)return;markHeard(round,round.index)};
+$("arcadeHeard").onclick=()=>{if(!officialConfirm||!round||round.id==="opening"||!round.questions[round.index]?.videoId)return;markHeard(round,round.index)};
 $("arcadeListen").onclick=async()=>{if(!round||!M[round.id]?.audio)return;const r=round,i=r.index,q=r.questions[i];if(q.themeTrivia||r.id==="opening"&&q.videoId)return;if(q.videoId){showOfficialVideo(q,r.id);return}$("arcadeAudioStatus").textContent="Reproduint…";try{await window.WhiteRoomSounds.play(q.audioFile,()=>{if(round!==r||r.index!==i)return;r.heard=r.heard||{};r.heard[i]=true;saveRound();render();$("arcadeAudioStatus").textContent="So reproduït. Ja pots respondre."},r.id==="opening"?5:null)}catch{if(round===r&&r.index===i)$("arcadeAudioStatus").textContent="Àudio no disponible. No es pot puntuar aquesta pregunta sense escoltar-la."}};
 $("arcadePrevious").onclick=()=>{if(!round||round.index===0)return;round.index--;saveRound();render()};
 $("arcadeNext").onclick=()=>{if(!round||!round.answers[round.index])return;if(round.index===round.questions.length-1){if(round.questions.every((_,i)=>round.answers[i]) )askSubmit("Entregar el qüestionari?",()=>{if(round&&round.questions.every((_,i)=>round.answers[i]))finish()})}else{round.index++;saveRound();render()}};
