@@ -25,7 +25,14 @@ let db={records:{},days:{}};try{const s=JSON.parse(localStorage.getItem(STORE)||
 function save(){try{localStorage.setItem(STORE,JSON.stringify(db))}catch{}}
 let round=null,mem=null,mode=null,level="normal",epoch=0,theme="mixed",launching=false,themeFormat="trivia";
 const THEMES={mixed:"Openings + endings",opening:"Només openings",ending:"Només endings"};
-function themeTrivia(m,l,t=theme){return videoRound(m,l,t).map(q=>({...q,themeTrivia:true,q:"A quin anime pertany el tema musical «"+q.explanation.split(" és un tema de ")[0]+"»?",reviewVideoId:q.videoId,videoId:null}))}
+function triviaPool(l,t=theme){
+ return videoPool("opening",l,t).map(q=>({...q,song:q.explanation.split(" és un tema de ")[0]})).filter(q=>q.song&&!q.song.toLocaleLowerCase().includes(q.answer.toLocaleLowerCase())).map(q=>({...q,themeTrivia:true,q:"A quin anime pertany el tema musical «"+q.song+"»?",reviewVideoId:q.videoId,videoId:null}));
+}
+function themeTrivia(m,l,t=theme){
+ const pool=shuffle(triviaPool(l,t)),n=Math.min(pool.length,L[l].count);
+ if(t==="mixed"&&n>=2){const o=pool.find(q=>q.kind==="opening"),e=pool.find(q=>q.kind==="ending");if(o&&e)return shuffle([o,e,...pool.filter(q=>q!==o&&q!==e).slice(0,n-2)])}
+ return pool.slice(0,n)
+}
 function needsSound(q,m){return m.audio&&!q.themeTrivia}
 const day=()=>dateKey();
 function recordKey(m,l,t=theme){return m+"|"+l+(m==="opening"?"|"+t:"") }
@@ -95,9 +102,9 @@ function renderModeLevels(id){
  const m=M[id],root=$("modeLevels");root.replaceChildren();
  for(const [key,l] of Object.entries(L)){
  const card=element("div","difficulty-card");
- card.append(element("h3","",l.name),element("p","muted",id==="memory"?l.pairs+" parelles · "+(2*l.pairs)+" cartes":(id==="opening"&&themeFormat==="trivia"?Math.min(l.count,videoPool(id,key).length):actualCount(id,key))+" preguntes · "+targetFor(id==="opening"&&themeFormat==="trivia"?Math.min(l.count,videoPool(id,key).length):actualCount(id,key))+" encerts per superar"));
- const b=element("button","button primary full","Juga · "+best(id,key));b.type="button";b.disabled=id==="opening"?(themeFormat==="blind"?!localReady(id,key):videoPool(id,key).length===0):!ready(id,key);
- if(id==="opening"){const n=themeFormat==="blind"?audioPool(id,key).length:videoPool(id,key).length;card.append(element("p","muted",themeFormat==="blind"?n+" fragments autoritzats · "+l.count+" necessaris":n+" temes · vídeo disponible després d’entregar"));b.textContent=b.disabled?(themeFormat==="blind"?"Falten àudios autoritzats":"Sense temes"):themeFormat==="blind"?"Escolta a cegues →":"Juga a trivia →"}else if(m.audio){const n=videoPool(id,key).length;card.append(element("p","muted",localReady(id,key)?"Àudios locals disponibles":n+" vídeos oficials · pràctica sense rècord"));if(b.disabled)b.textContent="Sense fragments";else b.textContent=localReady(id,key)?"Juga a cegues →":"Practica amb vídeo →";}
+ card.append(element("h3","",l.name),element("p","muted",id==="memory"?l.pairs+" parelles · "+(2*l.pairs)+" cartes":(id==="opening"?(themeFormat==="trivia"?Math.min(l.count,triviaPool(key).length):l.count):actualCount(id,key))+" preguntes · "+targetFor(id==="opening"?(themeFormat==="trivia"?Math.min(l.count,triviaPool(key).length):l.count):actualCount(id,key))+" encerts per superar"));
+ const b=element("button","button primary full","Juga · "+best(id,key));b.type="button";b.disabled=id==="opening"?(themeFormat==="blind"?!localReady(id,key):triviaPool(key).length===0):!ready(id,key);
+ if(id==="opening"){const n=themeFormat==="blind"?audioPool(id,key).length:triviaPool(key).length;card.append(element("p","muted",themeFormat==="blind"?n+" fragments autoritzats · "+l.count+" necessaris":n+" temes · vídeo disponible després d’entregar"));b.textContent=b.disabled?(themeFormat==="blind"?"Falten àudios autoritzats":"Sense temes"):themeFormat==="blind"?"Escolta a cegues →":"Juga a trivia →"}else if(m.audio){const n=videoPool(id,key).length;card.append(element("p","muted",localReady(id,key)?"Àudios locals disponibles":n+" vídeos oficials · pràctica sense rècord"));if(b.disabled)b.textContent="Sense fragments";else b.textContent=localReady(id,key)?"Juga a cegues →":"Practica amb vídeo →";}
  b.onclick=async()=>{if(m.audio){await startAudio(id,key)}else{$("arcadeDifficulty").close();start(id,key)}};
  card.append(b);root.append(card);
  }
