@@ -13,7 +13,17 @@ function dateKey(d=new Date()){const parts=new Intl.DateTimeFormat("en-GB",{time
 function dayNumber(key){return Math.floor(Date.parse(key+"T00:00:00Z")/86400000)}
 function dailySelection(key,bank=BANK){const offset=((dayNumber(key)*7)%bank.length+bank.length)%bank.length;return Array.from({length:Math.min(5,bank.length)},(_,i)=>bank[(offset+i)%bank.length])}
 function shuffle(items,random=Math.random){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function drawQuestions(anime,level,seen,random=Math.random){const chosen=[];const used=new Set(seen||[]);LEVELS[level].mix.forEach((count,i)=>{const pool=anime.questions.filter(q=>q.level===i+1);const unseen=shuffle(pool.filter(q=>!used.has(q.id)),random);const old=shuffle(pool.filter(q=>used.has(q.id)),random);chosen.push(...[...unseen,...old].slice(0,count))});return shuffle(chosen,random).map(q=>({...q,options:shuffle([q.answer,...q.wrong],random)}))}
+function drawQuestions(anime,level,seen,random=Math.random){
+ const chosen=[],used=new Set(seen||[]);let people=0,context=0;
+ LEVELS[level].mix.forEach((count,i)=>{
+ const pool=anime.questions.filter(q=>q.level===i+1),ranked=[...shuffle(pool.filter(q=>!used.has(q.id)),random),...shuffle(pool.filter(q=>used.has(q.id)),random)];
+ for(let j=0;j<count&&ranked.length;j++){
+ const want=people>=context?"context":"personatge";
+ const prefer=ranked.findIndex(q=>want==="personatge"?q.type==="personatge":q.type!=="personatge");
+ const q=ranked.splice(prefer<0?0:prefer,1)[0];chosen.push(q);if(q.type==="personatge")people++;else context++;
+ }
+ });return shuffle(chosen,random).map(q=>({...q,options:shuffle([q.answer,...q.wrong],random)}))
+}
 function element(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
 
 function validRun(r){return !!r&&Array.isArray(r.parts)&&r.parts.length===2&&new Set(r.parts.map(p=>p.animeId)).size===2&&Number.isInteger(r.partIndex)&&r.partIndex>=0&&r.partIndex<2&&r.parts.every(p=>BANK.some(a=>a.id===p.animeId)&&LEVELS[p.level]&&Array.isArray(p.questions)&&p.questions.length===LEVELS[p.level].count&&Array.isArray(p.answers)&&p.answers.length<=p.questions.length&&Number.isInteger(p.index)&&p.index>=0&&p.index<p.questions.length)}
@@ -41,19 +51,40 @@ const SCENES={"investigation":{"url":"https://m.media-amazon.com/images/M/MV5BMm
 const catalogImages=new Map(),imageChecks=new Map(),aniImages=new Map();let aniRequest=null;
 function anilistArt(){if(!aniRequest)aniRequest=(async()=>{try{const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),6500);try{const r=await fetch("https://graphql.anilist.co",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({query:"query($ids:[Int]){Page(page:1,perPage:50){media(idMal_in:$ids,type:ANIME,isAdult:false){idMal bannerImage coverImage{extraLarge large}}}}",variables:{ids:BANK.map(a=>a.mal).filter(Number.isInteger)}}),signal:ctrl.signal});if(!r.ok)return;const data=await r.json();for(const x of data.data?.Page?.media||[]){const valid=u=>typeof u==="string"&&u.startsWith("https://s4.anilist.co/");const cover=x.coverImage?.extraLarge||x.coverImage?.large;aniImages.set(x.idMal,{cover:valid(cover)?{url:cover,source:"AniList · portada"}:null,banner:valid(x.bannerImage)?{url:x.bannerImage,source:"AniList · panoràmica"}:null})}}finally{clearTimeout(timer)}}catch{}})();return aniRequest}
 function contextualScene(a,q){
- if(!q)return null;const curated=window.WHITE_ROOM_QUESTION_IMAGES?.[q.id];if(curated?.source&&curated?.url&&(/^(https:\/\/|assets\/images\/questions\/)/.test(curated.url)))return curated;const t=q.q.toLowerCase(),arc=(q.arc||"").toLowerCase();
+ if(!q)return null;
+ const curated=window.WHITE_ROOM_QUESTION_IMAGES?.[q.id];
+ if(curated?.source&&curated?.url&&/^(https:\/\/|assets\/images\/questions\/)/.test(curated.url))return curated;
  if(a.id==="death-note"&&q.id==="death-note-8")return SCENES.investigation;
- if(a.id==="one-piece"&&/water 7|enies lobby/.test(arc)&&!/quin poble|quina ciutat|quina illa/.test(t))return SCENES.water7;
- if((a.id==="naruto"||a.id==="shippuden")&&!/poble|vila|hokage|clan/.test(t))return SCENES.konoha;
- if(a.id==="drstone"&&!/poble|illa|vaixell/.test(t))return SCENES.ishigami;
  return null;
 }
+const characterCache=new Map();
+function nameKey(s){return String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
+async function characterArt(a,q){
+ if(!q?.subject||!Number.isInteger(a.mal))return null;
+ const name=nameKey(q.subject);
+ if(!name||[q.answer,...(q.wrong||[])].some(x=>nameKey(x)===name))return null;
+ if(!characterCache.has(a.mal)){
+ const task=(async()=>{try{const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),6000);try{const r=await fetch("https://api.jikan.moe/v4/anime/"+a.mal+"/characters",{signal:ctrl.signal});if(!r.ok)return [];const json=await r.json();return Array.isArray(json.data)?json.data:[]}finally{clearTimeout(timer)}}catch{return []}})();
+ characterCache.set(a.mal,task);task.then(x=>{if(!x.length)characterCache.delete(a.mal)});
+ }
+ const rows=await characterCache.get(a.mal);
+ const matches=rows.filter(x=>{const n=nameKey(x.character?.name),parts=n.split(" ");return n===name||parts.slice().sort().join(" ")===name.split(" ").sort().join(" ")||(name.split(" ").length===1&&parts.includes(name))});
+ if(matches.length!==1)return null;
+ const i=matches[0].character?.images,url=i?.webp?.image_url||i?.jpg?.image_url;
+ return typeof url==="string"&&url.startsWith("https://cdn.myanimelist.net/")&&!/questionmark|no[_-]?image|placeholder/i.test(url)?{url,source:"MyAnimeList / Jikan · personatge"}:null;
+}
 function directArt(a){const c=COVERS[a.id];return c?{url:c[0],source:c[1]}:null}
+function looksLikePlaceholder(img){
+ try{const c=document.createElement("canvas");c.width=c.height=32;const ctx=c.getContext("2d",{willReadFrequently:true});ctx.drawImage(img,0,0,32,32);const a=ctx.getImageData(0,0,32,32).data;let count=0,gray=0,light=0,dark=0,sum=0,sq=0;
+ for(let i=0;i<a.length;i+=4){if(a[i+3]<32)continue;const r=a[i],g=a[i+1],b=a[i+2],v=(r+g+b)/3;count++;if(Math.max(r,g,b)-Math.min(r,g,b)<9)gray++;if(v>180)light++;if(v<100)dark++;sum+=v;sq+=v*v}
+ return !count||sq/count-(sum/count)**2<20||gray/count>.97&&light/count>.83&&dark/count<.015;
+ }catch{return false}
+}
 function loadImage(url){
- if(!url)return Promise.resolve(false);if(imageChecks.has(url))return imageChecks.get(url);
+ if(!url||/placeholder|questionmark|no[_-]?image|image-not-found|default-image/i.test(url))return Promise.resolve(false);if(imageChecks.has(url))return imageChecks.get(url);
  const p=new Promise(resolve=>{
  const img=new Image();let done=false;const finish=ok=>{if(done)return;done=true;clearTimeout(timer);img.onload=img.onerror=null;resolve(ok)};
- const timer=setTimeout(()=>finish(false),4500);img.referrerPolicy="no-referrer";img.onload=()=>finish(img.naturalWidth>80&&img.naturalHeight>80);img.onerror=()=>finish(false);img.src=url;
+ const timer=setTimeout(()=>finish(false),4500);img.referrerPolicy="no-referrer";img.onload=()=>finish(img.naturalWidth>80&&img.naturalHeight>80&&!looksLikePlaceholder(img));img.onerror=()=>finish(false);img.src=url;
  });imageChecks.set(url,p);p.then(ok=>{if(!ok)imageChecks.delete(url)});return p;
 }
 async function catalogArt(a){
@@ -65,6 +96,7 @@ async function catalogArt(a){
 async function resolveImage(a,q){
  const contextual=contextualScene(a,q),cover=directArt(a);
  if(contextual&&await loadImage(contextual.url))return contextual;
+ if(q){const specific=await characterArt(a,q);return specific&&await loadImage(specific.url)?specific:null}
  await anilistArt();const ani=aniImages.get(a.mal);for(const candidate of (q?[ani?.banner,ani?.cover,cover]:[ani?.cover,cover,ani?.banner]))if(candidate&&await loadImage(candidate.url))return candidate;
  const data=await catalogArt(a);return data&&await loadImage(data.url)?data:null;
 }
